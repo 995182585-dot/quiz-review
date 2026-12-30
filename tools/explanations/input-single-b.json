@@ -1,0 +1,1662 @@
+[
+ {
+  "id": "nc-single-085",
+  "type": "single",
+  "chapter": 2,
+  "stem": "链路聚合组的最大成员数通常是：",
+  "options": [
+   "A. 4",
+   "B. 8",
+   "C. 16",
+   "D. 32"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-086",
+  "type": "single",
+  "chapter": 2,
+  "stem": "以下哪种帧格式包含 802.1Q 标签？",
+  "options": [
+   "A. 标准以太网帧",
+   "B. VLAN 帧",
+   "C. ARP 帧",
+   "D. IP 帧"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-087",
+  "type": "single",
+  "chapter": 3,
+  "stem": "STP 协议使用的报文是：",
+  "options": [
+   "A. ARP 报文",
+   "B. BPDU 报文",
+   "C. IP 报文",
+   "D. TCP 报文"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-088",
+  "type": "single",
+  "chapter": 2,
+  "stem": "链路聚合技术可以提高：",
+  "options": [
+   "A. 网络安全性",
+   "B. 网络可靠性",
+   "C. 网络延迟",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-089",
+  "type": "single",
+  "chapter": 2,
+  "stem": "以下哪种端口类型既可以连接用户主机又可以连接其他交换机？",
+  "options": [
+   "A. Access 端口",
+   "B. Trunk 端口",
+   "C. Hybrid 端口",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-090",
+  "type": "single",
+  "chapter": 2,
+  "stem": "链路聚合中，LACP 协议的作用是：",
+  "options": [
+   "A. 自动协商聚合参数",
+   "B. 监控链路状态",
+   "C. 实现负载分担",
+   "D. 以上都是"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-091",
+  "type": "single",
+  "chapter": 3,
+  "stem": "以下哪种技术可以同时提高网络带宽和可靠性？",
+  "options": [
+   "A. VLAN",
+   "B. STP",
+   "C. 链路聚合",
+   "D. ARP"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-092",
+  "type": "single",
+  "chapter": 6,
+  "stem": "以下哪个是有效的 IPv6 地址？",
+  "options": [
+   "A. 2001:0DB8:85A3:0000:0000:8A2E:0370:7334",
+   "B. 2001:0DB8:85A3::8A2E:0370:7334:1234:5678",
+   "C. 2001:0DB8:85A3::8A2E:0370:7334:1234:5678:9ABC",
+   "D. 2001:0DB8:85A3::8A2E:0370:7334::1"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-093",
+  "type": "single",
+  "chapter": 6,
+  "stem": "IPv6 地址中 \"::\" 的含义是：",
+  "options": [
+   "A. 表示地址的结束",
+   "B. 表示一个或多个连续的全零段",
+   "C. 表示网络前缀",
+   "D. 表示主机部分"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-094",
+  "type": "single",
+  "chapter": 6,
+  "stem": "以下哪个 IPv6 地址前缀用于本地链路地址？",
+  "options": [
+   "A. 2001::/3",
+   "B. FE80::/10",
+   "C. FC00::/7",
+   "D. ::1/128"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-095",
+  "type": "single",
+  "chapter": 6,
+  "stem": "在华为设备上启用 IPv6 功能的命令是：",
+  "options": [
+   "A. ipv6 enable",
+   "B. enable ipv6",
+   "C. ipv6",
+   "D. ipv6 unicast-routing"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-096",
+  "type": "single",
+  "chapter": 2,
+  "stem": "路由表的主要作用是：",
+  "options": [
+   "A. 存储 MAC 地址与端口的映射关系",
+   "B. 存储 IP 地址与 MAC 地址的映射关系",
+   "C. 存储到达目标网络的路径信息",
+   "D. 存储端口与 VLAN 的映射关系"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-097",
+  "type": "single",
+  "chapter": 4,
+  "stem": "直连路由的特点是：",
+  "options": [
+   "A. 需要手动配置",
+   "B. 由路由协议自动发现",
+   "C. 当接口 UP 时自动生成",
+   "D. 优先级最低"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-098",
+  "type": "single",
+  "chapter": 4,
+  "stem": "静态路由的管理距离在华为设备上默认是：",
+  "options": [
+   "A. 1",
+   "B. 60",
+   "C. 100",
+   "D. 120"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-099",
+  "type": "single",
+  "chapter": 1,
+  "stem": "动态路由的特点是：",
+  "options": [
+   "A. 需要手动配置",
+   "B. 不能自动适应网络拓扑变化",
+   "C. 由路由协议自动计算和更新",
+   "D. 优先级最高"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-100",
+  "type": "single",
+  "chapter": 4,
+  "stem": "以下哪个不是路由表中的项目？",
+  "options": [
+   "A. 目标网络",
+   "B. 下一跳地址",
+   "C. 出接口",
+   "D. MAC 地址"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-101",
+  "type": "single",
+  "chapter": 4,
+  "stem": "在华为设备上配置 IPv4 默认路由的命令是：",
+  "options": [
+   "A. ip route 0.0.0.0 0.0.0.0 <next-hop>",
+   "B. ip default-route <next-hop>",
+   "C. default route 0.0.0.0 0.0.0.0 <next-hop>",
+   "D. ip route default <next-hop>"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-102",
+  "type": "single",
+  "chapter": 4,
+  "stem": "默认路由的作用是：",
+  "options": [
+   "A. 提供通往特定网络的路径",
+   "B. 提供通往所有未知网络的路径",
+   "C. 提高网络安全性",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-103",
+  "type": "single",
+  "chapter": 4,
+  "stem": "浮动静态路由的实现方式是：",
+  "options": [
+   "A. 配置多条相同优先级的静态路由",
+   "B. 配置多条不同优先级的静态路由",
+   "C. 配置多条相同开销的静态路由",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-104",
+  "type": "single",
+  "chapter": 4,
+  "stem": "静态主机路由的子网掩码是：",
+  "options": [
+   "A. 0.0.0.0",
+   "B. 255.255.255.255",
+   "C. 根据网络确定",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-105",
+  "type": "single",
+  "chapter": 4,
+  "stem": "在华为设备上配置等价路由的方式是：",
+  "options": [
+   "A. 配置多条相同优先级和开销的路由",
+   "B. 配置多条不同优先级的路由",
+   "C. 配置多条相同优先级但不同开销的路由",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-106",
+  "type": "single",
+  "chapter": 4,
+  "stem": "OSPF 属于：",
+  "options": [
+   "A. 距离矢量路由协议",
+   "B. 链路状态路由协议",
+   "C. 混合型路由协议",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-107",
+  "type": "single",
+  "chapter": 4,
+  "stem": "OSPF 使用的端口号是：",
+  "options": [
+   "A. UDP 520",
+   "B. TCP 179",
+   "C. IP 协议号 89",
+   "D. UDP 179"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-108",
+  "type": "single",
+  "chapter": 4,
+  "stem": "在华为设备上启用 OSPF 的命令是：",
+  "options": [
+   "A. ospf <process-id>",
+   "B. router ospf <process-id>",
+   "C. enable ospf <process-id>",
+   "D. ospf enable <process-id>"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-109",
+  "type": "single",
+  "chapter": 4,
+  "stem": "OSPF 的 Hello 报文的作用是：",
+  "options": [
+   "A. 建立和维护邻居关系",
+   "B. 交换链路状态信息",
+   "C. 选举 DR 和 BDR",
+   "D. A 和 C"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-110",
+  "type": "single",
+  "chapter": 4,
+  "stem": "OSPF 的 LSU 报文的作用是：",
+  "options": [
+   "A. 建立邻居关系",
+   "B. 交换链路状态摘要信息",
+   "C. 发送详细的链路状态信息",
+   "D. 请求特定的链路状态信息"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-111",
+  "type": "single",
+  "chapter": 4,
+  "stem": "以下哪个不是 OSPF 的报文类型？",
+  "options": [
+   "A. Hello",
+   "B. LSU",
+   "C. LSA",
+   "D. DBD"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-112",
+  "type": "single",
+  "chapter": 4,
+  "stem": "OSPF 骨干区域的区域号是：",
+  "options": [
+   "A. 0.0.0.0",
+   "B. 255.255.255.255",
+   "C. 1.1.1.1",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-113",
+  "type": "single",
+  "chapter": 4,
+  "stem": "OSPF 中 DR 的作用是：",
+  "options": [
+   "A. 减少邻接关系数量",
+   "B. 负责 LSA 的泛洪",
+   "C. 提高网络可靠性",
+   "D. A 和 B"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-114",
+  "type": "single",
+  "chapter": 4,
+  "stem": "在广播网络中，OSPF 邻居关系的数量是：",
+  "options": [
+   "A. n",
+   "B. n (n-1)/2",
+   "C. 2n",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-115",
+  "type": "single",
+  "chapter": 1,
+  "stem": "BDR 的作用是：",
+  "options": [
+   "A. 在 DR 失效时接替 DR 的工作",
+   "B. 与所有路由器建立邻接关系",
+   "C. 减少网络流量",
+   "D. A 和 B"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-116",
+  "type": "single",
+  "chapter": 4,
+  "stem": "在华为设备上配置 OSPF 接口优先级的命令是：",
+  "options": [
+   "A. ospf priority <priority>",
+   "B. priority ospf <priority>",
+   "C. ip ospf priority <priority>",
+   "D. ospf interface priority <priority>"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-117",
+  "type": "single",
+  "chapter": 4,
+  "stem": "OSPF 配置在华为设备上配置 OSPF 区域的命令是：",
+  "options": [
+   "A. area <area-id>",
+   "B. ospf area <area-id>",
+   "C. area <area-id> enable",
+   "D. enable area <area-id>"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-118",
+  "type": "single",
+  "chapter": 4,
+  "stem": "在华为设备上查看 OSPF 邻居关系的命令是：",
+  "options": [
+   "A. display ospf neighbor",
+   "B. show ospf neighbor",
+   "C. view ospf neighbor",
+   "D. display ip ospf neighbor"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-119",
+  "type": "single",
+  "chapter": 4,
+  "stem": "在华为设备上查看 OSPF 路由表的命令是：",
+  "options": [
+   "A. display ospf routing",
+   "B. show ip route ospf",
+   "C. display ip routing-table protocol ospf",
+   "D. view ospf routing-table"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-120",
+  "type": "single",
+  "chapter": 6,
+  "stem": "WLAN 中，以下哪种安全认证方式不需要认证服务器？",
+  "options": [
+   "A. 802.1X 认证",
+   "B. WPA-PSK 认证",
+   "C. WPA2-802.1X 认证",
+   "D. 以上都需要"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-121",
+  "type": "single",
+  "chapter": 6,
+  "stem": "FIT AP 与 AC 之间通信使用的协议是：",
+  "options": [
+   "A. 802.11",
+   "B. CAPWAP",
+   "C. LWAPP",
+   "D. WPA"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-122",
+  "type": "single",
+  "chapter": 6,
+  "stem": "WLAN 中，主动扫描和被动扫描的区别是：",
+  "options": [
+   "A. 主动扫描由 AP 发起，被动扫描由 STA 发起",
+   "B. 主动扫描由 STA 发起，被动扫描由 AP 发起",
+   "C. 主动扫描使用广播帧，被动扫描使用单播帧",
+   "D. 主动扫描使用单播帧，被动扫描使用广播帧"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-123",
+  "type": "single",
+  "chapter": 6,
+  "stem": "DHCP 协议使用的端口号是：",
+  "options": [
+   "A. UDP 67 和 68",
+   "B. TCP 67 和 68",
+   "C. UDP 53",
+   "D. TCP 53"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-124",
+  "type": "single",
+  "chapter": 6,
+  "stem": "DHCP 中继的作用是：",
+  "options": [
+   "A. 为本地网络分配 IP 地址",
+   "B. 转发不同网段之间的 DHCP 报文",
+   "C. 提高 DHCP 服务器的性能",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-125",
+  "type": "single",
+  "chapter": 6,
+  "stem": "DHCP 服务器分配 IP 地址的过程不包括：",
+  "options": [
+   "A. DHCP Discover",
+   "B. DHCP Offer",
+   "C. DHCP Request",
+   "D. DHCP Acknowledge",
+   "E. DHCP Authenticate"
+  ],
+  "answers": [
+   "E"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-126",
+  "type": "single",
+  "chapter": 6,
+  "stem": "DHCP 租期的默认时长通常是：",
+  "options": [
+   "A. 1 小时",
+   "B. 8 小时",
+   "C. 24 小时",
+   "D. 7 天"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-127",
+  "type": "single",
+  "chapter": 6,
+  "stem": "以下哪种 NAT 类型允许多个内部地址使用一个公网 IP 地址？",
+  "options": [
+   "A. 静态 NAT",
+   "B. 动态 NAT",
+   "C. PAT",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-128",
+  "type": "single",
+  "chapter": 6,
+  "stem": "PPPoE 的工作流程包括：",
+  "options": [
+   "A. 发现阶段和会话阶段",
+   "B. 认证阶段和数据传输阶段",
+   "C. LCP 阶段和 NCP 阶段",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-129",
+  "type": "single",
+  "chapter": 5,
+  "stem": "在华为设备上配置 ACL 规则允许源 IP 为 192.168.1.0/24 网段的命令是：",
+  "options": [
+   "A. rule permit source 192.168.1.0 0.0.0.255",
+   "B. rule permit source 192.168.1.0 255.255.255.0",
+   "C. rule allow 192.168.1.0/24",
+   "D. permit ip 192.168.1.0/24 any"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-130",
+  "type": "single",
+  "chapter": 6,
+  "stem": "以下哪种 AP 工作模式需要 AC 进行集中管理？",
+  "options": [
+   "A. FAT AP",
+   "B. FIT AP",
+   "C. 云 AP",
+   "D. 以上都是"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-131",
+  "type": "single",
+  "chapter": 1,
+  "stem": "以下4条路由都以静态路由的形式存在于某路由器的IP路由表中，那么该路由器对于目的IP地址为10.1.1.1的IP报文将根据哪条路由来进行转发?",
+  "options": [
+   "A. 0.0.0.0/0",
+   "B. 10.0.0.0/8",
+   "C. 10.1.0.0/16",
+   "D. 18.0.0.0/16"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-132",
+  "type": "single",
+  "chapter": 1,
+  "stem": "某路由器同时运行了RIP和OSPF两种路由协议，该路由器自动发现了一条去往 9.0.0.0/8的直连路由，RIP发现了一条去往19.0.0.0/8的路由，OSPF发现了一条去往19.0.0.0/8的路由，另外还手工配置了-条去往 19.0.0.0/8路由。那么，默认情况下，哪一条路由才 会被加入到该路由器的IP路由表中?",
+  "options": [
+   "A. 路由器自动发现的那条去往19.0.0.0/8的直连路由",
+   "B. 手工配置的那条去往19.0.0.0/8的静态路由",
+   "C. RIP发现的那条去往19.0.0.0/8的路由",
+   "D. OSPF发现的那条去往19.0.0.0/8的路由"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-133",
+  "type": "single",
+  "chapter": 1,
+  "stem": "某路由器同时运行了RIP和OSPF两种路由协议，RIP发现了两条去往19.0.0.0/8的路由，其中- -条路由的Cost为5，另一条路由的 Cost为7; OSPF发现了一 条去往19.0.0.0/8的路由，Cost为100;另外还手工配置了一条去往19.0.0.0/8 的静态路由，Cost为60。 那么，默认情况下，哪一条路由才会被加入到该路由器的IP路由表中?",
+  "options": [
+   "A. 19.0.0.0/8 (Static, Cost 为60)",
+   "B. 19.0.0.0/8 (RIP，Cost为5)",
+   "C. 19.0.0.0/8 (RIP，Cost为7)",
+   "D. 19.0.0.0/8 (OSPF，Cost 为100)"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-134",
+  "type": "single",
+  "chapter": 1,
+  "stem": "一台交换机有8 个端口，一个单播帧从某一端口进入了该交按机，但交换机在MAC地址表中查不到关于该帧的目的MAC地址的表项，那么交接机对该帧进行的转发操作是?",
+  "options": [
+   "A. 丢弃",
+   "B. 泛洪",
+   "C. 点对点转发"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-135",
+  "type": "single",
+  "chapter": 1,
+  "stem": "一台交换机有8个端口，一个单播帧从某 一端口进入了该交换机。交换机在MAC地址表中查到了关于该帧的目的MAC地址的表项，那么交换机对该帧进行的转发操作是?",
+  "options": [
+   "A. 一定是点对点转发",
+   "B. 一定是丢弃",
+   "C. 可能是点对点转发，也可能是丢弃",
+   "D. 泛洪"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-136",
+  "type": "single",
+  "chapter": 1,
+  "stem": "交换机对未知单播数据帧的处理方法是哪一种?",
+  "options": [
+   "A. 转发",
+   "B. 泛洪",
+   "C. 丢弃",
+   "D. 路由"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-137",
+  "type": "single",
+  "chapter": 3,
+  "stem": "交换机之间先对比下列哪个参数以选举根交换机?（）",
+  "options": [
+   "A. RPC",
+   "B. MAC地址",
+   "C. 桥优先级",
+   "D. 端口ID"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-138",
+  "type": "single",
+  "chapter": 1,
+  "stem": "(单选)级别是2级的用户可以操作什么级别的VRP命令?",
+  "options": [
+   "A. 0级和1级",
+   "B. 0级、1级和2级",
+   "C. 2级",
+   "D. 0级、1级、2级和3级"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-139",
+  "type": "single",
+  "chapter": 6,
+  "stem": "(单选)以下选项中，哪一项暗含了公有IP地址利用率从低到高的顺序?",
+  "options": [
+   "A. 动态NAT,静态NAT, NAPT",
+   "B. NAPT,动态NAT,静态NAT",
+   "C. 静态NAT, NAPT,动态NAT",
+   "D. 静态NAT,动态NAT, NAPT"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-140",
+  "type": "single",
+  "chapter": 4,
+  "stem": "典型的三层园区网设计方案不包含下列哪一层?（）",
+  "options": [
+   "A. 接入层",
+   "B. 网络层",
+   "C. 汇聚层",
+   "D. 核心层"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-141",
+  "type": "single",
+  "chapter": 4,
+  "stem": "(单选) IP地址是192.168.7.53, 子网掩码是255.255.255.192， 则该IP地址所对应的网络的网络地址是?",
+  "options": [
+   "A. 192.168.7.0",
+   "B. 192.168.7.128",
+   "C. 192.168.7.192",
+   "D. 192.168.7.224"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-142",
+  "type": "single",
+  "chapter": 4,
+  "stem": "IP地址是192.168.7.53， 子网掩码是255.255.255.192，则该IP地址所对应的网络的广播地址是?",
+  "options": [
+   "A. 192.168.7.255",
+   "B. 192.168.7.127",
+   "C. 192.168.7.63",
+   "D. 192.168.7.31"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-143",
+  "type": "single",
+  "chapter": 4,
+  "stem": "192.168.7.53/26 所在网络中的可用主机接口IP地址有多少个?",
+  "options": [
+   "A. 256",
+   "B. 64",
+   "C. 63",
+   "D. 62"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-144",
+  "type": "single",
+  "chapter": 4,
+  "stem": "从原理性角度看，OSPF与RIP的主要差别是?",
+  "options": [
+   "A. RIP是一种慢收敛的路由协议，而OSPF是一种快收敛的路由协议",
+   "B. RIP是一种基于DV算法的路由协议，而OSPF是一 种基于链路状态的路由协议",
+   "C. RIP只能以跳数作为路由开销的定义，而OSPF则没有这个限制",
+   "D. RIP 只能适用于规模较小的网络，而OSPF则没有这个限制"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-145",
+  "type": "single",
+  "chapter": 1,
+  "stem": "关于DR/BDR的选举问题，下列描述中正确的是?",
+  "options": [
+   "A. 如果一个Broadcast网络中某台路由器的Router Priority的值是255，那么这台路由器定会被选举成为该Broadcast网络的DR",
+   "B. 如果一个Broadcast网络中某台路由器的Router Priority 的值是0，那么这台路由器一定会被选举成为该Broadcast网络的DR",
+   "C. 同一个Broadcast网络中的DR和BDR,它们的Router Priority 的值绝对不可能相等",
+   "D. 以上选项都是错误的"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-146",
+  "type": "single",
+  "chapter": 4,
+  "stem": "下列哪个IP地址与其他3个IP地址不处于同一个网络？（）",
+  "options": [
+   "A. 192.168.0.129/26",
+   "B. 192.168.0.127/26",
+   "C. 192.168.0.125/26",
+   "D. 192.168.0.123/26"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-147",
+  "type": "single",
+  "chapter": 1,
+  "stem": "123、当一台路由器通过两个不同的来源学习到去往同一个网络的路由条目，会使用下列部合参数来决定将哪个路由条目放入路由表？（）",
+  "options": [
+   "A. DR优先级",
+   "B. 路由优先级",
+   "C. 开销",
+   "D. Router-ID"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-148",
+  "type": "single",
+  "chapter": 1,
+  "stem": "如果一个路由器的路由表中有多个路由条目都可以匹配某个数据包的目的IP地址，路由器将如何处理这个数据包？（）",
+  "options": [
+   "A. 丢弃数据包不执行任何转发",
+   "B. 同时参照所有匹配的路由条目执行转发",
+   "C. 参照首个匹配的路由条目执行转发",
+   "D. 参照匹配位数最多的路由条目执行转发"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-149",
+  "type": "single",
+  "chapter": 1,
+  "stem": "下列哪种类型不属于OSPF路由器的分类?（）",
+  "options": [
+   "A. 内部路由器",
+   "B. 外部路由器",
+   "C. 区域边界路由器",
+   "D. 骨干路由器"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-150",
+  "type": "single",
+  "chapter": 1,
+  "stem": "管理员要在路由器的G0/0/0接口上配置IP地址。那么使用下面哪一个地址才是正确的?",
+  "options": [
+   "A. 237.6.1.2/24",
+   "B. 127.3.1.4/28",
+   "C. 192.168.10.112/30",
+   "D. 145.4.2.55/26"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-151",
+  "type": "single",
+  "chapter": 2,
+  "stem": "(单选)假设某台设备上的端口均为GE口，如果需要绑定出一 个最大带宽可达3.5G的Eth-Trunk端口，那么至少需要将几个端口加入进这个Eth-Trunk 端口?",
+  "options": [
+   "A. 2个",
+   "B. 3个",
+   "C. 4个",
+   "D. 5个"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-152",
+  "type": "single",
+  "chapter": 5,
+  "stem": "199、(单选)下列选项中，哪项才是一条合法的基本ACL的规则?",
+  "options": [
+   "A. rule permit ip",
+   "B. rule deny ip",
+   "C. rule permit source any",
+   "D. rule permit tcp source any"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-153",
+  "type": "single",
+  "chapter": 5,
+  "stem": "200、(单选)如果希望利用基本ACL来识别源IP地址为172.16.10.0/24网段的IP报文并执行“允许”的动作，那么应该采用下面哪一条规则?",
+  "options": [
+   "A. rule permit source 172.16.10.0 0.0.0.0",
+   "B. rule permit source 172.16. 10.0 255.255.255.255",
+   "C. rule permit source 172.16. 10.0 0.0.255.255",
+   "D. rule permit source 172.16.10.0 0.0.0.255"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-154",
+  "type": "single",
+  "chapter": 6,
+  "stem": "如果希望利用高级ACL来识别源IP地址为172.16.10.1 且目的IP地址是172.16.20.0/24网段的IP报文并执行“拒绝”的动作，那么应该采用下面哪一条规则?",
+  "options": [
+   "A. rule deny source 172.16.10.1 0.0.0.0",
+   "B. rule deny source 172.16. 10.1 0.0.0.0 destination 172.16.20.0 0.0.0.255",
+   "C. rule deny tcp source 172.16.10.1 0.0.0.0 destination 172. 16.20.0 0.0.0.255",
+   "D. rule deny ip source 172.16.10.1 0.0.0.0 destination 172. 16.20.0 0.0.0.255"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-155",
+  "type": "single",
+  "chapter": 5,
+  "stem": "下列哪条命令是基本ACL规则的创建命令?（）",
+  "options": [
+   "A. .rule 10 permit ip any",
+   "B. rule 10 permit ip",
+   "C. rule 10 permit source any",
+   "D. rule 10 permit tcp source any"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-156",
+  "type": "single",
+  "chapter": 5,
+  "stem": "基本ACL能够基于下列哪些规则来定义?（）",
+  "options": [
+   "A. 源IP地址",
+   "B. 目的IP地址",
+   "C. 源端口",
+   "D. 目的端口"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-157",
+  "type": "single",
+  "chapter": 5,
+  "stem": "下列描述中正确的是?（）",
+  "options": [
+   "A. 接口入方向上可以按照类型的不同配置多个ACL",
+   "B. 接口出方向上可以按照类型的不同配置多个ACL",
+   "C. 接口的任意方向上可以按照类型的不同配置多个ACL",
+   "D. 接口的任意方向上可以配置一个ACL"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-158",
+  "type": "single",
+  "chapter": 6,
+  "stem": "以下哪种类型的NAT无法实现一对多的IP地址转换?（）",
+  "options": [
+   "A. 静态NAT",
+   "B. NAPT",
+   "C. Easy IP",
+   "D. NAT Server"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-159",
+  "type": "single",
+  "chapter": 6,
+  "stem": "要想让内部服务器向外提供服务，最好选用哪种类型的NAT?（）",
+  "options": [
+   "A. 静态NAT",
+   "B. NAPT",
+   "C. Easy IP",
+   "D. NAT Server"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-160",
+  "type": "single",
+  "chapter": 6,
+  "stem": "在配置NAT地址池时，以下命令正确的是？（）",
+  "options": [
+   "A. ［Router］nat ip-pool 1 103.31.200.1 103.31.200.3",
+   "B. ［Router］nat address-group 1 103.31.200.1 103.31.200.3",
+   "C. ［Router］nat ip-pool 1 10.0.1.1 10.0.1.254",
+   "D. ［Router］nat address-group 1 10.0.1.1 10.0.1.254"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-161",
+  "type": "single",
+  "chapter": 5,
+  "stem": "在使用ACL限定需要转换的私有IP地址时，以下命令正确的是？（）",
+  "options": [
+   "A. [Router］acl 2000 [Router-acl-basic-2000]rule 5 permit source 192.168.0.0 255.255.255.0",
+   "B. [Router]acl 2000 [Router-acl-basic-2000]rule 5 permit source 192.168.0.0 0.0.0.255",
+   "C. [Router]acl 2000 [Router-acl-basic-2000]rule 5 deny source 192.168.0.0 255.255.255.0",
+   "D. [Router]acl 2000 [Router-acl-basic-2000]rule 5 deny source 192.168.0.0 0.0.0.255"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-162",
+  "type": "single",
+  "chapter": 6,
+  "stem": "大型企业在组建无线局域网时，主要使用下列哪种无线设备为无线客户端提供接入？（）",
+  "options": [
+   "A. Fat AP",
+   "B. Fit AP",
+   "C. AC",
+   "D. 无线路由器"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-163",
+  "type": "single",
+  "chapter": 1,
+  "stem": "ARP请求的目的是（）。",
+  "options": [
+   "A. 让被请求方提供它的单播MAC地址",
+   "B. 让被请求方提供它的组播MAC地址",
+   "C. 让被请求方提供它的单播IP地址",
+   "D. 让被请求方提供它的组播IP地址"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-164",
+  "type": "single",
+  "chapter": 6,
+  "stem": "在以下网络类型中，哪一种主要用于连接不同城市的计算机系统？",
+  "options": [
+   "A. 局域网",
+   "B. 城域网",
+   "C. 广域网",
+   "D. 无线局域网"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-165",
+  "type": "single",
+  "chapter": 4,
+  "stem": "(多选)以下选项中哪些不是解决RIP路由环路的方法?",
+  "options": [
+   "A. 触发更新",
+   "B. 水平分割",
+   "C. 毒性反转",
+   "D. DV算法"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-166",
+  "type": "single",
+  "chapter": 3,
+  "stem": "(多选) 关于STP,下列描述正确的是?",
+  "options": [
+   "A. 端口的状态有可能从Listening状态直接迁移到Forwarding 状态",
+   "B. 端口的状态有可能从Listening状态直接退回到Listening状态",
+   "C. 处于Blocking状态的端口是不能接收和发送STP协议帧的",
+   "D. 处于Blocking状态的端口是不能转发用户数据帧的"
+  ],
+  "answers": [
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-single-167",
+  "type": "single",
+  "chapter": 6,
+  "stem": "在DHCP协议中，客户端发送哪种类型的报文来请求IP地址？",
+  "options": [
+   "A. DHCP Discover",
+   "B. DHCP Offer",
+   "C. DHCP Request",
+   "D. DHCP Acknowledge"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ }
+]

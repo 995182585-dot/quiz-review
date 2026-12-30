@@ -1,0 +1,2893 @@
+{
+ "bankId": "database-principles-2026f",
+ "subject": "数据库原理",
+ "term": "2026-2027-1",
+ "version": "1.0.0",
+ "updatedAt": "2026-12-30",
+ "examBlueprint": {
+  "totalScore": 100,
+  "durationMinutes": 90,
+  "sections": [
+   {
+    "type": "single",
+    "count": 20,
+    "scorePer": 2
+   },
+   {
+    "type": "multiple",
+    "count": 5,
+    "scorePer": 2
+   },
+   {
+    "type": "judge",
+    "count": 10,
+    "scorePer": 1
+   },
+   {
+    "type": "blank",
+    "count": 5,
+    "scorePer": 2
+   },
+   {
+    "type": "short",
+    "count": 5,
+    "scorePer": 6
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "name": "数据库基础与体系结构",
+   "weight": 18
+  },
+  {
+   "no": 2,
+   "name": "关系模型与关系运算",
+   "weight": 8
+  },
+  {
+   "no": 3,
+   "name": "SQL语言与数据库对象",
+   "weight": 26
+  },
+  {
+   "no": 4,
+   "name": "事务、并发控制与数据库安全",
+   "weight": 12
+  },
+  {
+   "no": 5,
+   "name": "数据库设计",
+   "weight": 12
+  },
+  {
+   "no": 6,
+   "name": "函数依赖与关系规范化",
+   "weight": 24
+  }
+ ],
+ "questions": [
+  {
+   "id": "db-single-001",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "数据管理阶段",
+    "数据独立性"
+   ],
+   "stem": "在数据管理技术的发展过程中，经历了人工管理阶段、文件系统阶段和数据库系统阶段。在这几个阶段中，数据独立性最高的是____阶段。",
+   "options": [
+    {
+     "key": "A",
+     "text": "数据库系统"
+    },
+    {
+     "key": "B",
+     "text": "文件系统"
+    },
+    {
+     "key": "C",
+     "text": "人工管理"
+    },
+    {
+     "key": "D",
+     "text": "数据项管理"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 A。数据库系统阶段通过三级模式与两层映像把用户视图、全局逻辑结构与物理存储分开，应用程序与数据的存储方式相互独立，因此数据独立性最高。人工管理阶段数据与程序混在一起，谈不上独立性；文件系统阶段程序与数据有了一定分离，但文件的逻辑结构与程序关系紧密、数据冗余大，独立性仍然很低；“数据项管理”不是数据管理技术发展的一个阶段，属于干扰项。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "1-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-002",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "概念模型",
+    "E-R模型"
+   ],
+   "stem": "数据库的概念模型独立于____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "具体的机器和DBMS"
+    },
+    {
+     "key": "B",
+     "text": "E-R图"
+    },
+    {
+     "key": "C",
+     "text": "信息世界"
+    },
+    {
+     "key": "D",
+     "text": "现实世界"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 A。概念模型（实体联系模型）面向现实世界与用户需求，只描述实体、属性和联系，不涉及具体 DBMS 的数据类型、存储结构和实现细节，因此它独立于具体的机器和 DBMS。B 项 E-R 图本身就是概念模型的图形表示方法，说概念模型独立于 E-R 图在逻辑上讲不通；C 项信息世界、D 项现实世界是概念模型所描述和抽象的对象，概念模型正是从现实世界抽象到信息世界的产物，不能说独立于它们。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "1-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-003",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "数据冗余",
+    "数据库特点"
+   ],
+   "stem": "在数据库中，下列说法____是不正确的。",
+   "options": [
+    {
+     "key": "A",
+     "text": "数据库避免了一切数据的重复"
+    },
+    {
+     "key": "B",
+     "text": "若系统是完全可以控制的，则系统可确保更新时的一致性"
+    },
+    {
+     "key": "C",
+     "text": "数据库中的数据可以共享"
+    },
+    {
+     "key": "D",
+     "text": "数据库减少了数据冗余"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 A。数据库中通过规范化设计只能“减少”冗余，不可能“避免一切”重复：为保证参照完整性、提高查询效率，设计时常常有意保留少量冗余（如外键列、统计汇总表）。B 项正确，DBMS 通过完整性约束与并发控制保证更新时的一致性；C 项正确，数据共享是数据库的基本特征；D 项正确，减少数据冗余正是数据库相对文件系统的优势。A 项把“减少”说成“避免一切”，绝对化表述即为错误所在。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "1-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-004",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "数据库定义",
+    "数据与联系"
+   ],
+   "stem": "在数据库中存储的是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "数据"
+    },
+    {
+     "key": "B",
+     "text": "数据模型"
+    },
+    {
+     "key": "C",
+     "text": "数据以及数据之间的联系"
+    },
+    {
+     "key": "D",
+     "text": "信息"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 C。数据库并不是简单堆放数据的仓库，它按一定数据模型组织数据，同时保存数据之间、记录之间、表之间的关联关系，这些联系由数据模型和完整性约束描述，所以“数据以及数据之间的联系”才是完整说法。A 项只说数据、漏掉联系，与数据库“有结构、可共享”的定义不符；B 项数据模型是组织数据的框架，不是被存储的内容本身；D 项信息是数据经加工后对人有意义的产物，数据库存储的是数据而不是语义层的信息。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "1-2.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-005",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "数据共享"
+   ],
+   "stem": "数据库的特点之一是数据的共享，严格地讲，这里的数据共享是指____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "同一个应用中的多个程序共享一个数据集合"
+    },
+    {
+     "key": "B",
+     "text": "多个用户、同一种语言共享数据"
+    },
+    {
+     "key": "C",
+     "text": "多个用户共享一个数据文件"
+    },
+    {
+     "key": "D",
+     "text": "多种应用、多种语言、多个用户相互覆盖地使用数据集合"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 D。数据库的数据共享强调多种应用、多种程序设计语言、多个用户同时使用同一组结构化数据集合，由 DBMS 统一管理并发访问。A 项范围过窄，只停留在同一应用内部；B 项“同一种语言”错误，数据库可由不同语言通过接口访问；C 项“共享一个数据文件”正是文件系统的共享方式，多个用户直接读写同一文件会互相覆盖、破坏一致性，恰好是数据库要解决的问题。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "1-2.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-006",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "DBMS",
+    "数据库系统组成"
+   ],
+   "stem": "数据库系统的核心是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "数据库"
+    },
+    {
+     "key": "B",
+     "text": "数据库管理系统"
+    },
+    {
+     "key": "C",
+     "text": "数据模型"
+    },
+    {
+     "key": "D",
+     "text": "软件工具"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。数据库系统由数据库、DBMS、应用程序、数据库管理员和用户组成，其中 DBMS 是位于用户与操作系统之间的一层数据管理软件，负责数据定义、操纵、运行管理与建立维护，没有它数据库只是一堆文件，所以它是系统的核心。A 项数据库是被管理的对象；C 项数据模型是组织数据的框架；D 项软件工具只是辅助手段，都不具备统一管理数据的功能。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "1-2.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-007",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "数据冗余",
+    "一致性"
+   ],
+   "stem": "下述关于数据库系统的正确叙述是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "数据库系统减少了数据冗余"
+    },
+    {
+     "key": "B",
+     "text": "数据库系统避免了一切冗余"
+    },
+    {
+     "key": "C",
+     "text": "数据库系统中数据的一致性是指数据类型一致"
+    },
+    {
+     "key": "D",
+     "text": "数据库系统比文件系统能管理更多的数据"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 A。数据库通过统一的数据模型集中组织管理数据，减少了同一数据在多处重复存放的现象，这是它相对文件系统的显著优点，但“减少”不等于“消除一切”，B 项绝对化表述错误。C 项把一致性误解为数据类型一致，一致性指数据满足完整性约束、同一事实在各处取值不矛盾；D 项混淆了管理能力与数据量，文件系统同样可以存大量数据，数据库的优势在于结构化组织、共享与统一控制。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "1-3.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-008",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "三级模式",
+    "两级映像"
+   ],
+   "stem": "在数据库技术中，为提高数据库的逻辑独立性和物理独立性，数据库的结构被划分成用户级、____和存储级三个层次。",
+   "options": [
+    {
+     "key": "A",
+     "text": "管理员级"
+    },
+    {
+     "key": "B",
+     "text": "外部级"
+    },
+    {
+     "key": "C",
+     "text": "概念级"
+    },
+    {
+     "key": "D",
+     "text": "内部级"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 C。三级结构分别是外模式（用户级、外部级）、模式（概念级）、内模式（存储级、内部级）。题干已给出“用户级”和“存储级”，中间缺少的正是概念级模式，它描述全体数据的全局逻辑结构，是三级结构的核心与中间层；外模式/模式映像保证逻辑独立性，模式/内模式映像保证物理独立性。A 项“管理员级”不是结构层次；B 项“外部级”与题干的“用户级”重复；D 项“内部级”即存储级，已被题干占用。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "1-3.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-009",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "DB",
+    "DBS",
+    "DBMS"
+   ],
+   "stem": "数据库(DB)、数据库系统(DBS)和数据库管理系统(DBMS)三者之间的关系是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "DBS包括DB和DBMS"
+    },
+    {
+     "key": "B",
+     "text": "DDMS包括DB和DBS"
+    },
+    {
+     "key": "C",
+     "text": "DB包括DBS和DBMS"
+    },
+    {
+     "key": "D",
+     "text": "DBS就是DB，也就是DBMS"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 A。数据库系统 DBS 是由数据库 DB、数据库管理系统 DBMS、应用程序、数据库管理员和用户共同组成的整体，范围最大，所以 DBS 包含 DB 与 DBMS。B 项把包含关系颠倒，且选项中的“DDMS”应为 DBMS 的笔误；C 项方向错误，DB 只是被管理的数据集合，不可能反过来包含 DBS 和 DBMS；D 项把三个概念等同起来，混淆了数据集合、管理软件与系统整体三个层次。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "1-3.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-010",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "数据冗余",
+    "数据库定义"
+   ],
+   "stem": "____可以减少相同数据重复存储的现象。",
+   "options": [
+    {
+     "key": "A",
+     "text": "记录"
+    },
+    {
+     "key": "B",
+     "text": "字段"
+    },
+    {
+     "key": "C",
+     "text": "文件"
+    },
+    {
+     "key": "D",
+     "text": "数据库"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 D。数据库把相互关联的数据按统一模型集中组织，同一事实只在一处存放，其他位置通过外键等联系引用，从而减少相同数据的重复存储，这正是数据库降低冗余的作用。A 项记录是表中的一行，是数据的组织单位；B 项字段是列，是属性的载体；C 项文件是文件系统的存储单位，多个文件各自保存同一批数据恰恰是冗余的来源，不但不能减少重复，反而是重复的根源。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "1-4.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-011",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "DBMS",
+    "软件分类"
+   ],
+   "stem": "数据库管理系统(DBMS)是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一个完整的数据库应用系统"
+    },
+    {
+     "key": "B",
+     "text": "一组硬件"
+    },
+    {
+     "key": "C",
+     "text": "一组软件"
+    },
+    {
+     "key": "D",
+     "text": "既有硬件，也有软件"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 C。DBMS 如 SQL Server、MySQL、Oracle 都是安装在操作系统之上的系统软件，由一组程序（语言编译、查询处理、事务管理、存储管理等）构成，负责数据定义、操纵、运行管理与维护。A 项数据库应用系统是面向业务的上层系统，包含 DBMS 与应用软件，层次更高；B 项与 D 项把硬件也算进去，DBMS 本身不含硬件，硬件属于计算机系统，故 B、D 错误。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "1-4.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-012",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "DBMS",
+    "系统软件"
+   ],
+   "stem": "数据库管理系统(DBMS)是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "数学软件"
+    },
+    {
+     "key": "B",
+     "text": "应用软件"
+    },
+    {
+     "key": "C",
+     "text": "计算机辅助设计"
+    },
+    {
+     "key": "D",
+     "text": "系统软件"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 D。DBMS 位于用户与操作系统之间，向下管理物理存储、向上为应用程序提供数据访问接口，属于支撑其他软件运行的系统软件。A 项数学软件是用于数值计算的工具软件；B 项应用软件面向具体业务，DBMS 是应用软件运行的基础而不是应用软件；C 项计算机辅助设计属于应用领域软件，与数据管理无关。本题题干与上一题相同而选项不同，考查的都是 DBMS 在软件体系中的层次定位，须按选项逐一判断。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "1-4.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-013",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "DBMS功能",
+    "数据定义"
+   ],
+   "stem": "数据库管理系统(DBMS)的主要功能是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "修改数据库"
+    },
+    {
+     "key": "B",
+     "text": "定义数据库"
+    },
+    {
+     "key": "C",
+     "text": "应用数据库"
+    },
+    {
+     "key": "D",
+     "text": "保护数据库"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。DBMS 的首要功能是数据定义，即用数据定义语言建立、修改、删除数据库对象及其结构，此外还包括数据操纵、运行管理（并发控制、安全性检查、完整性检查、故障恢复）和数据库的建立与维护。“定义数据库”概括了 DBMS 的核心职能。A 项修改数据库只是数据操纵中的一项，范围太小；C 项“应用数据库”是应用程序做的事，DBMS 不负责编写业务应用；D 项保护数据库只对应安全与恢复的一部分功能。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "1-5.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-014",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "数据库定义"
+   ],
+   "stem": "____是存储在计算机内的有结构的数据集合。",
+   "options": [
+    {
+     "key": "A",
+     "text": "网络系统"
+    },
+    {
+     "key": "B",
+     "text": "数据库系统"
+    },
+    {
+     "key": "C",
+     "text": "操作系统"
+    },
+    {
+     "key": "D",
+     "text": "数据库"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 D。数据库的定义就是长期存储在计算机内、有组织、可共享的大量数据的集合，“有结构”指数据按一定数据模型组织并保存相互联系，因此与题干定义完全对应。A 项网络系统负责通信与资源共享；B 项数据库系统是包含数据库、DBMS、应用程序与人员的整体，范围比数据库大；C 项操作系统管理硬件与进程，都不是数据集合本身。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "1-5.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-015",
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "数据模型分类",
+    "层次模型"
+   ],
+   "stem": "按照传统的数据模型分类，数据库系统可以分为三种类型。",
+   "options": [
+    {
+     "key": "A",
+     "text": "大型、中型和小型"
+    },
+    {
+     "key": "B",
+     "text": "西文、中文和兼容"
+    },
+    {
+     "key": "C",
+     "text": "层次、网状和关系"
+    },
+    {
+     "key": "D",
+     "text": "数据、图形和多媒体"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 C。传统数据模型指层次模型、网状模型和关系模型，按所采用的数据模型划分，数据库相应分为层次数据库、网状数据库和关系数据库三类，当前主流是关系模型。A 项按规模划分，是容量与硬件角度的分类，与数据模型无关；B 项按字符集划分，属于编码层面；D 项按媒体类型划分，是应用领域的分类，题目问的是“传统的数据模型分类”，只有 C 项对应。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "1-5.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-016",
+   "type": "single",
+   "chapter": 5,
+   "tags": [
+    "E-R图",
+    "联系表示"
+   ],
+   "stem": "在E-R模型中，实体间的联系用____表示。",
+   "options": [
+    {
+     "key": "A",
+     "text": "矩形"
+    },
+    {
+     "key": "B",
+     "text": "直线"
+    },
+    {
+     "key": "C",
+     "text": "菱形"
+    },
+    {
+     "key": "D",
+     "text": "椭圆"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 C。E-R 图的三要素各有固定图形：实体用矩形，属性用椭圆，联系用菱形，实体与联系之间用实线连接，并在连线旁标注联系类型 1:1、1:n 或 m:n。A 项矩形表示实体；B 项实线只表示连接，本身不表示联系；D 项椭圆表示属性，主键属性名还要在名字下加下划线。牢记这三组图形的对应关系，画 E-R 图时才不会把联系画成实体。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "1-6.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-017",
+   "type": "single",
+   "chapter": 5,
+   "tags": [
+    "E-R转关系模式",
+    "多对多联系"
+   ],
+   "stem": "把实体-联系模型转换为关系模型时，实体之间多对多联系在关系模型中是通过____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "建立新的实体来实现"
+    },
+    {
+     "key": "B",
+     "text": "建立新的属性来实现"
+    },
+    {
+     "key": "C",
+     "text": "建立新的关键字来实现"
+    },
+    {
+     "key": "D",
+     "text": "建立新的关系来实现"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 D。多对多联系无法靠在某一端加外键表达，必须单独建立一个关系（表），其属性取两端实体的主键，再加上联系自身的属性（如选课联系的成绩），主键由两端主键组合而成，这两个属性同时还是外键。A 项新增实体是把联系误当成实体，会破坏原有语义；B 项仅增加属性无法记录每一对多的组合情况；C 项关键字是关系的组成部分，不是表达联系的手段。一对多联系才是在“多”端加外键、不新建关系。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "1-6.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-018",
+   "type": "single",
+   "chapter": 5,
+   "tags": [
+    "数据库设计阶段",
+    "概念结构设计"
+   ],
+   "stem": "在数据库设计中，用E-R图来描述信息结构但不涉及信息在计算机中的表示，它是数据库设计的____阶段。",
+   "options": [
+    {
+     "key": "A",
+     "text": "需求分析"
+    },
+    {
+     "key": "B",
+     "text": "概念设计"
+    },
+    {
+     "key": "C",
+     "text": "逻辑设计"
+    },
+    {
+     "key": "D",
+     "text": "物理设计"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。概念结构设计阶段用 E-R 模型描述现实世界的信息结构，成果是与具体 DBMS 无关的概念模型，不包含任何存储与实现的考虑。A 项需求分析阶段产出数据字典与数据流图，回答要处理哪些数据、做什么处理；C 项逻辑设计阶段才把 E-R 图转换为关系模式并做规范化处理；D 项物理设计阶段确定存储结构、存取方法与索引方案，与具体 DBMS 相关。六个阶段的先后与成果要一一对应记忆。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "1-6.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-019",
+   "type": "single",
+   "chapter": 3,
+   "tags": [
+    "计算列"
+   ],
+   "stem": "下列关于SQL Server中计算列的描述，正确的是？",
+   "options": [
+    {
+     "key": "A",
+     "text": "计算列需要手动插入和更新数据"
+    },
+    {
+     "key": "B",
+     "text": "计算列由其他列通过表达式自动计算得出，默认不占用物理存储空间"
+    },
+    {
+     "key": "C",
+     "text": "计算列的数据类型必须和参与计算的列类型完全一致"
+    },
+    {
+     "key": "D",
+     "text": "计算列不能作为查询的筛选条件"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。计算列是在建表或改表时用 AS 加表达式定义的列，其值由同一行的其他列自动算出，默认不实际占用物理存储空间，也不需要在 INSERT、UPDATE 中赋值，因此无需手动维护。A 项与“自动计算”相反；C 项错误，计算列的数据类型由表达式结果决定，可以与参与计算的列不同，例如两个 INT 列相加可得到 DECIMAL；D 项错误，计算列可以出现在 WHERE、ORDER BY 等子句中，持久化之后还可以在其上建立索引。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-020",
+   "type": "single",
+   "chapter": 3,
+   "tags": [
+    "UPDATE",
+    "WHERE子句"
+   ],
+   "stem": "在SQL中执行UPDATE语句时，如果忘记写WHERE子句，会产生什么后果？",
+   "options": [
+    {
+     "key": "A",
+     "text": "只更新表中第一行数据"
+    },
+    {
+     "key": "B",
+     "text": "更新表中符合默认条件的行"
+    },
+    {
+     "key": "C",
+     "text": "更新表中所有行的数据"
+    },
+    {
+     "key": "D",
+     "text": "语句报错无法执行"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 C。UPDATE 表名 SET 列=值 缺少 WHERE 时没有任何行过滤条件，条件恒为真，DBMS 会对整张表的每一行执行赋值，数据被大面积覆盖，这是实际工作中最常见也最危险的误操作。A 项错误，SQL 面向集合处理，不会只改第一行；B 项没有“默认条件”这种机制，省略 WHERE 等价于条件恒真；D 项错误，语句语法合法，能正常执行并返回受影响行数，所以正确做法是先 SELECT 验证条件，再执行 UPDATE。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-021",
+   "type": "single",
+   "chapter": 3,
+   "tags": [
+    "DROP TABLE",
+    "外键依赖"
+   ],
+   "stem": "当尝试使用DROP TABLE删除一张被其他表外键引用的表时，通常会发生什么情况？",
+   "options": [
+    {
+     "key": "A",
+     "text": "自动删除引用该表的外键约束后成功删除表"
+    },
+    {
+     "key": "B",
+     "text": "删除操作失败，提示存在外键依赖"
+    },
+    {
+     "key": "C",
+     "text": "自动级联删除引用该表的所有子表数据后删除表"
+    },
+    {
+     "key": "D",
+     "text": "仅删除表中的数据，保留表结构"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。被参照表的主键仍被子表外键引用时，DROP TABLE 会因违反参照完整性而被拒绝，DBMS 提示存在依赖对象，必须先删除外键约束或先删除子表。A 项错误，删除约束是显式操作，系统不会自动帮你删除；C 项错误，级联删除只在定义 ON DELETE CASCADE 并对数据执行 DELETE 时生效，DROP TABLE 不会连带删除子表；D 项错误，只删数据、保留结构是 DELETE 或 TRUNCATE 的语义。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-2.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-022",
+   "type": "single",
+   "chapter": 3,
+   "tags": [
+    "WHERE与HAVING",
+    "分组查询"
+   ],
+   "stem": "下列关于SQL中WHERE和HAVING子句的描述，正确的是？",
+   "options": [
+    {
+     "key": "A",
+     "text": "WHERE在分组之后对结果进行筛选，HAVING在分组之前对行进行筛选"
+    },
+    {
+     "key": "B",
+     "text": "WHERE在分组之前对行进行筛选，HAVING在分组之后对分组结果进行筛选"
+    },
+    {
+     "key": "C",
+     "text": "WHERE和HAVING都可以直接使用聚合函数作为筛选条件"
+    },
+    {
+     "key": "D",
+     "text": "HAVING子句不能和GROUP BY子句分开单独使用"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。查询执行顺序是 FROM→WHERE→GROUP BY→HAVING→SELECT→ORDER BY，WHERE 在分组前逐行过滤原始数据、不能使用聚合函数；HAVING 在分组后按组过滤、可以使用聚合函数。A 项把两者的顺序说反；C 项错误，WHERE 阶段还没有分组结果，聚合函数没有可统计的行组，这也是“WHERE 里为什么不能用 COUNT”的原因；D 项错误，HAVING 可以脱离 GROUP BY 使用，此时把整个结果集视作一组，如 HAVING COUNT(*)>10。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-2.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-023",
+   "type": "single",
+   "chapter": 6,
+   "tags": [
+    "2NF",
+    "部分函数依赖"
+   ],
+   "stem": "消除了部分函数依赖的1NF模式，必定是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "BCNF"
+    },
+    {
+     "key": "B",
+     "text": "2NF"
+    },
+    {
+     "key": "C",
+     "text": "1NF"
+    },
+    {
+     "key": "D",
+     "text": "3NF"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。2NF 的定义就是在 1NF 基础上消除非主属性对候选码的部分函数依赖，因此“消除了部分函数依赖的 1NF 模式”恰好满足 2NF 的条件。A 项 BCNF 要求每个决定因素都包含候选码，比 2NF 严得多；C 项 1NF 只要求属性不可再分，原本的前提不是结论；D 项 3NF 还要消除传递函数依赖，2NF 中仍可能存在传递依赖，例如 A→B、B→C 的情形，所以不一定是 3NF。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "3-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-024",
+   "type": "single",
+   "chapter": 6,
+   "tags": [
+    "候选码",
+    "传递函数依赖",
+    "2NF"
+   ],
+   "stem": "设有关系模式R(A,B,C,D)，其数据依赖集F={AB→C,C→D}，则关系模式R的规范化程度最高达到____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "3NF"
+    },
+    {
+     "key": "B",
+     "text": "BCNF"
+    },
+    {
+     "key": "C",
+     "text": "2NF"
+    },
+    {
+     "key": "D",
+     "text": "1NF"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 C。AB 的闭包为 ABCD，且 A、B 单独都不能决定全部属性，所以候选码是 AB。AB→C 中 C 完全依赖于组合码，不存在部分依赖，故满足 2NF；但 C→D 使非主属性 D 经 C 传递依赖于候选码 AB，存在传递函数依赖，故不满足 3NF 与 BCNF。A 项 3NF 要求消除传递依赖，不成立；B 项 BCNF 要求每个决定因素都含候选码，而 C 不含 AB；D 项 1NF 太低，实际已达到 2NF。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "3-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-025",
+   "type": "single",
+   "chapter": 6,
+   "tags": [
+    "候选码",
+    "属性闭包"
+   ],
+   "stem": "已知关系模式R(A,B,C,D,E)及其函数依赖集F={A→D,B→C,E→A}，则该关系模式的候选码为____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "AB"
+    },
+    {
+     "key": "B",
+     "text": "AE"
+    },
+    {
+     "key": "C",
+     "text": "BE"
+    },
+    {
+     "key": "D",
+     "text": "ABE"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 C。求候选码要看谁能推出全部属性：B 与 E 联合的闭包 BE+，先由 E→A 得到 A，再由 A→D 得到 D，再由 B→C 得到 C，于是 BE+={A,B,C,D,E}=U。再验证最小性：E 单独推出 A、D 得不到 B、C；B 单独推出 C 得不到 A、D、E，故 BE 不含多余属性，是候选码。A 项 AB 推不出 E；B 项 AE 推不出 B、C；D 项 ABE 含多余属性 B 之外的 E，不是最小属性组。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "3-2.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-026",
+   "type": "single",
+   "chapter": 6,
+   "tags": [
+    "2NF",
+    "范式定义"
+   ],
+   "stem": "2NF是在1NF的基础上消除了____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "非主属性对码的部分函数依赖"
+    },
+    {
+     "key": "B",
+     "text": "非主属性对码的传递函数依赖"
+    },
+    {
+     "key": "C",
+     "text": "主属性对码的部分函数依赖"
+    },
+    {
+     "key": "D",
+     "text": "多值依赖"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 A。各级范式的递进关系有固定口径：1NF 消除属性可再分，2NF 消除非主属性对码的部分函数依赖，3NF 消除非主属性对码的传递函数依赖，BCNF 要求每个决定因素都包含候选码。因此 A 项正是 2NF 的定义。B 项是 3NF 的内容；C 项说法本身不成立，部分函数依赖讲的正是非主属性对组合码的一部分的依赖，主属性不存在“对码的部分依赖”这一提法；D 项多值依赖属于 4NF 要处理的问题。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "4-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-027",
+   "type": "single",
+   "chapter": 6,
+   "tags": [
+    "3NF",
+    "传递函数依赖"
+   ],
+   "stem": "3NF是在2NF的基础上消除了____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "非主属性对码的部分函数依赖"
+    },
+    {
+     "key": "B",
+     "text": "非主属性对码的传递函数依赖"
+    },
+    {
+     "key": "C",
+     "text": "主属性对码的传递函数依赖"
+    },
+    {
+     "key": "D",
+     "text": "主属性对非主属性的依赖"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。3NF 的定义是在 2NF 基础上消除非主属性对候选码的传递函数依赖，例如存在 A→B、B→C 且 B 不决定 A 时，C 传递依赖于 A，必须把 B、C 拆出独立成表。A 项是 2NF 已完成的工作；C 项不成立，主属性之间的依赖是 3NF 允许的，正是这一点使 3NF 弱于 BCNF；D 项“主属性对非主属性的依赖”不是范式的规范表述。记忆要点是：2NF 管部分依赖，3NF 管传递依赖，BCNF 管决定因素。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "4-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-028",
+   "type": "single",
+   "chapter": 6,
+   "tags": [
+    "主属性",
+    "候选码"
+   ],
+   "stem": "包含在任何一个候选码中的属性称为____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "主属性"
+    },
+    {
+     "key": "B",
+     "text": "非主属性"
+    },
+    {
+     "key": "C",
+     "text": "外键"
+    },
+    {
+     "key": "D",
+     "text": "超键"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 A。若一个属性出现在关系的某个候选码中，就称为主属性；不出现在任何候选码中的属性称为非主属性。这个区分是判断 2NF、3NF 的前提：部分依赖、传递依赖都只针对非主属性而言。B 项非主属性正好相反；C 项外键是引用其他关系主键的属性，与是否属于本关系候选码无关；D 项超键是能唯一标识元组的属性组，是集合概念，不是单个属性的称谓。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "4-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-029",
+   "type": "single",
+   "chapter": 6,
+   "tags": [
+    "传递函数依赖",
+    "2NF"
+   ],
+   "stem": "关系模式R(学号,姓名,系名,系主任)，已知学号→姓名、学号→系名、系名→系主任，R最高属于____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "1NF"
+    },
+    {
+     "key": "B",
+     "text": "2NF"
+    },
+    {
+     "key": "C",
+     "text": "3NF"
+    },
+    {
+     "key": "D",
+     "text": "BCNF"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。学号的闭包包含全部属性，且学号是单属性候选码，不存在非主属性对组合码的部分依赖，因此满足 2NF；但系名→系主任使系主任经系名传递依赖于学号，存在传递函数依赖，因此不满足 3NF 与 BCNF，最高只能达到 2NF。A 项 1NF 偏低，实际已满足 2NF；C 项 3NF 要求消除传递依赖，不成立；D 项 BCNF 要求每个决定因素都含候选码，系名不是候选码，故不满足。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "4-2.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-030",
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "事务",
+    "持久性",
+    "ACID"
+   ],
+   "stem": "事务一旦提交，即使系统随后崩溃，其结果也不会丢失。这体现的是事务的____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "原子性"
+    },
+    {
+     "key": "B",
+     "text": "一致性"
+    },
+    {
+     "key": "C",
+     "text": "隔离性"
+    },
+    {
+     "key": "D",
+     "text": "持久性"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 D。持久性指事务一旦提交，它对数据库的修改就是永久性的，之后的故障不会让已提交的结果丢失，实现上依靠日志的重做（REDO）把已提交但未写入磁盘的修改补写回库。A 项原子性指事务的操作要么全做要么全不做；B 项一致性指事务把数据库从一个一致状态转到另一个一致状态；C 项隔离性指并发事务之间互不干扰。ACID 中一致性是目的，原子性、隔离性、持久性是保证一致性的手段。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "5-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-031",
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "封锁",
+    "S锁",
+    "X锁"
+   ],
+   "stem": "某事务已经对数据对象加了S锁，此时另一个事务想对该对象加X锁，结果是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "可以立即加上"
+    },
+    {
+     "key": "B",
+     "text": "必须等前一个事务释放S锁之后才能加"
+    },
+    {
+     "key": "C",
+     "text": "自动升级为S锁"
+    },
+    {
+     "key": "D",
+     "text": "数据库自动回滚该事务"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。共享锁 S 锁之间相容，允许多个事务同时读；但 S 锁与排它锁 X 锁不相容，一个对象上已有 S 锁时，其他事务申请 X 锁必须等待，直到所有持有 S 锁的事务释放锁，这保证了写操作不会与读操作交错。A 项错误，X 锁要求独占，不能立即加上；C 项错误，锁的类型不能自动从 X 降级为 S，锁升级是 S 升为 X 而不是反向；D 项错误，申请不成只是阻塞等待，DBMS 不会因此自动回滚事务。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "5-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-032",
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "封锁协议",
+    "丢失修改"
+   ],
+   "stem": "一级封锁协议能够解决的问题是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "丢失修改"
+    },
+    {
+     "key": "B",
+     "text": "不可重复读"
+    },
+    {
+     "key": "C",
+     "text": "读脏数据"
+    },
+    {
+     "key": "D",
+     "text": "死锁"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 A。一级封锁协议要求事务在修改数据前必须先加 X 锁并保持到事务结束，从而防止两个事务同时修改同一数据、后提交者覆盖先提交者的结果，即防止丢失修改。B 项不可重复读要靠二级封锁协议（读时加 S 锁、读完即释放）解决；C 项读脏数据要靠三级封锁协议（读时加 S 锁并保持到事务结束）解决；D 项死锁是封锁不当引起的后果，任何封锁协议都不能消除死锁，只能预防或检测解除。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "5-1.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-033",
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "不可重复读",
+    "并发异常"
+   ],
+   "stem": "事务T1第一次读某学生的成绩是80，事务T2把成绩改成90并提交后，T1再读同一行变成90。这种现象属于____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "丢失修改"
+    },
+    {
+     "key": "B",
+     "text": "不可重复读"
+    },
+    {
+     "key": "C",
+     "text": "读脏数据"
+    },
+    {
+     "key": "D",
+     "text": "幻读"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 B。同一事务两次读同一数据得到不同结果，说明两次读之间其他事务修改并提交了该数据，这正是不可重复读。A 项丢失修改是两个事务都改、后者覆盖前者的更新，本题 T2 是修改方、T1 只是读；C 项读脏数据要求读到的是尚未提交的值，本题 T2 已提交；D 项幻读指同一查询两次得到的行数不同，通常是插入或删除造成的，而不是同一行取值变化。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "5-2.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-034",
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "S锁",
+    "X锁",
+    "相容性"
+   ],
+   "stem": "下列关于S锁和X锁的说法，正确的是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一个数据对象加了S锁后，其他事务还可以对它加S锁"
+    },
+    {
+     "key": "B",
+     "text": "一个数据对象加了S锁后，其他事务可以立刻对它加X锁"
+    },
+    {
+     "key": "C",
+     "text": "一个数据对象加了X锁后，其他事务还可以对它加S锁"
+    },
+    {
+     "key": "D",
+     "text": "S锁和X锁的作用完全相同"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 A。S 锁是共享锁，只允许读，多个事务可以对同一对象同时加 S 锁，相容矩阵中 S 与 S 相容。B 项错误，S 与 X 不相容，已有 S 锁时 X 锁必须等待；C 项错误，X 锁独占，加了 X 锁后其他事务既不能加 S 也不能加 X；D 项错误，S 锁支持并发读、X 锁排斥一切其他锁，作用完全不同，混淆二者会直接导致并发控制的判断错误。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "5-2.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-single-035",
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "隔离级别"
+   ],
+   "stem": "下列隔离级别由低到高排列正确的是____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "未提交读、已提交读、可重复读、可串行化"
+    },
+    {
+     "key": "B",
+     "text": "已提交读、未提交读、可重复读、可串行化"
+    },
+    {
+     "key": "C",
+     "text": "可重复读、已提交读、未提交读、可串行化"
+    },
+    {
+     "key": "D",
+     "text": "未提交读、可重复读、已提交读、可串行化"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 A。SQL 标准定义四个隔离级别，由低到高依次为读未提交、读已提交、可重复读、可串行化，级别越高一致性越好、并发性能越低。B 项把读已提交与读未提交的顺序颠倒；C 项把可重复读排到最低，完全错误；D 项把可重复读放在读已提交之前，顺序也不对。可记的口诀是：级别越高，能避免的并发异常越多，但事务之间的并发度越低。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "5-2.png",
+    "section": "一、单选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-multiple-001",
+   "type": "multiple",
+   "chapter": 3,
+   "tags": [
+    "CREATE DATABASE",
+    "数据库文件"
+   ],
+   "stem": "使用CREATE DATABASE创建数据库时，可以指定以下哪些属性？",
+   "options": [
+    {
+     "key": "A",
+     "text": "数据文件和日志文件的存储位置"
+    },
+    {
+     "key": "B",
+     "text": "文件的初始大小"
+    },
+    {
+     "key": "C",
+     "text": "文件的增长方式"
+    },
+    {
+     "key": "D",
+     "text": "文件的最大大小限制"
+    }
+   ],
+   "answers": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 ABCD。CREATE DATABASE 不仅能给数据库命名，还能在 ON、LOG ON 子句中定义数据文件和日志文件的逻辑名、物理存放位置、初始大小 SIZE、增长方式 FILEGROWTH 和最大大小限制 MAXSIZE。A 项位置、B 项初始大小、C 项增长方式、D 项最大大小都属于可用参数，四项全选。若只写数据库名，各文件按模型库的默认配置建立，但“能否指定”与“是否默认”是两回事，不能因为可以省略就否定这些属性可被指定。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-3.png",
+    "section": "二、多选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-multiple-002",
+   "type": "multiple",
+   "chapter": 3,
+   "tags": [
+    "索引",
+    "性能"
+   ],
+   "stem": "下列关于数据库索引的描述，正确的有？",
+   "options": [
+    {
+     "key": "A",
+     "text": "创建索引可以提升数据查询的速度"
+    },
+    {
+     "key": "B",
+     "text": "索引会降低表上INSERT、UPDATE、DELETE操作的性能"
+    },
+    {
+     "key": "C",
+     "text": "表上的索引数量越多，数据库整体性能一定越好"
+    },
+    {
+     "key": "D",
+     "text": "可以使用DROP INDEX语句删除不需要的索引"
+    }
+   ],
+   "answers": [
+    "A",
+    "B",
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 ABD。A 项正确，索引是有序的辅助结构，可把全表扫描变为索引查找，加快 WHERE 过滤、连接与排序；B 项正确，每次插入、删除、更新都要同步维护索引项，索引越多写操作代价越大；D 项正确，DROP INDEX 表名.索引名 可删除不再需要的索引。C 项错误，索引占用存储空间、增加维护成本，更新频繁或选择性很低的列建索引得不偿失，“越多越好”“一定”这类绝对化说法不成立。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-3.png",
+    "section": "二、多选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-multiple-003",
+   "type": "multiple",
+   "chapter": 3,
+   "tags": [
+    "聚合函数"
+   ],
+   "stem": "下列属于SQL标准聚合函数的有？",
+   "options": [
+    {
+     "key": "A",
+     "text": "COUNT()"
+    },
+    {
+     "key": "B",
+     "text": "SUM()"
+    },
+    {
+     "key": "C",
+     "text": "AVG()"
+    },
+    {
+     "key": "D",
+     "text": "TRIM()"
+    }
+   ],
+   "answers": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 ABC。聚合函数对一组值统计出一个结果，SQL 标准的五个是 COUNT 计数、SUM 求和、AVG 平均、MAX、MIN，除 COUNT 外一般忽略空值。A、B、C 三项均在此列。D 项 TRIM() 是字符串处理函数，用于去掉字符串首尾空格，作用对象是单个值而不是一组值，也不做统计，因此不属于聚合函数；同类的干扰项还有 UPPER、SUBSTRING、CONVERT 等标量函数。区分要点是：聚合函数的参数是一组行、返回一个汇总值。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-4.png",
+    "section": "二、多选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-multiple-004",
+   "type": "multiple",
+   "chapter": 3,
+   "tags": [
+    "ALTER TABLE",
+    "表结构修改"
+   ],
+   "stem": "ALTER TABLE语句可以实现以下哪些操作？",
+   "options": [
+    {
+     "key": "A",
+     "text": "为表增加新的列"
+    },
+    {
+     "key": "B",
+     "text": "修改已有列的数据类型"
+    },
+    {
+     "key": "C",
+     "text": "删除表中不需要的列"
+    },
+    {
+     "key": "D",
+     "text": "为表添加或删除约束"
+    }
+   ],
+   "answers": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 ABCD。ALTER TABLE 是修改表结构的语句，常用子句有 ADD 增加列、ALTER COLUMN 修改列的数据类型与长度、DROP COLUMN 删除列、ADD CONSTRAINT 与 DROP CONSTRAINT 增加删除约束。A、B、C、D 四项都在其能力范围内。需注意修改列定义时可能因数据不兼容或已有依赖而失败，删除列会连带删除该列上的约束与索引，因此这类操作要先评估影响并在测试库验证，避免影响生产数据。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-4.png",
+    "section": "二、多选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-multiple-005",
+   "type": "multiple",
+   "chapter": 6,
+   "tags": [
+    "Armstrong公理",
+    "函数依赖推理"
+   ],
+   "stem": "Armstrong公理系统包括____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "自反律"
+    },
+    {
+     "key": "B",
+     "text": "增广律"
+    },
+    {
+     "key": "C",
+     "text": "传递律"
+    },
+    {
+     "key": "D",
+     "text": "结合律"
+    }
+   ],
+   "answers": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 ABC。Armstrong 公理系统由三条基本推理规则组成：自反律（若 Y 包含于 X，则 X→Y）、增广律（若 X→Y，则 XZ→YZ）、传递律（若 X→Y、Y→Z，则 X→Z），A、B、C 三项正是这三条，是函数依赖推理的完备基础。D 项结合律不是 Armstrong 公理，它属于关系代数中并、交、笛卡尔积这类运算的性质，被放在选项里属于学科混淆的干扰项。由这三条还可以导出合并、分解、伪传递等规则。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "3-2.png",
+    "section": "二、多选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-multiple-006",
+   "type": "multiple",
+   "chapter": 6,
+   "tags": [
+    "函数依赖",
+    "数据异常"
+   ],
+   "stem": "关系模式存在部分函数依赖或传递函数依赖时，可能带来的问题有____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "数据冗余"
+    },
+    {
+     "key": "B",
+     "text": "插入异常"
+    },
+    {
+     "key": "C",
+     "text": "删除异常"
+    },
+    {
+     "key": "D",
+     "text": "修改异常"
+    }
+   ],
+   "answers": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 ABCD。非规范化带来的四类问题通常一起出现：数据冗余（同一事实在多行重复存放）、插入异常（缺少某些属性就无法插入新元组）、删除异常（删一行会连带丢失不该丢的信息）、修改异常（一处修改要同步多处，漏改即不一致）。A、B、C、D 全部入选。规范化的目的正是消除这些异常，但过度分解会增加连接代价，因此实际设计要在冗余与连接开销之间权衡，而不是一味追求最高范式。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "4-2.png",
+    "section": "二、多选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-multiple-007",
+   "type": "multiple",
+   "chapter": 4,
+   "tags": [
+    "并发控制",
+    "并发异常"
+   ],
+   "stem": "并发操作如果不加控制，可能带来的问题有____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "丢失修改"
+    },
+    {
+     "key": "B",
+     "text": "不可重复读"
+    },
+    {
+     "key": "C",
+     "text": "读脏数据"
+    },
+    {
+     "key": "D",
+     "text": "数据文件物理损坏"
+    }
+   ],
+   "answers": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "正确答案是 ABC。并发不加控制会产生四类典型异常：丢失修改、不可重复读、读脏数据、幻读，A、B、C 三项都在其中。D 项数据文件物理损坏属于存储介质故障，是硬件或操作系统层面的故障，与并发调度是否加控制无关，靠备份与日志恢复处理，而不是靠封锁或隔离级别解决。区分要点是：并发异常由事务交叉执行引起，物理损坏由设备故障引起，两者属于不同章节的问题。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "5-3.png",
+    "section": "二、多选题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-001",
+   "type": "judge",
+   "chapter": 3,
+   "tags": [
+    "视图",
+    "ORDER BY"
+   ],
+   "stem": "创建视图时，视图定义的SELECT语句中无论什么情况都绝对不能包含ORDER BY子句。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "",
+   "explanation": "该说法错误。SQL Server 创建视图时并不禁止 ORDER BY，只是单独使用它没有实际意义，因为视图本身不保证返回顺序；但如果同时配合 TOP 等子句，ORDER BY 就是合法的，用来确定取哪些行。所以“无论什么情况都绝对不能包含”过于绝对。正确表述是：视图定义中一般不用 ORDER BY 控制显示顺序，需要排序时应在查询视图的外部 SELECT 语句中写 ORDER BY。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-5.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-002",
+   "type": "judge",
+   "chapter": 3,
+   "tags": [
+    "DROP DATABASE",
+    "事务回滚"
+   ],
+   "stem": "执行DROP DATABASE语句删除数据库后，可以通过事务回滚恢复被删除的数据库和文件。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "",
+   "explanation": "该说法错误。DROP DATABASE 删除的是数据库本身及其数据文件和日志文件，属于立即提交的 DDL 操作，不在用户事务的控制范围内，无法用 ROLLBACK 撤销。正确表述是：删除数据库前必须确认已备份，删除之后只能依靠之前的备份文件与日志恢复。这与 DELETE 只删数据、可在事务中回滚有本质区别，也提醒我们 DDL 语句要慎用、先备份再执行。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-5.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-003",
+   "type": "judge",
+   "chapter": 3,
+   "tags": [
+    "DELETE",
+    "表结构"
+   ],
+   "stem": "执行不带WHERE子句的DELETE语句会删除整张表的结构和所有数据。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "",
+   "explanation": "该说法错误。DELETE FROM 表名 不带 WHERE 只删除表中所有行，表的结构、列定义、约束和索引都完整保留，执行后表变成空表但仍然存在。删除表结构要用 DROP TABLE，快速清空数据可用 TRUNCATE TABLE。正确表述是：不带 WHERE 的 DELETE 删除全部数据、保留表结构，并且可以在事务中回滚；DROP TABLE 才删除结构连同全部数据，且不可回滚。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "2-5.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-004",
+   "type": "judge",
+   "chapter": 3,
+   "tags": [
+    "DISTINCT",
+    "去重"
+   ],
+   "stem": "SELECT DISTINCT子句的作用是去掉查询结果集中的重复行。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "",
+   "explanation": "该说法正确。DISTINCT 作用于整个选择列表，把选择列取值组合完全相同的行合并成一行，返回唯一的行组合。要注意它按所有列的组合比较，而不是按单个列比较，因此 SELECT DISTINCT 系别, 姓名 与 SELECT DISTINCT 系别 的含义完全不同；去重发生在 SELECT 之后、ORDER BY 之前，另外 DISTINCT 与聚合函数、多个列同时出现时也要按语法规则书写。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "2-6.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-005",
+   "type": "judge",
+   "chapter": 6,
+   "tags": [
+    "3NF",
+    "非主属性"
+   ],
+   "stem": "若关系模式R中没有非主属性，则R满足3NF。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "",
+   "explanation": "该说法正确。3NF 的要求是每个非主属性既不传递依赖也不部分依赖于候选码；若关系中根本没有非主属性，即所有属性都是主属性（主码为全码的情形），这个约束就没有需要检查的对象，条件自动成立。这类关系典型如多对多联系转换出的关系，其属性全部来自两端主键。需要提醒的是，满足 3NF 并不等于满足 BCNF，此时仍可能存在主属性之间的依赖，需要进一步按 BCNF 检查决定因素。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "3-3.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-006",
+   "type": "judge",
+   "chapter": 6,
+   "tags": [
+    "BCNF",
+    "全码"
+   ],
+   "stem": "若关系模式R的主码是全码，则满足BCNF。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "",
+   "explanation": "该说法正确。BCNF 要求每个决定因素都包含候选码；若主码是全码，即全部属性构成候选码，那么任何函数依赖 X→Y 中的 X 都必然包含于全体属性之中、从而包含候选码的某些属性，无法构成“决定因素不含候选码”的情形，条件自动满足。这是 BCNF 判定中的一个常用结论；同时因为全码关系中不存在非主属性，它当然也满足 3NF，可见 BCNF 强于 3NF 的方向由本题与相关判断题共同印证。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "3-3.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-007",
+   "type": "judge",
+   "chapter": 6,
+   "tags": [
+    "函数依赖定义"
+   ],
+   "stem": "函数依赖指的是关系模式R的某个或者某些关系满足的约束条件。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "",
+   "explanation": "该说法错误。函数依赖是关系模式层面上的约束，指关系模式 R 的所有具体关系（元组集合）都必须满足的条件，而不是“某个或某些关系”恰好满足。正确表述是：对关系模式 R 的任一具体关系 r，若 X 的值确定后 Y 的值也随之唯一确定，则称 X→Y 成立。这一区分很重要：判断一个依赖是否成立要看全部实例，抽样个别关系就下结论会得出错误结论。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "3-3.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-008",
+   "type": "judge",
+   "chapter": 6,
+   "tags": [
+    "无损分解",
+    "模式分解"
+   ],
+   "stem": "设R(U,F)有分解ρ={R1,R2}，则F、ρ相对于F是无损分解的充分必要条件是：U1∩U2→U1-U2∈F+或U1∩U2→U2-U1∈F+。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "",
+   "explanation": "该说法正确。二元分解的无损连接判定有现成定理：分解 ρ={R1,R2} 相对于 F 是无损的，当且仅当交集属性 U1∩U2 在 F 的闭包中能决定 U1-U2 或 U2-U1。直观理解是，公共属性若能在其中一侧充当“码”，连接时就能把被拆开的属性重新唯一地还原，不丢失也不多生出元组。多于两个子模式时该定理不能直接套用，要用表格法（Chase 算法）判定。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "3-4.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-009",
+   "type": "judge",
+   "chapter": 6,
+   "tags": [
+    "2NF",
+    "部分函数依赖"
+   ],
+   "stem": "关系模式不满足2NF，则一定存在“非主属性对候选码的局部依赖”。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "",
+   "explanation": "该说法正确。2NF 的定义是：关系满足 1NF，且不存在非主属性对候选码的部分函数依赖（局部依赖）。因此一个为 1NF 的关系若不满足 2NF，按定义必然存在某个非主属性只依赖组合码的一部分。要注意“局部依赖”与“部分函数依赖”是同义表述，且只有在候选码由多个属性组成时才可能出现；单属性候选码的关系一定满足 2NF。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "3-4.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-010",
+   "type": "judge",
+   "chapter": 6,
+   "tags": [
+    "BCNF",
+    "3NF"
+   ],
+   "stem": "满足BCNF的关系模式一定满足3NF。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "",
+   "explanation": "该说法正确。BCNF 要求每个决定因素都包含候选码，比 3NF 更严格：3NF 允许“主属性之间存在依赖”的情形，BCNF 不允许，因此 BCNF 是 3NF 的子集，满足 BCNF 必然满足 3NF。理解方向很关键：判定顺序应从 1NF 逐级向上，BCNF 最强、1NF 最弱。若反过来说“满足 3NF 一定满足 BCNF”就是错误的，正是下一题要考查的易错点。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "4-3.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-011",
+   "type": "judge",
+   "chapter": 6,
+   "tags": [
+    "3NF与BCNF"
+   ],
+   "stem": "满足3NF的关系模式一定满足BCNF。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "",
+   "explanation": "该说法错误。3NF 只要求非主属性不部分依赖、不传递依赖于候选码，允许主属性之间存在依赖；BCNF 要求每个决定因素都包含候选码，约束更强。典型反例：关系模式 R(学生,课程,教师)，一个学生选一门课只有一个教师，一个教师只教一门课，此时候选码为(学生,课程)与(教师,课程)，教师→课程的决定因素不含候选码，故只满足 3NF 不满足 BCNF。正确表述是：满足 BCNF 一定满足 3NF，反之不成立。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "4-3.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-012",
+   "type": "judge",
+   "chapter": 6,
+   "tags": [
+    "候选码"
+   ],
+   "stem": "一个关系模式可以有多个候选码。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "",
+   "explanation": "该说法正确。候选码是不含多余属性且能唯一标识元组的属性组，同一关系中能唯一标识元组的极小属性组往往不止一个，例如学生关系中学号与身份证号都可以作为候选码。选定其中一个作为主键后，其余候选码称为候选键或备用键，可以建立唯一索引加以约束。要区分的是：一个关系只能有一个主键，但可以有多个候选码，也只有一个主码（即选定的那个候选码）。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "4-3.png",
+    "section": "三、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-judge-013",
+   "type": "judge",
+   "chapter": 4,
+   "tags": [
+    "脏读",
+    "并发异常"
+   ],
+   "stem": "读脏数据是指一个事务读到了另一个事务尚未提交的数据。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "",
+   "explanation": "该说法正确。脏读（读脏数据）指一个事务读取了另一个事务已经修改但尚未提交的数据，若那个事务随后回滚，则读到的值从未真正生效，基于它做的判断和计算全部失效。与之相邻的概念要区分清楚：不可重复读是同一事务两次读同一数据结果不同；幻读是同一查询两次得到行数不同；丢失修改是两个事务同时改、后提交覆盖先提交。隔离级别提高到读已提交即可避免脏读。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "5-4.png",
+    "section": "四、判断题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-blank-001",
+   "type": "blank",
+   "chapter": 3,
+   "tags": [
+    "SELECT基本结构"
+   ],
+   "stem": "SQL中最基本的SELECT查询三段式结构是SELECT、____、WHERE。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "FROM"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "答案是 FROM。SELECT 查询的基本骨架是“SELECT 选择列 FROM 数据来源表 WHERE 过滤条件”，FROM 子句指明从哪张表、视图或子查询中取数，是所有查询必需的部分，没有 FROM 就不知道数据来自何处。三段式的书写顺序是 SELECT、FROM、WHERE，而实际执行顺序是 FROM→WHERE→SELECT→ORDER BY，两者不同，正是这一点解释了“为什么 WHERE 中不能引用 SELECT 里定义的列别名”，也解释了分组、排序为何发生在选择之后。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "2-6.png",
+    "section": "四、填空题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-blank-002",
+   "type": "blank",
+   "chapter": 3,
+   "tags": [
+    "相关子查询"
+   ],
+   "stem": "相关子查询的执行特点是：外层查询每处理一行数据，____就会重新执行一次。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "子查询"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "答案是 子查询。相关子查询的子查询体内引用了外层查询的列，其取值依赖外层当前行，因此外层每遍历一行，子查询都要带着这一行的值重新求值一次，代价较高，但能表达“与外层当前行比较”的语义，如 WHERE 成绩 > (SELECT AVG(成绩) FROM sc WHERE sc.学号=外层学号)。与之相对的不相关子查询只求值一次，结果可缓存复用，这也是相关子查询在数据量大时较慢、常被改写为连接查询的原因。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-7.png",
+    "section": "四、填空题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-blank-003",
+   "type": "blank",
+   "chapter": 3,
+   "tags": [
+    "自连接"
+   ],
+   "stem": "对同一张表进行自连接查询时，必须为表指定不同的____来区分两个逻辑实例。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "别名",
+     "表别名",
+     "别名（alias）"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "答案是 别名（表别名）。自连接把同一张表当作两个逻辑实例参与连接，若不指定别名，两个实例同名会导致列引用产生歧义，DBMS 无法判断某个列来自哪一侧，语句报错或结果错误；给两侧分别起别名（如 e、m）后，用“别名.列名”就能明确指示。自连接常用于查找上下级关系、同部门同事、比较同一表中两行取值等场景，也可用于“查询与某学生同系的同学”这类需要把表与自己比较的题目。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-7.png",
+    "section": "四、填空题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-blank-004",
+   "type": "blank",
+   "chapter": 3,
+   "tags": [
+    "ORDER BY",
+    "排序"
+   ],
+   "stem": "ORDER BY子句中，默认的排序方式是____（填ASC或DESC）。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "ASC",
+     "升序",
+     "ASC（升序）"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "答案是 ASC。ORDER BY 未显式写出方向时按 ASC 升序排列，即数值从小到大、字符串按排序规则由前到后；DESC 表示降序。多列排序时每列可单独指定方向，如 ORDER BY 系别 ASC, 成绩 DESC，先按系别升序、系别相同再按成绩降序。需要强调的是排序只改变显示顺序、不改变结果集内容，且排序发生在 SELECT 之后，因此可以使用选择列表中的别名参与排序。",
+   "images": [],
+   "difficulty": 1,
+   "status": "ok",
+   "source": {
+    "doc": "2-7.png",
+    "section": "四、填空题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-blank-005",
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "事务",
+    "保存点",
+    "ROLLBACK"
+   ],
+   "stem": "在事务中要回滚到某个保存点，应使用的语句是____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "ROLLBACK TRANSACTION 保存点名",
+     "ROLLBACK TRANSACTION <保存点名>",
+     "ROLLBACK TRANSACTION 保存点名称"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "",
+   "explanation": "答案是 ROLLBACK TRANSACTION 保存点名。SQL Server 中用 SAVE TRANSACTION 保存点名称 设置保存点，之后若只想撤销保存点之后的修改、保留之前的操作，就用 ROLLBACK TRANSACTION 保存点名称。它与 ROLLBACK TRANSACTION 不带名称的区别是：后者回滚整个事务，前者只回滚到保存点，事务仍在未结束状态、后续仍可继续执行。保存点机制适合长事务中分步撤销，可避免一次误操作导致整个事务全部作废。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "5-3.png",
+    "section": "三、填空题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-001",
+   "type": "short",
+   "chapter": 2,
+   "tags": [
+    "关系代数",
+    "选择与投影",
+    "除运算"
+   ],
+   "stem": "设有如下所示的三个关系S、C和SC。S（学号，姓名，年龄，性别，籍贯），C（课程号，课程名，教师，办公室），SC（学号，课程号，成绩）。用关系代数表达式表示下列要求。(1)检索籍贯为上海的学生姓名、学号和选修的课程号。(2)检索选修操作系统课程的学生姓名、课程号和成绩。(3)检索选修了全部课程的学生姓名、年龄。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "（1）π姓名,学号,课程号(σ籍贯='上海'(S) ⋈ SC)\n　也可写成下标形式：π2,1,6(σ籍贯='上海'(S ⋈ SC))\n（2）π姓名,课程号,成绩(S ⋈ SC ⋈ σ课程名='操作系统'(C))\n（3）π姓名,年龄(S ⋈ (π学号,课程号(SC) ÷ π课程号(C)))",
+   "explanation": "本题考关系代数的三个基本套路：单表条件是“投影套选择”，多表是“先自然连接再选择投影”，全部满足类查询用除运算。第(1)问先对 S 选择籍贯=上海，再与 SC 自然连接取姓名、学号、课程号；第(2)问要取课程名属性，必须把 C 也连接进来，用 σ课程名='操作系统' 先筛 C 再连接，否则无法按课程名过滤；第(3)问“选修了全部课程”是典型除法：π学号,课程号(SC) ÷ π课程号(C) 得到修满全部课程的学生，再与 S 连接取姓名、年龄。注意除法的被除关系必须包含除关系的全部属性，否则结果无意义；写表达式时属性名要写全，投影下标写法（如 π2,1,6）只是简写，考试建议写属性名以免歧义。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "1-7.png",
+    "section": "二、简答题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-002",
+   "type": "short",
+   "chapter": 2,
+   "tags": [
+    "关系代数",
+    "除运算",
+    "连接"
+   ],
+   "stem": "设有如下所示的关系S(S#,SNAME,AGE,SEX)、C(C#,CNAME,TEACHER)和SC(S#,C#,GRADE)，试用关系代数表达式表示下列查询语句。(1)检索“程军”老师所授课程的课程号(C#)和课程名(CNAME)。(2)检索年龄大于21的男学生学号(S#)和姓名(SNAME)。(3)检索至少选修“程军”老师所授全部课程的学生姓名(SNAME)。(4)检索“李强”同学不学课程的课程号(C#)。(5)检索至少选修两门课程的学生学号(S#)。(6)检索全部学生都选修的课程的课程号(C#)和课程名(CNAME)。(7)检索选修课程包含“程军”老师所授课程之一的学生学号(S#)。(8)检索选修课程号为k1和k5的学生学号(S#)。(9)检索选修全部课程的学生姓名(SNAME)。(10)检索选修课程包含学号为2的学生所修课程的学生学号(S#)。(11)检索选修课程名为“C语言”的学生学号(S#)和姓名(SNAME)。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "（1）πC#,CNAME(σTEACHER='程军'(C))\n（2）πS#,SNAME(σAGE>21 ∧ SEX='男'(S))\n（3）πSNAME(S ⋈ (πS#,C#(SC) ÷ πC#(σTEACHER='程军'(C))))\n（4）πC#(C) - πC#(σSNAME='李强'(S) ⋈ SC)\n（5）πS#(σ1=4 ∧ 2≠5(SC × SC))\n（6）πC#,CNAME(C ⋈ (πS#,C#(SC) ÷ πS#(S)))\n（7）πS#(SC ⋈ πC#(σTEACHER='程军'(C)))\n（8）πS#,C#(SC) ÷ πC#(σC#='k1' ∨ C#='k5'(C))\n　或 πS#(σC#='k1'(SC)) ∩ πS#(σC#='k5'(SC))\n（9）πSNAME(S ⋈ (πS#,C#(SC) ÷ πC#(C)))\n（10）πS#,C#(SC) ÷ πC#(σS#='2'(SC))\n（11）πS#,SNAME(S ⋈ SC ⋈ σCNAME='C语言'(C))",
+   "explanation": "这一组题集中考查关系代数中“集合运算 + 除法 + 自连接”的混合运用，判断关键是先看问句里有没有“全部”“都”“至少”。含“全部/都”的多为大范围包含：A 包含 B 用 π(SC) ÷ π(B 的部分) 表达，(3)是选修理工程军全部课程、(6)是全部学生都选修、(9)是选修全部课程，都是除法；(10)是“选修课程包含学号2所修课程”，即包含而非等于，所以要把学号2的课程投影作为除数。含“不”“没”的用差运算，(4)用 π(C#)(C) - π(C#)(选李强的课)。含“至少两门”要用自连接或计数，(5)写成 πS#(σ1=4 ∧ 2≠5(SC × SC)) 借笛卡尔积比较两个不同的课程号。含“之一”是交集的存在形式，(7)只需 πS#(SC ⋈ σTEACHER='程军'(C))。写答案时属性名要与题目一致，S#、C# 不能混写成学号、课程号，否则投影下标会错位。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "1-8.png",
+    "section": "二、简答题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-003",
+   "type": "short",
+   "chapter": 3,
+   "tags": [
+    "INSERT",
+    "数据完整性"
+   ],
+   "stem": "使用INSERT语句向表中插入数据时，需要注意哪些事项？",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "1.插入的列顺序必须与 VALUES 中提供的值顺序一一对应；\n2.插入值的数据类型必须与对应列的数据类型匹配；\n3.必须为非空且无默认值的列提供有效值；\n4.插入的值需要满足表上定义的各类约束（如主键、唯一、外键、检查约束等）；\n5.支持一次性插入多行数据（INSERT ... VALUES 多行或用 INSERT ... SELECT 子查询批量插入）。",
+   "explanation": "参考答案共有五条要点。第一，列的顺序必须与 VALUES 中值的顺序一一对应，若省略列清单则按表定义顺序逐列赋值，一旦表结构调整，省略列名的写法极易错位。第二，插入值的数据类型必须与对应列匹配，字符型要加引号、数值型不加引号，日期按系统日期格式书写。第三，非空且无默认值的列必须提供有效值，否则报错；有默认值的列可以省略，交给 DEFAULT 处理。第四，插入值必须满足表上全部约束——主键唯一且非空、外键必须指向被参照表中存在的值、UNIQUE 不重复、CHECK 在取值范围内，任一条不满足都会被拒绝。第五，SQL 支持用 INSERT ... VALUES 一次插入多行，也支持 INSERT ... SELECT 用子查询批量插入，批量插入时要注意自增列的处理。此外插入操作应在事务中进行，以便失败时统一回滚。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-8.png",
+    "section": "五、简答题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-004",
+   "type": "short",
+   "chapter": 3,
+   "tags": [
+    "WHERE条件筛选",
+    "运算符"
+   ],
+   "stem": "WHERE子句中常用的筛选条件运算符和关键字有哪些类？",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "WHERE 子句支持六类常用筛选：1.比较运算符：=、>、<、>=、<=、<>/!=；2.逻辑运算符：AND、OR、NOT；3.范围筛选：BETWEEN…AND…；4.集合匹配：IN；5.模糊匹配：LIKE（搭配 %、_ 通配符）；6.空值判断：IS NULL、IS NOT NULL。",
+   "explanation": "参考答案把 WHERE 的筛选手段归为六类。一是比较运算符，=、>、<、>=、<=、<> 或 !=，用于数值、字符、日期的单值比较，字符与日期要加单引号。二是逻辑运算符 AND、OR、NOT，用于组合多个条件，注意 AND 优先级高于 OR，混用时要加括号。三是范围筛选 BETWEEN ... AND ...，表示闭区间，等价于 >= 且 <=，也可加 NOT 取反。四是集合匹配 IN，等于多个候选值之一，比连续 OR 更简洁，NOT IN 时若列表含空值要格外小心。五是模糊匹配 LIKE，配合 %（任意多个字符）和 _（单个字符）通配符，常用于姓名前缀、编号模式匹配。六是空值判断 IS NULL 与 IS NOT NULL，这是关键易错点：空值不等于零也不等于空字符串，用 = NULL 或 <> NULL 判断永远不成立，必须用 IS NULL。理解这六类，SELECT 查询的条件部分就基本能覆盖教材所有题目。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-9.png",
+    "section": "五、简答题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-005",
+   "type": "short",
+   "chapter": 3,
+   "tags": [
+    "GROUP BY",
+    "聚合函数"
+   ],
+   "stem": "使用GROUP BY子句进行分组查询时，对SELECT子句中的列有什么要求？",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "SELECT 子句中出现的非聚合列，必须全部出现在 GROUP BY 子句中；未出现在 GROUP BY 中的列只能作为聚合函数的参数，不能直接单独放在 SELECT 列表里，否则会导致语法错误或结果不符合预期。",
+   "explanation": "参考答案的核心一句是：SELECT 中出现的非聚合列必须全部出现在 GROUP BY 子句中。原因在于分组之后，每一组内某一列可能有多个不同取值，DBMS 无法确定该显示哪一个，只能显示分组列（组内唯一）或聚合函数的结果（一个汇总值）。未在 GROUP BY 中出现的列只能作为聚合函数的参数使用，例如 SELECT 系别, COUNT(学号) 合法，而 SELECT 系别, 姓名, COUNT(学号) 就会出现“姓名不在 GROUP BY 中”的错误或结果不符合预期。SQL Server 会直接报错，MySQL 在宽松模式下可能返回组内任意一行的值，这种“能跑出结果”反而更危险。另外要注意 GROUP BY 可以按多列分组，也可以用表达式或别名分组；HAVING 中同样只能引用分组列与聚合函数。理解“分组后组内取值不唯一”这个根本原因，就不必死记语法。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-9.png",
+    "section": "五、简答题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-006",
+   "type": "short",
+   "chapter": 3,
+   "tags": [
+    "ALTER DATABASE"
+   ],
+   "stem": "ALTER DATABASE语句可以完成哪些常见的数据库修改操作？",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "ALTER DATABASE 可以：1.修改数据库的属性配置（如名称、选项）；2.为数据库增加或删除数据文件、日志文件；3.修改文件的大小、增长方式、最大大小等属性；4.更改文件组的配置（增加文件组、把文件加入文件组）。",
+   "explanation": "参考答案列出四类。第一，修改数据库的属性配置，包括数据库名称（改名需谨慎，会影响连接字符串与已有引用）以及各类兼容性、恢复模式选项。第二，为数据库增加或删除数据文件、日志文件，即在 ON 与 LOG ON 子句后追加或移除文件定义。第三，修改文件的属性，如初始大小 SIZE、增长方式 FILEGROWTH、最大大小 MAXSIZE。第四，修改文件组的配置，如增加文件组、把新文件加入指定文件组，从而把不同表分布到不同磁盘以提高 I/O 效率。ALTER DATABASE 属于 DDL，执行后立即生效且不可回滚，因此在生产环境中要先评估并备份；这也解释了它与 ALTER TABLE 的分工：前者改数据库级对象与存储配置，后者改表结构。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "2-10.png",
+    "section": "五、简答题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-007",
+   "type": "short",
+   "chapter": 6,
+   "tags": [
+    "属性闭包",
+    "函数依赖"
+   ],
+   "stem": "已知关系模式R<U,F>，其中U={A,B,C,D,E}，F={AB→C, B→D, C→E, EC→B, AC→B}，求(AB)+（AB的闭包）。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "① 求 AB 的闭包，先设 X(0)=AB。\n② 扫描 F，找左部含于 {A,B} 的函数依赖：AB→C、B→D，得 X(1)=AB∪C∪D=ABCD。\n③ X(1)≠X(0)，继续扫描左部含于 ABCD 的依赖：AB→C、B→D、C→E、AC→B，得 X(2)=X(1)∪E∪B=ABCDE。\n④ X(2)=U，算法停止。\n⑤ 所以 (AB)+=ABCDE。",
+   "explanation": "求属性闭包的标准算法是迭代扫描：先把待求属性组放进初始集合，然后每一轮遍历 F 中所有函数依赖，凡左部已完全包含在当前集合中的，就把右部属性并入集合，直到集合不再增大为止。本题 X(0)=AB；第一轮找左部属于 {A,B} 子集的依赖，命中 AB→C 与 B→D，得 X(1)=ABCD；第二轮左部包含于 {A,B,C,D} 的依赖多了 C→E 与 AC→B，命中后得 X(2)=ABCDE=U；由于已等于全集，算法停止，结果 (AB)+=ABCDE。要点有三：一是左部必须整体落在当前集合内才能用，部分命中的不算；二是每轮要重新从头扫描，因为新加入的属性可能激活新的依赖；三是当闭包等于 U 时提前终止，不必再迭代。求候选码就是找闭包为 U 且任一真子集闭包不为 U 的最小属性组，所以闭包计算是范式判断的第一步。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "3-5.png",
+    "section": "四、计算题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-008",
+   "type": "short",
+   "chapter": 6,
+   "tags": [
+    "最小函数依赖集",
+    "函数依赖"
+   ],
+   "stem": "设R<U,F>，U=ABCD，函数依赖集F={A→BD, AB→C, C→D}。求F的最小函数依赖集。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "(1) 右部单属性化：F={A→BD, AB→C, C→D} ⇒ {A→B, A→D, AB→C, C→D}\n(2) 去掉左部冗余属性：在 AB→C 中，A 可经 A→B、AB→C、C→D 推出 C，B 单独不能推出 C，故 A 为冗余属性，AB→C 化为 A→C。此时 F={A→B, A→D, A→C, C→D}\n(3) 去掉冗余的函数依赖：由 A→C、C→D 可推出 A→D，故 A→D 多余，删除。\n所以 Fmin={A→B, A→C, C→D}",
+   "explanation": "求最小函数依赖集按“右部分解→去左部冗余→去冗余依赖”三步走。第一步右部单属性化：A→BD 拆成 A→B 与 A→D，得到 {A→B, A→D, AB→C, C→D}。第二步检查每条依赖的左部是否有冗余属性：在 AB→C 中，A 单独经 A→B、AB→C、C→D 的传递可推出 C，B 单独无法推出 C，故 A 是多余属性，AB→C 可化简为 A→C。第三步去掉冗余的函数依赖：此时集合为 {A→B, A→D, A→C, C→D}，检查 A→D 是否多余——由 A→C 与 C→D 可推出 A→D，故 A→D 冗余，删除。最终 Fmin={A→B, A→C, C→D}。三个要点：最小依赖集要求右部单属性、无多余属性、无多余依赖，三者缺一不可；去冗余时要逐条试探删除后是否仍能推出，不能凭感觉；最小函数依赖集不唯一，取决于检查顺序，只要满足三个条件即为正确答案。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "3-6.png",
+    "section": "四、计算题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-009",
+   "type": "short",
+   "chapter": 6,
+   "tags": [
+    "候选码",
+    "范式判断",
+    "模式分解"
+   ],
+   "stem": "设有关系模式R(A, B, C, D, E)，其函数依赖集为F={A→B, CE→A, E→D}。请回答如下问题：(1)指出R的所有候选码，并说明理由；(2) R最高属于第几范式（在1NF～3NF范围内），为什么？(3)将R分解到3NF。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "(1) 候选码：CE。理由：C、E 均不出现在任何函数依赖的右部，必含于候选码；CE 的闭包经 CE→A、A→B、E→D 可得全集 ABCDE，而 C、E 单独都不能推出全集，故候选码唯一为 CE。\n(2) R 最高属于 1NF。理由：存在非主属性 A、B、D 对码 CE 的部分函数依赖（如 CE→A 而 E→D、A→B 通过 E 传递），不满足 2NF；同时存在传递依赖。\n(3) 分解为 3NF：R1=(C,E,A)，依赖 CE→A；R2=(E,D)，依赖 E→D；R3=(A,B)，依赖 A→B。",
+   "explanation": "第(1)问求候选码：C 与 E 都不出现在任何依赖的右部，因此必然包含在候选码中；CE 的闭包为 C、E，经 CE→A 得 A，经 A→B 得 B，再经 E→D 得 D，闭包等于全集 U，且 C、E 单独都推不出全集，故候选码唯一为 CE。第(2)问判断范式：关系为 1NF 无争议；存在 CE→A 与非主属性 D 只依赖 E（E 是码的真子集），即存在部分函数依赖，故不满足 2NF，最高只能是 1NF；同时 E→D 还会构成经 E 的传递依赖，但部分依赖已足以否定 2NF，答题时先指出部分依赖更严谨。第(3)问分解到 3NF：按“每个函数依赖左部独立成表”的办法，R1(CEA) 保留 CE→A，R2(ED) 保留 E→D，R3(AB) 保留 A→B，三个关系都不含部分依赖与传递依赖，且三者的属性并集为全集，保持了函数依赖。答题时每个子模式都要写明主码与外键，并说明分解依据。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "3-7.png",
+    "section": "四、计算题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-010",
+   "type": "short",
+   "chapter": 6,
+   "tags": [
+    "候选码",
+    "3NF",
+    "无损分解"
+   ],
+   "stem": "设有关系模式R(A, B, C, D, E, F)，其基本函数依赖集F={A→B, CD→A, BC→D, CE→D, AE→F}。请：(1)分析R的候选码（不需写推导过程，只需给出结果）；(2)判断R是否达到3NF，并说明理由；(3)如果R未达到3NF，请将R保持函数依赖和无损地分解为符合3NF的模式集ρ（直接给出结果）。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "(1) 候选码：(C,E)。理由：C、E 只出现在左部且 CE 的属性闭包包含全部属性，其真子集不具备此性质。\n(2) 未达到 3NF。理由：A→B 中 A 不是超键，B 又不是主属性，不满足 3NF 条件；也可说存在非主属性对码的传递依赖。\n(3) ρ={R1(A,B), R2(C,D,A), R3(B,C,D), R4(C,E,D), R5(A,E,F)}，对应依赖为 A→B、CD→A、BC→D、CE→D、AE→F。",
+   "explanation": "第(1)问：C、E 都不出现在任何依赖的右部，必属候选码；CE 的闭包经 CE→D 得 D，经 CD→A 得 A，经 A→B 得 B，经 AE→F 得 F，得到全集 ABCDEF，而 C、E 单独都推不出全集，故候选码为 CE。第(2)问：3NF 的判定口径是“对每个非平凡函数依赖 X→Y，X 是超键，或 Y 中每个属性都是主属性”，本题 A→B 中 A 不是超键、B 是非主属性（主属性只有 C、E），违反 3NF 条件；也可以从传递依赖角度说明存在非主属性对码的传递依赖，两种答法都对。第(3)问：按左部独立成表的合成法，把五条依赖分别对应到 R1(AB)、R2(CDA)、R3(BCD)、R4(CED)、R5(AEF)，每个子模式都是两个或三个属性、只含一条依赖，均满足 3NF；因为合成法本身保证了保持函数依赖，而 CE 存在于 R4 中，可验证该分解同时是无损的。答题时要写明 ρ 的形式与每个子模式的函数依赖，直接给结果即可。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "3-8.png",
+    "section": "四、计算题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-011",
+   "type": "short",
+   "chapter": 6,
+   "tags": [
+    "候选码",
+    "2NF",
+    "传递函数依赖"
+   ],
+   "stem": "关系模式R(A,B,C)，函数依赖集F={A→B, B→C}。请写出R的候选码，并说明R最高属于第几范式、理由是什么。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "候选码是 A（A 的闭包为 ABC）。R 属于 2NF，不满足 3NF。因为候选码为单属性，不存在非主属性对码的部分函数依赖，故满足 2NF；但存在 A→B、B→C，即非主属性 C 对码 A 存在传递函数依赖，故不满足 3NF。",
+   "explanation": "第(1)问：A 的闭包为 A、B、C 等于全集，且 A 是单属性、无可再减的子集，故候选码为 A（也可用 A 的闭包为 ABC 来说明）。第(2)问范式判断要分层：候选码是单属性 A，不存在“码的真子集”，因此不可能出现部分函数依赖，满足 2NF；但存在 A→B 且 B→C，B 不决定 A，故 C 传递依赖于候选码 A，不满足 3NF，所以最高为 2NF。答题要点有两个：一是必须说明“单属性码不可能有部分依赖”，这是 2NF 成立的依据；二是必须指出传递依赖链条 A→B→C，这是 3NF 被否定的依据。若进一步问 BCNF，则因 B→C 中 B 不含候选码，同样不满足。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "4-4.png",
+    "section": "四、简答题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-012",
+   "type": "short",
+   "chapter": 6,
+   "tags": [
+    "部分函数依赖",
+    "2NF"
+   ],
+   "stem": "请说明什么叫部分函数依赖，并用SC(学号，课程号，成绩，课程名)举例说明它为什么违反2NF。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "若 X→Y，且 X 存在真子集 X' 也能决定 Y，则称 Y 对 X 部分函数依赖。在 SC 中，学号与课程号一起才能决定课程名，但课程号单独就能决定课程名，即课程名只依赖于码的一部分（课程号），属于部分函数依赖。2NF 要求消除非主属性对码的部分函数依赖，因此该关系不满足 2NF；这会造成同一门课的课程名重复存储、修改时容易不一致。",
+   "explanation": "部分函数依赖的定义是：设 X 是候选码，Y 是非主属性，若存在 X 的一个真子集 X'，使得 X'→Y 成立，则称 Y 对 X 部分函数依赖。关键条件是“真子集”，所以只有候选码由多个属性组成时才可能出现部分依赖，单属性码的关系一定满足 2NF。以 SC(学号, 课程号, 成绩, 课程名) 为例：候选码是(学号, 课程号)，因为只有两者联合才能唯一确定一条选课记录；而课程名只由课程号决定，与学号无关，即“课程号→课程名”，课程号是候选码的真子集，因此课程名对候选码部分函数依赖，该关系不满足 2NF。危害在于：同一门课被多名学生选修时，课程名要重复存储多少次，一旦课程改名就要改多处，漏改即产生不一致，同时还会带来插入删除异常。规范化处理是把 SC 拆成选课(学号,课程号,成绩)与课程(课程号,课程名)，前者满足 3NF。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "4-4.png",
+    "section": "四、简答题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-013",
+   "type": "short",
+   "chapter": 4,
+   "tags": [
+    "脏读",
+    "事务",
+    "并发异常"
+   ],
+   "stem": "请用SCT库举一个读脏数据的例子，说明两个事务各做了什么操作、为什么读到的数据是脏的、最后结果是什么。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "T1 开始事务，把 2023004 的成绩由 55 改为 70 但尚未提交；T2 此时读到 70，并按 70 计算了平均分；随后 T1 因故执行 ROLLBACK，成绩回到 55。T2 计算时用到的 70 从未真正生效过，所以是读脏数据，T2 得到的平均分是错误的。",
+   "explanation": "脏读的构造关键是“一个事务修改未提交 + 另一个事务读到该值 + 修改方回滚”。以 SCT 库为例：学生 2023004 的成绩原为 55。T1 开始事务，把 2023004 的成绩由 55 改为 70，但尚未提交；此时 T2 开始事务，读到成绩 70，并按 70 计算该课程的平均分；随后 T1 因故执行 ROLLBACK，成绩回到 55。T2 读到并使用的 70 从未真正生效过，属于“脏”数据，T2 算出的平均分因此是错的。危害在于：脏读让一个事务的决策建立在别人未确认的中间状态上，即使对方撤销，本事务的错误结果也已被使用甚至写入其他表。解决办法是把隔离级别提高到“读已提交”及以上，此时 T2 的读操作会被阻塞，直到 T1 提交或回滚，从机制上杜绝读到未提交数据。答题时要写清四要素：原始值、T1 的未提交修改、T2 的读取与使用、T1 的回滚及最终结果。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "5-4.png",
+    "section": "五、简答题",
+    "paraIndex": -1
+   }
+  },
+  {
+   "id": "db-short-014",
+   "type": "short",
+   "chapter": 3,
+   "tags": [
+    "SQL查询",
+    "分组统计",
+    "多表连接"
+   ],
+   "stem": "先按照文档里的内容建好jiaoxuedb数据库，然后基于jiaoxuedb数据库进行以下数据查询：1、查询所有学生的学号、姓名、所在系。2、查询“计算机科学系”所有男学生信息。3、查询学分等于4的课程名称、课程号、学期。4、查询所有课程名称，去掉重复值。5、查询成绩大于等于90分的学生学号、课程号、成绩，按成绩降序排列。6、查询姓“张”的学生的学号、姓名、系别。7、查询选修了c001（高等数学）课程，并且分数低于60的学生姓名。8、统计各个系的学生人数，输出系名、人数。9、统计每个学生的选课门数，输出学号、姓名、选课门数。10、查询和“李勇”同系的所有学生姓名。11、查询每门课选课人数，只显示选课人数≥3的课程名称和选课人数。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "1、SELECT sno, sname, sdept FROM student;\n2、SELECT * FROM student WHERE sdept='计算机科学系' AND ssex='男';\n3、SELECT cname, cno, semester FROM course WHERE credit=4;\n4、SELECT DISTINCT cname FROM course;\n5、SELECT sno, cno, grade FROM sc WHERE grade>=90 ORDER BY grade DESC;\n6、SELECT sno, sname, sdept FROM student WHERE sname LIKE '张%';\n7、SELECT DISTINCT s.sname FROM student s JOIN sc ON s.sno=sc.sno WHERE sc.cno='c001' AND sc.grade<60;\n8、SELECT sdept, COUNT(sno) AS 人数 FROM student GROUP BY sdept;\n9、SELECT s.sno, s.sname, COUNT(sc.cno) AS 选课门数 FROM student s LEFT JOIN sc ON s.sno=sc.sno GROUP BY s.sno, s.sname;\n10、SELECT sname FROM student WHERE sdept=(SELECT sdept FROM student WHERE sname='李勇');\n　（原文答案为上式；严格写法应排除本人，可加 AND sname<>'李勇'）\n11、SELECT c.cname, COUNT(sc.sno) AS 选课人数 FROM course c JOIN sc ON c.cno=sc.cno GROUP BY c.cname HAVING COUNT(sc.sno)>=3;",
+   "explanation": "这十一问基本覆盖了 SQL 查询的全部常规考点，按类型可分为四组。第一组是单表条件查询：1、2、3、5、6，其中 5 要用 ORDER BY 成绩 DESC，6 要用 LIKE '张%' 前缀匹配。第二组是去重与分组统计：4 用 DISTINCT 对课程名去重，8 按系别 GROUP BY 统计人数，11 要 GROUP BY 课程再 HAVING COUNT(*)>=3，注意 HAVING 与 WHERE 的位置差别。第三组是多表连接：7 要把 student 与 sc 连接后用 sc.cno='c001' 且 grade<60 过滤，建议用别名 s、sc 避免重名。第四组是两个容易失分的点：9 统计每个学生的选课门数必须用 LEFT JOIN 保留未选课的学生，否则这些学生会消失，而“门数为0”正是考点；10 查询同系同学要用子查询先把李勇的系查出来，按原文答案即可，但严格说应加 sname<>'李勇' 把本人排除，考试时写清这一点更稳妥。写 SQL 时要统一表名列名，字符串常量加单引号，语句以分号结束。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "期末复习题型参考.docx",
+    "section": "二.简答题",
+    "paraIndex": 68
+   }
+  },
+  {
+   "id": "db-case-001",
+   "type": "case",
+   "chapter": 6,
+   "tags": [
+    "函数依赖",
+    "2NF",
+    "3NF"
+   ],
+   "stem": "设关系模式R(Sno，Cno，Grade，Tname，Taddress)，其属性分别表示学生学号、课程编号、成绩、任课教师姓名、教师地址等属性。如果规定，每个学生每学一门课只有一个成绩，每门课只有一个教师任教；每个教师只有一个地址且没有同姓名的教师。\n1)试写出关系模式R的函数依赖集和候选键。\n2)试把R分解成2NF模式集，并说明理由。\n3)试把R分解成3NF模式集，并说明理由。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "（1）函数依赖集 F={(Sno,Cno)→Grade, Cno→Tname, Tname→Taddress}，候选键为（Sno,Cno）。\n（2）由于存在（Sno,Cno）→Grade 和 Cno→Tname，即存在部分函数依赖，R 不是 2NF。当一门课有 200 个学生选修时，教师姓名要重复 200 次，存在数据冗余和操作异常。\n　分解为 R1(Sno,Cno,Grade) 和 R2(Cno,Tname,Taddress)，二者都是 2NF。\n（3）R1 已是 3NF，但 R2 中 Cno→Tname、Tname→Taddress 构成传递函数依赖，不是 3NF。一个教师开设 6 门课时其地址要重复 6 次。\n　R2 再分解为 R21(Cno,Tname) 和 R22(Tname,Taddress)，此时 ρ=(R1,R21,R22) 中每个模式都是 3NF。",
+   "explanation": "本题按“写依赖求候选码→查部分依赖→查传递依赖”三步走。先把题干的四句业务规定逐句翻译成函数依赖：(Sno,Cno)→Grade、(Sno,Cno)→Tname（因为每门课只有一个教师，选了某课就确定其教师）、Cno→Tname、Tname→Taddress。候选码的判定看谁能推出全部属性：Sno 单独推不出 Tname 与 Taddress，Cno 单独推不出 Grade，两者联合的闭包才是全集，故候选码为(Sno,Cno)。再看 2NF：Cno 是码的真子集且能决定 Tname，说明存在部分函数依赖，一门课有 200 人选修时教师姓名就要重复 200 次，因此 R 不是 2NF，应拆成 R1(Sno,Cno,Grade) 与 R2(Cno,Tname,Taddress)。最后看 3NF：R1 已是 3NF；R2 中 Cno→Tname、Tname→Taddress 构成传递依赖，一个教师开 6 门课时其地址要重复 6 次，因此再拆成 R21(Cno,Tname) 与 R22(Tname,Taddress)，此时三个子模式均为 3NF。答题时要逐条写出理由与冗余实例，仅给分解结果会丢分。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "期末复习题型参考.docx",
+    "section": "一.综合题",
+    "paraIndex": 2
+   }
+  },
+  {
+   "id": "db-case-002",
+   "type": "case",
+   "chapter": 6,
+   "tags": [
+    "函数依赖",
+    "候选码",
+    "3NF分解"
+   ],
+   "stem": "给定关系模式ST（学号，课程号，实验成绩，教师号，教师办公室），规定：每个学生每门课程的实验成绩唯一；每门课程只有一个教师负责；每个教师只有一个办公室（无同名教师）。请完成以下任务：写出关系模式ST的基本函数依赖，并找出其候选码；试将ST分解成2NF模式，并说明理由；试将ST进一步分解成3NF模式，并说明理由。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "1) 基本函数依赖与候选码\n　① (学号,课程号)→实验成绩；② 课程号→教师号；③ 教师号→教师办公室。候选码：(学号,课程号)。\n2) 分解为 2NF\n　原模式为 1NF，存在部分函数依赖（码的一部分“课程号”可决定“教师号”“教师办公室”）。\n　分解为 ST1(学号,课程号,实验成绩)（依赖(学号,课程号)→实验成绩）和 ST2(课程号,教师号,教师办公室)（依赖课程号→教师号、教师号→教师办公室）。\n　理由：消除了部分函数依赖，非主属性完全依赖于候选码，满足 2NF。\n3) 分解为 3NF\n　ST2 中存在传递函数依赖：课程号→教师号→教师办公室。\n　进一步分解为 ST1(学号,课程号,实验成绩)（已满足 3NF）、ST21(课程号,教师号)、ST22(教师号,教师办公室)。\n　理由：消除了传递函数依赖，非主属性既不部分依赖也不传递依赖于候选码，满足 3NF。",
+   "explanation": "本题与上一题结构相同，但把“教师姓名”换成了“教师号”，因此依赖链是(学号,课程号)→实验成绩、课程号→教师号、教师号→教师办公室三条。候选码仍是(学号,课程号)：它是能唯一确定全部属性的最小属性组。判定 2NF 的关键在“课程号”是码当真子集却能决定教师号与教师办公室，属于部分函数依赖，故原模式只是 1NF，应拆成 ST1(学号,课程号,实验成绩) 与 ST2(课程号,教师号,教师办公室)。进一步判定 3NF 时看 ST2：课程号→教师号、教师号→教师办公室，教师办公室传递依赖于课程号，故 ST2 不是 3NF，需拆成 ST21(课程号,教师号) 与 ST22(教师号,教师办公室)。最终 ST1、ST21、ST22 均为 3NF。答题三个层次要写全：依赖集与候选码、每步分解的新模式及其主键、以及“部分依赖”“传递依赖”这样的术语依据与冗余实例。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "期末复习题型参考.docx",
+    "section": "一.综合题",
+    "paraIndex": 23
+   }
+  },
+  {
+   "id": "db-case-003",
+   "type": "case",
+   "chapter": 5,
+   "tags": [
+    "E-R图",
+    "E-R转关系模式"
+   ],
+   "stem": "现有一个高校教学管理系统，具体需求如下：\n系（部门）：属性：系编号（主键）、系名称、系主任。一个系可以有多名学生、多名教师；一名学生只属于一个系，一名教师只属于一个系。\n学生：属性：学号（主键）、姓名、性别、年龄。\n教师：属性：教师号（主键）、教师姓名、职称。一名教师可以讲授多门课程；一门课程只能由一位主讲教师授课。\n课程：属性：课程号（主键）、课程名、学分、开课学期。\n选课：学生选修课程的联系，属性：成绩。一名学生可选多门课，一门课可被多名学生选修。\n要求：（1）画出E-R图，标出实体、属性、主码、联系名称、联系类型（1:1 / 1:n / m:n）；（2）把E-R图转换为关系模式，并标注每个关系的主键。",
+   "options": [],
+   "answers": [],
+   "answerSource": "generated",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "（1）E-R 图要点\n　实体（矩形）：系（系编号、系名称、系主任）、学生（学号、姓名、性别、年龄）、教师（教师号、教师姓名、职称）、课程（课程号、课程名、学分、开课学期），各自主码下加下划线。\n　联系（菱形）：\n　　“隶属” 系—学生 1:n（一个系多名学生，一名学生只属一个系）\n　　“所属” 系—教师 1:n（一个系多名教师，一名教师只属一个系）\n　　“讲授” 教师—课程 1:n（一名教师可讲多门课，一门课只有一位主讲教师）\n　　“选课” 学生—课程 m:n，联系带属性“成绩”\n（2）关系模式（下划线为主键）\n　系(系编号, 系名称, 系主任)\n　学生(学号, 姓名, 性别, 年龄, 系编号)　　主键 学号；外键 系编号→系\n　教师(教师号, 教师姓名, 职称, 系编号)　　主键 教师号；外键 系编号→系\n　课程(课程号, 课程名, 学分, 开课学期, 教师号)　主键 课程号；外键 教师号→教师\n　选课(学号, 课程号, 成绩)　　主键(学号, 课程号)；外键 学号→学生、课程号→课程",
+   "explanation": "本题的转换依据是 E-R 转关系模式的四条规则：实体各转一个关系、一对多联系不新建关系而在“多”端加外键、多对多联系必须单独建关系并用两端主键组合成主键、逐个标注主键与外键。第一步定实体：系、学生、教师、课程四个实体，各画矩形并在内部列出属性，主码下加下划线。第二步定联系：系与学生是 1:n（一个系多名学生，一名学生只属一个系），系与教师是 1:n，教师与课程是 1:n（一门课只能由一位主讲教师授课），学生与课程是 m:n，联系名为“选课”并带属性成绩。第三步转换：系(系编号,系名称,系主任)；学生(学号,姓名,性别,年龄,系编号)；教师(教师号,教师姓名,职称,系编号)；课程(课程号,课程名,学分,开课学期,教师号)；选课(学号,课程号,成绩)，主键为(学号,课程号)、两个属性同时是外键。三个 1:n 联系都不新建表，只在“多”端加外键，这是得分重点；若把选课画成实体、或把 1:n 也单独建表，都属于违反转换规则。画图时实体与联系用实线相连并标注联系类型，避免实体与实体直接连线。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "期末复习题型参考.docx",
+    "section": "一.综合题",
+    "paraIndex": 55
+   }
+  },
+  {
+   "id": "db-case-004",
+   "type": "case",
+   "chapter": 3,
+   "tags": [
+    "建表语句",
+    "约束",
+    "视图"
+   ],
+   "stem": "现有“校园商品销售管理系统”数据库，包含3张核心业务表：商品表Products（ProductID CHAR(8) 主键、ProductName VARCHAR(50) 非空、Category VARCHAR(20) 非空、Price DECIMAL(10,2) 非空默认0、StockNum INT 非空默认0）；客户表Customers（CustomerID CHAR(6) 主键、CustomerName VARCHAR(20) 非空、Phone CHAR(11) 允许为空、RegDate DATE 非空）；订单表Orders（OrderID INT 主键自增起始值1001步长1、ProductID CHAR(8) 非空外键引用Products、CustomerID CHAR(6) 非空外键引用Customers、OrderDate DATE 非空、BuyNum INT 非空默认1）。\n1、用SQL Server语法的SQL语句创建上述3张表，要求明确指定主键、外键、非空约束、默认值约束及自增属性。\n2、查询“文具”类的所有商品名称及单价，用关系代数表达式表示。\n3、查询客户姓名为“李四”的客户所下订单的商品名称、下单日期及购买数量，用SQL Server语法的SQL语句表示。\n4、向Orders表中插入一条订单记录，已知商品编号“P2024003”、客户编号“C202405”、下单日期“2024-06-18”、购买数量5。\n5、用SQL Server语法的SQL语句创建视图V_CustomerOrder，要求包含客户姓名、商品名称、商品分类、下单日期，仅显示2024年注册的客户订单记录。",
+   "options": [],
+   "answers": [],
+   "answerSource": "generated",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "1、建表\nCREATE TABLE Products(\n　ProductID CHAR(8) PRIMARY KEY,\n　ProductName VARCHAR(50) NOT NULL,\n　Category VARCHAR(20) NOT NULL,\n　Price DECIMAL(10,2) NOT NULL DEFAULT 0,\n　StockNum INT NOT NULL DEFAULT 0);\nCREATE TABLE Customers(\n　CustomerID CHAR(6) PRIMARY KEY,\n　CustomerName VARCHAR(20) NOT NULL,\n　Phone CHAR(11) NULL,\n　RegDate DATE NOT NULL);\nCREATE TABLE Orders(\n　OrderID INT IDENTITY(1001,1) PRIMARY KEY,\n　ProductID CHAR(8) NOT NULL,\n　CustomerID CHAR(6) NOT NULL,\n　OrderDate DATE NOT NULL,\n　BuyNum INT NOT NULL DEFAULT 1,\n　FOREIGN KEY(ProductID) REFERENCES Products(ProductID),\n　FOREIGN KEY(CustomerID) REFERENCES Customers(CustomerID));\n2、关系代数：πProductName,Price(σCategory='文具'(Products))\n3、SELECT p.ProductName, o.OrderDate, o.BuyNum\n　FROM Customers c JOIN Orders o ON c.CustomerID=o.CustomerID\n　JOIN Products p ON o.ProductID=p.ProductID\n　WHERE c.CustomerName='李四';\n4、INSERT INTO Orders(ProductID, CustomerID, OrderDate, BuyNum)\n　VALUES('P2024003','C202405','2024-06-18',5);\n5、CREATE VIEW V_CustomerOrder AS\n　SELECT c.CustomerName, p.ProductName, p.Category, o.OrderDate\n　FROM Customers c JOIN Orders o ON c.CustomerID=o.CustomerID\n　JOIN Products p ON o.ProductID=p.ProductID\n　WHERE YEAR(c.RegDate)=2024;",
+   "explanation": "本题是典型的“建表+查询+插入+视图”综合题，考点集中在约束写法。第1问建表要点：主键写在字段后或单独声明均可，组合键才必须单独一行；自增列用 IDENTITY(1001,1) 表示起始值 1001、步长 1，且自增列必须是主键或唯一键；非空写 NOT NULL；默认值写 DEFAULT 0 或 DEFAULT 1；外键必须放在被引用表之后创建，否则报错，写法为 FOREIGN KEY(本表列) REFERENCES 参照表(参照列)。第2问关系代数写成 π商品名称,单价(σ分类='文具'(Products))，即先选择再投影。第3问是三表连接，必须同时连 Customers—Orders—Products，用 ON 指定相等条件，并用别名避免列名冲突。第4问 INSERT 要列出自增列以外的所有列，OrderID 交给 IDENTITY 自动生成，日期加单引号。第5问建视图要连接三张表并用 YEAR(RegDate)=2024 或 RegDate BETWEEN '2024-01-01' AND '2024-12-31' 限定注册年份。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "期末复习例题讲解.doc",
+    "section": "综合题",
+    "paraIndex": 0
+   }
+  },
+  {
+   "id": "db-case-005",
+   "type": "case",
+   "chapter": 5,
+   "tags": [
+    "E-R图",
+    "E-R转关系模式",
+    "多对多联系"
+   ],
+   "stem": "某社区宠物服务管理系统的需求如下：宠物：具有唯一宠物编号、宠物名称、品种、年龄、性别；主人：具有唯一主人编号、姓名、联系电话、居住楼栋；服务项目：具有唯一项目编号、项目名称、服务内容、收费标准；服务记录：具有唯一记录编号、服务日期、服务时长、服务状态（已完成/未完成）。业务规则：一只宠物仅属于一个主人，一个主人可拥有多只宠物；一个服务项目可被多只宠物选择，一只宠物可选择多个服务项目；一条服务记录仅对应一只宠物和一个服务项目，仅由一个主人确认。\n（1）画出该系统的E-R图，注明各实体的属性、标识符（主键）、实体间的联系类型（1:1、1:N、M:N）及联系的属性（若有）。（2）将E-R图转换为关系模型，明确每个关系的主键和外键，属性需完整。",
+   "options": [],
+   "answers": [],
+   "answerSource": "generated",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "（1）E-R 图要点\n　实体：宠物（宠物编号、宠物名称、品种、年龄、性别）、主人（主人编号、姓名、联系电话、居住楼栋）、服务项目（项目编号、项目名称、服务内容、收费标准）、服务记录（记录编号、服务日期、服务时长、服务状态），主码下加下划线。\n　联系：主人—宠物“拥有” 1:N；宠物—服务项目“选择” M:N；服务记录—宠物“对应” N:1；服务记录—服务项目“属于” N:1；服务记录—主人“确认” N:1。\n（2）关系模型\n　主人(主人编号, 姓名, 联系电话, 居住楼栋)　主键 主人编号\n　宠物(宠物编号, 宠物名称, 品种, 年龄, 性别, 主人编号)　主键 宠物编号；外键 主人编号→主人\n　服务项目(项目编号, 项目名称, 服务内容, 收费标准)　主键 项目编号\n　服务记录(记录编号, 服务日期, 服务时长, 服务状态, 宠物编号, 项目编号, 主人编号)\n　　主键 记录编号；外键 宠物编号→宠物、项目编号→服务项目、主人编号→主人",
+   "explanation": "本题的关键是把“服务记录”当成独立实体而不是联系，这是由题干“唯一记录编号”决定的：有自己主键的对象就是实体。第一步定实体：宠物、主人、服务项目、服务记录四个。第二步定联系：主人与宠物是 1:n（一只宠物仅属一个主人）；宠物与服务项目是 m:n（双方都可多选）；服务记录与宠物是 n:1（一条记录对应一只宠物）；服务记录与服务项目是 n:1（一条记录对应一个服务项目）；服务记录与主人是 n:1（仅由一个主人确认）。第三步转换：1:n 与 n:1 联系都不新建关系，只在“多”端加外键；只有宠物与服务项目的 m:n 需要单独建关系，若把它命名为“选择”，其属性为两端主键，可再挂上服务记录编号使其与服务记录关联。实际答题可写成宠物(宠物编号,名称,品种,年龄,性别,主人编号)、主人(主人编号,姓名,联系电话,居住楼栋)、服务项目(项目编号,项目名称,服务内容,收费标准)、服务记录(记录编号,服务日期,服务时长,服务状态,宠物编号,项目编号,主人编号)，每一端都标出主键与外键。画图时在实线与联系菱形旁标出 1、n、m，主码属性加下划线。",
+   "images": [],
+   "difficulty": 3,
+   "status": "ok",
+   "source": {
+    "doc": "期末复习例题讲解.doc",
+    "section": "综合题",
+    "paraIndex": 120
+   }
+  }
+ ]
+}

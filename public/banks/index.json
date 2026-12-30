@@ -1,0 +1,28 @@
+{
+  "banks": [
+    {
+      "bankId": "network-interconnect-2026f",
+      "subject": "网络互联技术基础",
+      "file": "network-interconnect-2026f.json",
+      "questionCount": 383,
+      "term": "2026-2027-1",
+      "color": "blue"
+    },
+    {
+      "bankId": "database-principles-2026f",
+      "subject": "数据库原理",
+      "file": "database-principles-2026f.json",
+      "questionCount": 79,
+      "term": "2026-2027-1",
+      "color": "violet"
+    },
+    {
+      "bankId": "compiler-principles-2026f",
+      "subject": "编译原理",
+      "file": "compiler-principles-2026f.json",
+      "questionCount": 80,
+      "term": "2026-2027-1",
+      "color": "amber"
+    }
+  ]
+}

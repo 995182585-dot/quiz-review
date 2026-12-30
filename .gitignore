@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+android
+.capacitor
+.screenshots
+__pycache__
+*.pyc
+.trae
+.vscode

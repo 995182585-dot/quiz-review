@@ -1,0 +1,620 @@
+[
+ {
+  "id": "cp-judge-016",
+  "type": "judge",
+  "chapter": 2,
+  "stem": "每个文法都能改写为LL(1)文法。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": "错误",
+  "docExplanation": "并非每个文法都能等价改写为 LL(1) 文法。"
+ },
+ {
+  "id": "cp-judge-017",
+  "type": "judge",
+  "chapter": 2,
+  "stem": "LR(1)分析中括号中的1是指，在选用产生式A→α进行分析，看当前读入符号是否在FIRST(α)中。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": "错误",
+  "docExplanation": "LR(1) 中的 1 表示向前看一个输入符号；选择归约项目依据 LR 分析表和向前看符号，而不是判断当前符号是否属于 FIRST(α)。"
+ },
+ {
+  "id": "cp-blank-011",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "自底向上语法分析根据分析表中的不同，执行四个动作，分别是移进、归约、____、____。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "接受"
+   ],
+   [
+    "报错"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "LR 分析器的基本动作包括移进、归约、接受和报错。"
+ },
+ {
+  "id": "cp-blank-012",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "对于产生式A→aA，有三个LR(0)项，即A→·aA，为移进项；A→a·A，为____，A→aA·为____。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "待约项"
+   ],
+   [
+    "归约项"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "点号后是非终结符 A 的项目 A→a·A 是待约项；点号位于末尾的 A→aA· 是归约项。"
+ },
+ {
+  "id": "cp-blank-013",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "活前缀是____的前缀。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "右句型"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "活前缀是右句型中不超过句柄右端的前缀。"
+ },
+ {
+  "id": "cp-blank-014",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "出现在移动归约语法分析器栈中的右句型的前缀集合为____。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "活前缀"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "移进—归约分析栈中出现的右句型前缀集合称为活前缀。"
+ },
+ {
+  "id": "cp-blank-015",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "设有文法G[S]E→E+T | E-T | TT→T*F | T/F | FF→F↑P | PP→(E) | a给出句型T-T/F+a的句柄____。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "T/F"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "T/F 是当前可按 T→T/F 归约的直接短语，因此是句柄。"
+ },
+ {
+  "id": "cp-blank-016",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "设有文法G[S]E→E+T | E-T | TT→T*F | T/F | FF→F↑P | PP→(E) | a给出句型T-T/F+a的素短语____，____。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "T/F"
+   ],
+   [
+    "a"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "T/F 含有终结符且不含更小的素短语；叶子 a 也是素短语。"
+ },
+ {
+  "id": "cp-blank-017",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "设有文法G[S]E→E+T | E-T | TT→T*F | T/F | FF→F↑P | PP→(E) | a给出句型T+T*F-F↑a的句柄____。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "T*F"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "按照运算符优先级和从左到右的归约顺序，首先形成的句柄是 T*F。"
+ },
+ {
+  "id": "cp-single-012",
+  "type": "single",
+  "chapter": 3,
+  "stem": "运算符与运算对象类型不符属于（）。",
+  "options": [
+   "A. 语法错误",
+   "B. 语义错误",
+   "C. 语用错误",
+   "D. 规则集合"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "运算符与运算对象类型不匹配属于静态语义检查发现的语义错误。"
+ },
+ {
+  "id": "cp-single-013",
+  "type": "single",
+  "chapter": 3,
+  "stem": "与逆波兰式(后缀表达式)ab+c*d+对应的中缀表达式是（）。",
+  "options": [
+   "A. a+b+c*d",
+   "B. (a+b)*c+d",
+   "C. (a+b)*(c+d)",
+   "D. a+b*c+d"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "ab+ 得到 a+b；随后与 c 相乘；最后与 d 相加。"
+ },
+ {
+  "id": "cp-single-014",
+  "type": "single",
+  "chapter": 3,
+  "stem": "后缀式abc−+−d+可用表达式( )来表示。",
+  "options": [
+   "A. (−(a+b)−c)+d",
+   "B. −(a+(b−c))+d",
+   "C. −(a−(b+c))+d",
+   "D. (a−(−b+c))+d"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "abc-+ 对应 a+(b-c)，随后的负号对该子表达式取负，最后与 d 相加。"
+ },
+ {
+  "id": "cp-single-015",
+  "type": "single",
+  "chapter": 3,
+  "stem": "表达式A*(B-C*(C/D))的后缀式为( )。",
+  "options": [
+   "A. ABC-CD/**",
+   "B. ABCCD/*−*",
+   "C. ABC-*CD/*",
+   "D. 以上都不对"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "按 C/D、C*(C/D)、B-C*(C/D)、A*(...) 的顺序生成后缀式。"
+ },
+ {
+  "id": "cp-judge-018",
+  "type": "judge",
+  "chapter": 3,
+  "stem": "终结符既可以有综合属性，又可以有继承属性。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": "错误",
+  "docExplanation": "终结符通常只具有由词法分析提供的综合属性；继承属性主要用于非终结符。"
+ },
+ {
+  "id": "cp-judge-019",
+  "type": "judge",
+  "chapter": 3,
+  "stem": "只使用综合属性的语法制导定义称为S属性定义。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": "正确",
+  "docExplanation": "只使用综合属性的语法制导定义称为 S 属性定义。"
+ },
+ {
+  "id": "cp-single-016",
+  "type": "single",
+  "chapter": 4,
+  "stem": "所谓 NFA 的确定化，是指对任给的 NFA，都能相应地构造一个 DFA，使它们有相同的什么()。",
+  "options": [
+   "A. 状态集",
+   "B. 符号集",
+   "C. 接受集",
+   "D. 结点集"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "NFA 确定化要求构造出的 DFA 与原 NFA 识别相同的语言，即二者接受的符号串集合相同。"
+ },
+ {
+  "id": "cp-single-017",
+  "type": "single",
+  "chapter": 4,
+  "stem": "语言 L={a^m b^n | m≥0，n≥1} 的正规表达式是什么()。",
+  "options": [
+   "A. a*bb*",
+   "B. aa*bb*",
+   "C. aa*b*",
+   "D. a*b*"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "a* 表示任意多个 a，bb* 表示至少一个 b，合起来对应 m≥0、n≥1。"
+ },
+ {
+  "id": "cp-single-018",
+  "type": "single",
+  "chapter": 4,
+  "stem": "正规式 M1 和 M2 等价是指",
+  "options": [
+   "A. M1 和 M2 的状态数相等",
+   "B. M1 和 M2 的有向弧条数相等",
+   "C. M1 和 M2 所识别的语言集相等",
+   "D. M1 和 M2 状态数和有向弧条数相等"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "正规式或自动机等价的根本标准是它们表示的正规集（语言）相同，与状态数、弧数没有必然关系。"
+ },
+ {
+  "id": "cp-single-019",
+  "type": "single",
+  "chapter": 4,
+  "stem": "文法 G[N]=（{b}，{N，B}，N，{N→b | bB，B→bN}），该文法所描述的语言是",
+  "options": [
+   "A. L(G[N])={b^i | i≥0}",
+   "B. L(G[N])={b^{2i} | i≥0}",
+   "C. L(G[N])={b^{2i+1} | i≥0}",
+   "D. L(G[N])={b^{2i+1} | i≥1}"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "N→b 可直接产生 1 个 b；N→bB 与 B→bN 每完成一轮增加 2 个 b 并回到 N，因此只能产生正奇数个 b。"
+ },
+ {
+  "id": "cp-single-020",
+  "type": "single",
+  "chapter": 4,
+  "stem": "一个句型中的最左（ ）称为该句型的句柄。",
+  "options": [
+   "A. 短语",
+   "B. 简单短语",
+   "C. 素短语",
+   "D. 终结符号"
+  ],
+  "answers": [
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "句柄是句型中最左的简单短语，对应自底向上分析时当前应当归约的产生式右部。"
+ },
+ {
+  "id": "cp-single-021",
+  "type": "single",
+  "chapter": 4,
+  "stem": "词法分析器的输出是（）。",
+  "options": [
+   "A. 单词记号",
+   "B. 源程序",
+   "C. 语法单位",
+   "D. 目标程序"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "词法分析器扫描源程序字符流，输出单词符号（Token）序列，供语法分析使用。"
+ },
+ {
+  "id": "cp-single-022",
+  "type": "single",
+  "chapter": 4,
+  "stem": "有限自动机能识别（）。",
+  "options": [
+   "A. 上下文无关文法",
+   "B. 上下文有关文法",
+   "C. 正规文法",
+   "D. 短语文法"
+  ],
+  "answers": [
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "有限自动机与正规文法、正规式等价，用于识别正规语言。"
+ },
+ {
+  "id": "cp-single-023",
+  "type": "single",
+  "chapter": 4,
+  "stem": "有限自动机可以有（）个初始状态。",
+  "options": [
+   "A. 一个",
+   "B. 两个",
+   "C. 三个",
+   "D. 多个"
+  ],
+  "answers": [
+   "A"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "按题目采用的标准自动机定义，有限自动机具有唯一的初始状态。"
+ },
+ {
+  "id": "cp-multiple-005",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "文法 G[E]：E→T | E+TT→F | T*FF→a | (E)该文法句型 E+F*(E+T) 的简单短语是下列符号串中的____。",
+  "options": [
+   "A. (E+T)",
+   "B. E+T",
+   "C. F",
+   "D. F*(E+T)"
+  ],
+  "answers": [
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "docExplanation": "根据截图中的官方作答结果，E+T 和 F 为本题所选的简单短语。"
+ },
+ {
+  "id": "cp-judge-020",
+  "type": "judge",
+  "chapter": 4,
+  "stem": "文法 G[S]：S::=aCd，aC::=Ba，C::=aaC，B::=b 是上下文有关文法。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": "正确",
+  "docExplanation": "这些规则的左部可以包含上下文符号，且产生式长度满足上下文有关文法的非缩短要求，因此属于上下文有关文法。"
+ },
+ {
+  "id": "cp-judge-021",
+  "type": "judge",
+  "chapter": 4,
+  "stem": "r·t 是 Σ 上的正规式，它表示的正规集是 L(r)∪L(t)。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": "错误",
+  "docExplanation": "连接运算 r·t 对应的是 L(r)L(t)；并运算才对应 L(r)∪L(t)。"
+ },
+ {
+  "id": "cp-judge-022",
+  "type": "judge",
+  "chapter": 4,
+  "stem": "设 r 和 s 分别是正规式，则有 L(r|s)=L(r)L(s)。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": "错误",
+  "docExplanation": "选择运算 r|s 对应 L(r)∪L(s)，不是两个语言的连接。"
+ },
+ {
+  "id": "cp-judge-023",
+  "type": "judge",
+  "chapter": 4,
+  "stem": "r|t 是 Σ 上的正规式，它表示的正规集是 L(r)∩L(t)。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": "错误",
+  "docExplanation": "r|t 表示选择（并）运算，对应 L(r)∪L(t)，而不是交集。"
+ },
+ {
+  "id": "cp-judge-024",
+  "type": "judge",
+  "chapter": 4,
+  "stem": "r·t 是 Σ 上的正规式，它表示的正规集是 L(r)L(t)。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": "正确",
+  "docExplanation": "连接运算的语言由前段属于 L(r)、后段属于 L(t) 的符号串拼接组成。"
+ },
+ {
+  "id": "cp-judge-025",
+  "type": "judge",
+  "chapter": 4,
+  "stem": "φr = rφ = φ",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": "正确",
+  "docExplanation": "φ 表示空语言；空语言与任何语言连接后仍然是空语言。"
+ },
+ {
+  "id": "cp-blank-018",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "词法扫描器的任务是从____中识别出一个个单词符号。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "源程序"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "词法扫描器以源程序字符流为输入，并识别其中的单词符号。"
+ },
+ {
+  "id": "cp-blank-019",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "文法分为四种类型，即 0 型、1 型、2 型、3 型。其中 3 型文法是____。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "正规文法"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "3 型文法即正规文法，对应正规式和有限自动机。"
+ },
+ {
+  "id": "cp-blank-020",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "如果两个正规式 r 与 t 表示的正规集相同，则称它们是____的，记作 r=t。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "等价"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "正规集相同的两个正规式互为等价正规式。"
+ },
+ {
+  "id": "cp-blank-021",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "正规文法转换成正规式，文法产生式为 A→xB，B→y，正规式为____。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "A=xy"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "将 B=y 代入 A→xB，可得 A→xy，因此对应正规式 xy。"
+ },
+ {
+  "id": "cp-blank-022",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "正规文法转换成正规式，截图显示文法产生式为 A→x B→y，正规式为____。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "A=x|y"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "按页面标准答案，多个候选式应使用选择符 | 连接，填写 A=x|y。若截图题干确实是两个独立产生式 A→x、B→y 且 B 未被引用，则题干与答案可能存在排版遗漏。"
+ },
+ {
+  "id": "cp-blank-023",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "状态转换图是一个有向图，结点代表状态，用____表示，内部数字表示状态名称，状态之间由箭弧连接，箭弧上有符号作为标记。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "圆圈"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "状态转换图中通常用圆圈表示状态结点。"
+ },
+ {
+  "id": "cp-blank-024",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "每个状态转换图中的状态数量有限，都有____的一个起始状态，和至少一个接受状态，用____符号表示。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "唯一"
+   ],
+   [
+    "双圈"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "起始状态唯一；接受状态（终态）通常用双圈表示。"
+ },
+ {
+  "id": "cp-blank-025",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "有限自动机分为____有限自动机 DFA 和____有限自动机 NFA 两类。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "确定"
+   ],
+   [
+    "不确定（非确定）"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "DFA 是确定有限自动机，NFA 是非确定（不确定）有限自动机。"
+ },
+ {
+  "id": "cp-blank-026",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "一个确定的有限自动机 DFA M 是五元组 <S，Σ，____，S0，____>。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "f（转移函数）"
+   ],
+   [
+    "Z（终态集）"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "DFA 五元组通常写作 (S, Σ, f, S0, Z)，其中 f 为状态转移函数，Z 为终态集合。"
+ },
+ {
+  "id": "cp-blank-027",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "利用闭包运算从 NFA 到 DFA 的等价构造算法是____。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "子集法"
+   ]
+  ],
+  "judgeAnswer": null,
+  "docExplanation": "子集构造法通过 ε-闭包和状态子集将 NFA 确定化为 DFA。"
+ }
+]

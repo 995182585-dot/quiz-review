@@ -1,0 +1,2668 @@
+{
+ "bankId": "compiler-principles-2026f",
+ "subject": "编译原理",
+ "term": "2026-2027-1",
+ "version": "1.0.0",
+ "updatedAt": "2026-12-30",
+ "examBlueprint": {
+  "totalScore": 100,
+  "durationMinutes": 90,
+  "sections": [
+   {
+    "type": "single",
+    "count": 20,
+    "scorePer": 2
+   },
+   {
+    "type": "multiple",
+    "count": 5,
+    "scorePer": 2
+   },
+   {
+    "type": "judge",
+    "count": 10,
+    "scorePer": 2
+   },
+   {
+    "type": "blank",
+    "count": 10,
+    "scorePer": 3
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "no": 1,
+   "name": "文法与语言基础",
+   "weight": 33
+  },
+  {
+   "no": 2,
+   "name": "语法分析",
+   "weight": 29
+  },
+  {
+   "no": 3,
+   "name": "语义分析与属性文法",
+   "weight": 7
+  },
+  {
+   "no": 4,
+   "name": "词法分析与有限自动机",
+   "weight": 31
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "文法分类",
+    "文法与推导"
+   ],
+   "stem": "已知文法G[S]：S→A0|Bl，A→S1|1，B→S0|0；该文法属于乔姆斯基定义的哪类文法()。",
+   "options": [
+    {
+     "key": "A",
+     "text": "0型"
+    },
+    {
+     "key": "B",
+     "text": "1型"
+    },
+    {
+     "key": "C",
+     "text": "2型"
+    },
+    {
+     "key": "D",
+     "text": "3型"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "D. 3型文法",
+   "explanation": "乔姆斯基分类按产生式的受限程度划分：0型无任何限制，1型上下文有关且不缩短，2型左部为单个非终结符，3型为正规文法。该文法中 S→A0|B1、A→S1|1、B→S0|0 的右部都是\"终结符\"或\"终结符+非终结符\"的形式，属右线性正规产生式，既无 ε 产生式也无左线性规则，故为3型。0型、1型、2型限制更宽，虽也能容纳这些规则，但最精确的分类是3型，故选D。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 一、单选题（共6题； 共20.0分）",
+    "paraIndex": 0
+   },
+   "id": "cp-single-001"
+  },
+  {
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "词法分析",
+    "语法分析",
+    "编译过程"
+   ],
+   "stem": "通常一个编译程序中，不仅包含词法分析，语法分析，中间代码生成，代码优化，目标代码生成等五个部分，还应包括",
+   "options": [
+    {
+     "key": "A",
+     "text": "模拟执行器"
+    },
+    {
+     "key": "B",
+     "text": "解释器"
+    },
+    {
+     "key": "C",
+     "text": "表格处理和出错处理"
+    },
+    {
+     "key": "D",
+     "text": "符号执行器"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "C. 表格处理和出错处理",
+   "explanation": "一个完整的编译程序除词法分析、语法分析、中间代码生成、代码优化和目标代码生成这五个阶段外，还必须包含表格管理和出错处理两个支撑部分：符号表等各类表格贯穿各阶段，提供信息登记与查询；出错处理保证发现错误后仍能继续编译并给出诊断信息。模拟执行器与解释器属于程序的执行方式，符号执行器是程序分析与验证技术，都不是编译程序的组成部分，故只有C成立。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 一、单选题（共6题； 共20.0分）",
+    "paraIndex": 1
+   },
+   "id": "cp-single-002"
+  },
+  {
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "编译过程"
+   ],
+   "stem": "编译程序绝大多数时间花在_____ 上。",
+   "options": [
+    {
+     "key": "A",
+     "text": "出错处理"
+    },
+    {
+     "key": "B",
+     "text": "词法分析"
+    },
+    {
+     "key": "C",
+     "text": "目标代码生成"
+    },
+    {
+     "key": "D",
+     "text": "表格管理"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "D. 表格管理",
+   "explanation": "编译程序的各个阶段都要不断构造、登记、查找和更新符号表、常量表、循环表等各类表格，标识符的类型、地址、作用域等信息均通过表格传递，这种访问几乎贯穿编译全过程，因此教材给出的结论是编译程序绝大多数时间花在表格管理上。出错处理仅在出现错误时触发，词法分析与目标代码生成只是阶段分工，工作量不占主导地位，故A、B、C均不正确，选D。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 一、单选题（共6题； 共20.0分）",
+    "paraIndex": 2
+   },
+   "id": "cp-single-003"
+  },
+  {
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "文法G产生的（）的全体是该文法描述的语言。",
+   "options": [
+    {
+     "key": "A",
+     "text": "句型"
+    },
+    {
+     "key": "B",
+     "text": "终结符集"
+    },
+    {
+     "key": "C",
+     "text": "非终结符集"
+    },
+    {
+     "key": "D",
+     "text": "句子"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "D. 句子",
+   "explanation": "文法产生的所有句子构成它描述的语言，记为 L(G)={w | S⇒*w 且 w∈V_T*}，即由开始符号推导出的、仅含终结符的串的全体。句型是 S⇒*α 得到的、可能仍含非终结符的符号串，范围比句子大；终结符集和非终结符集只是文法符号的组成部分，并不构成语言。因此只有句子的全体才是语言，选D。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 一、单选题（共6题； 共20.0分）",
+    "paraIndex": 3
+   },
+   "id": "cp-single-004"
+  },
+  {
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "正规式"
+   ],
+   "stem": "正规式（a|b）*表示的是（）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "所有由字母a或b构成的串"
+    },
+    {
+     "key": "B",
+     "text": "字符串a|b"
+    },
+    {
+     "key": "C",
+     "text": "字符串（a|b） *"
+    },
+    {
+     "key": "D",
+     "text": "空串"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "A. 所有由字母 a 或 b 构成的串",
+   "explanation": "正规式 (a|b)* 中 | 表示选择，* 表示闭包（重复零次或多次），整体描述字母表 {a,b} 上所有可能的符号串，其中包括长度为零的空串 ε。B 把选择运算符当成串里实际出现的字符，C 把正规式的元符号当作文字内容，D 只取空串一个串而遗漏 a、b、ab 等大量串，三者都误解了正规式的语法，故只有A正确。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 一、单选题（共6题； 共20.0分）",
+    "paraIndex": 4
+   },
+   "id": "cp-single-005"
+  },
+  {
+   "type": "single",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "描述语言L={a^m b^n|n≥m≥1}的文法为（）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "Z→Abb A→aA|a B→bB|b"
+    },
+    {
+     "key": "B",
+     "text": "Z→AB|b A→Aa|a B→aBb|b"
+    },
+    {
+     "key": "C",
+     "text": "Z→Ab A→aAb|a"
+    },
+    {
+     "key": "D",
+     "text": "Z→aAb A→Ab|aAb|ε"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "D. Z→aAb；A→Ab|aAb|ε",
+   "explanation": "目标语言要求 a 与 b 的个数满足 n≥m≥1。D 中 Z→aAb 先给出基本形式，A→Ab 每用一次增加一个 b，A→aAb 同时增加一个 a 和一个 b，最后 A→ε 收尾，得 a 的 k+1 次方接 b 的 k+j 次方，恰有 n≥m≥1。C 只能生成 a、b 个数相等的串，B 的规则会先出现 b 再出现 a 且至少含 b，A 的规则与 Z→Abb 不匹配，均错误，故选D。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 一、单选题（共6题； 共20.0分）",
+    "paraIndex": 5
+   },
+   "id": "cp-single-006"
+  },
+  {
+   "type": "judge",
+   "chapter": 1,
+   "tags": [
+    "综合"
+   ],
+   "stem": "设A是符号串集合，则A⁰={}。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。集合的闭包运算规定 A⁰={ε}，即零次连接的结果只含空串这一个元素；A¹=A，Aⁿ 表示 A 与自身连接 n 次。空集合 {} 不含任何元素，无论连接多少次都得不到空串，两者含义完全不同。故 A⁰={ε} 而不是 {}，题目把 {ε} 与空集混淆了。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 二、判断题（共10题； 共40.0分）",
+    "paraIndex": 6
+   },
+   "id": "cp-judge-001"
+  },
+  {
+   "type": "judge",
+   "chapter": 1,
+   "tags": [
+    "综合"
+   ],
+   "stem": "在编译中进行语法检查的目的是为了发现程序中所有错误。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。语法检查只依据文法规则判断单词串能否构成合法的语句和说明，发现的是括号不配对、缺少运算对象、语句结构非法等语法错误。类型不匹配、变量未声明、除数为零等语义错误要由语义分析发现，运行错误和逻辑错误更不在编译阶段检查；即使设置了错误恢复，也只能报出部分错误。正确表述是：语法检查的目的是发现程序中的语法错误。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 二、判断题（共10题； 共40.0分）",
+    "paraIndex": 7
+   },
+   "id": "cp-judge-002"
+  },
+  {
+   "type": "judge",
+   "chapter": 1,
+   "tags": [
+    "编译过程"
+   ],
+   "stem": "甲机上的某编译程序在乙机上能直接使用的必要条件是甲机和乙机的操作系统功能完全相同。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。编译程序是依赖运行环境的可执行软件，在甲机上产生的编译程序要在乙机上直接使用，必须保证指令系统、数据表示、可执行文件格式以及操作系统提供的系统调用与运行支撑功能相互兼容。若乙机操作系统功能不同，编译程序无法直接装载运行，因此操作系统功能完全相同是直接使用的必要条件。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 二、判断题（共10题； 共40.0分）",
+    "paraIndex": 8
+   },
+   "id": "cp-judge-003"
+  },
+  {
+   "type": "judge",
+   "chapter": 1,
+   "tags": [
+    "编译过程"
+   ],
+   "stem": "编译程序与具体的机器有关,与具体的语言无关。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。编译程序是把源语言程序翻译为目标语言程序的系统软件，其前端与具体源语言的语法、语义密切相关，后端又与目标机器的指令系统、寄存器组织、存储分配和运行环境密切相关。所以编译程序既与具体语言有关，也与具体机器有关。正确表述是：编译程序既与具体的机器有关，也与具体的语言有关。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 二、判断题（共10题； 共40.0分）",
+    "paraIndex": 9
+   },
+   "id": "cp-judge-004"
+  },
+  {
+   "type": "judge",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "如果一个语言的句子是无穷的，则定义该语言的文法一定是递归的。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。若文法不含递归（不存在 A⇒+αAβ），则任何推导中符号串长度与推导步数都受有限规则数限制，推导树高度有界，可生成的句子数目有限。反之，若一个语言的句子是无穷的，就必须依靠递归产生式反复展开同一非终结符来产生任意长的句子，因此定义该语言的文法一定是递归的。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 二、判断题（共10题； 共40.0分）",
+    "paraIndex": 10
+   },
+   "id": "cp-judge-005"
+  },
+  {
+   "type": "judge",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "一个语言的文法是不唯一的。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。语言是句子的集合，而文法是生成语言的工具，同一个语言可由多个不同文法等价描述。例如 {aⁿbⁿ|n≥1} 既可写成 S→aSb|ab，也可写成 S→aA、A→Sb|b；同一语言还能用二义性文法或非二义性文法描述。可见文法与语言不是一一对应关系，一个语言的文法不唯一。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 二、判断题（共10题； 共40.0分）",
+    "paraIndex": 11
+   },
+   "id": "cp-judge-006"
+  },
+  {
+   "type": "judge",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "二义性文法是可以判定的。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。判断一个上下文无关文法是否存在二义性，即是否存在某个句子有两棵不同语法树或两个不同最左推导，在一般情况下是不可判定的；只有对某些受限文法类才能给出有效的判定算法。因此不能笼统认为二义性可判定，题目把个别文法类的可判定性推广到了一般情形。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 二、判断题（共10题； 共40.0分）",
+    "paraIndex": 12
+   },
+   "id": "cp-judge-007"
+  },
+  {
+   "type": "judge",
+   "chapter": 1,
+   "tags": [
+    "综合"
+   ],
+   "stem": "字母表中的符号就是字符。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。字母表是有限非空的符号集合，其中元素称为符号，符号是抽象的基本单位，既可以对应一个字符，也可以对应由多个字符组成的整体，如关键字 begin、标识符、界符都可各自作为一个符号。把符号简单等同于单个字符，会把符号与字符两个层次混为一谈，故该说法不成立。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 二、判断题（共10题； 共40.0分）",
+    "paraIndex": 13
+   },
+   "id": "cp-judge-008"
+  },
+  {
+   "type": "judge",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "文法规则的左部就是非终结符。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。产生式左部是否只能是非终结符取决于文法类型：2型、3型要求左部为单个非终结符，但0型的左部可以是任意非空符号串，1型（上下文有关）左部形如 αAβ，含有上下文符号。例如 aAb→aXb 的左部就不是单个非终结符，故不能笼统地说规则左部就是非终结符。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 二、判断题（共10题； 共40.0分）",
+    "paraIndex": 14
+   },
+   "id": "cp-judge-009"
+  },
+  {
+   "type": "judge",
+   "chapter": 1,
+   "tags": [
+    "文法与推导",
+    "正规式"
+   ],
+   "stem": "正规文法产生的语言都可以用上下文无关文法来描述。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。四类文法逐级包含，3型正规文法是最严格的一类，其产生式为右线性或左线性形式，恰好是上下文无关产生式（左部单个非终结符）的特例。因此任何正规文法本身就是一个上下文无关文法，正规文法产生的语言也一定能用上下文无关文法描述，正规语言是上下文无关语言的子集。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 二、判断题（共10题； 共40.0分）",
+    "paraIndex": 15
+   },
+   "id": "cp-judge-010"
+  },
+  {
+   "type": "blank",
+   "chapter": 1,
+   "tags": [
+    "综合"
+   ],
+   "stem": "字母表是有限非空的符号集合，字母表中的元素称为____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "符号"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "符号",
+   "explanation": "应填\"符号\"。字母表 Σ 是一个有限非空的符号集合，其中的元素称为符号，也称字符；由符号组成的有穷序列称为符号串，长度为零的串记作 ε，Σ* 表示 Σ 上所有符号串的集合。注意区分三个层次：符号是基本单位，符号串是符号的有穷序列，语言则是符号串的集合。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 三、填空题（共10题； 共40.0分）",
+    "paraIndex": 16
+   },
+   "id": "cp-blank-001"
+  },
+  {
+   "type": "blank",
+   "chapter": 1,
+   "tags": [
+    "综合"
+   ],
+   "stem": "符号串01的后缀为____, ____,____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "ε"
+    ],
+    [
+     "1"
+    ],
+    [
+     "01"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "ε、1、01",
+   "explanation": "三个空依次填 ε、1、01。后缀指从串尾截取若干个连续符号所得的串，长度取 0、1、2 即得 ε、1、01；同理前缀为 ε、0、01，而子串还包括单个的 0 和 1。易混之处是后缀包含空串和串自身，真后缀才不含自身；本题要求写出全部后缀，故不能漏掉 ε 或 01。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 三、填空题（共10题； 共40.0分）",
+    "paraIndex": 17
+   },
+   "id": "cp-blank-002"
+  },
+  {
+   "type": "blank",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "设有文法G[S]：S→bA A→a | aA，请问baa是此文法的____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "句子"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "句子",
+   "explanation": "应填\"句子\"。推导过程为 S⇒bA⇒baa，结果全部由终结符组成，且能从开始符号推出，因此是句子。句子是仅含终结符的句型，属于句型的特例；若推导结果中仍残留非终结符，则只能称为句型。判断时分两步：能否由 S 推出，是否只含终结符。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 三、填空题（共10题； 共40.0分）",
+    "paraIndex": 18
+   },
+   "id": "cp-blank-003"
+  },
+  {
+   "type": "blank",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "设有文法G[S]：S→bA A→a | aA，请问baA是此文法的____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "句型"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "句型",
+   "explanation": "应填\"句型\"。由 S⇒bA 一步推导即可得到 baA，它能由开始符号推出，但其中仍含非终结符 A，并非全部由终结符组成，所以只是句型而不是句子。句型是 S⇒*α 得到的一切符号串，句子是其中仅含终结符者，二者是包含关系，这正是本题的易混点。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 三、填空题（共10题； 共40.0分）",
+    "paraIndex": 19
+   },
+   "id": "cp-blank-004"
+  },
+  {
+   "type": "blank",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "已知文法G[S]：S→a| ∧ |(T)T→T，S|S该文法句子((a，a)，a) 的句柄是____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "a"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "a",
+   "explanation": "应填 a。该文法中 S→(T)、T→T,S|S 描述以括号和逗号分隔的嵌套结构，句柄是规范归约（最右推导的逆）中当前句型里最左的直接短语，也就是最左简单短语。对句型 ((a,a),a) 自左向右观察，最左可直接归约的部分是最内层括号中的 a，它可由 S→a 归约为 S，故句柄是 a，而不是整个 (a,a)。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 三、填空题（共10题； 共40.0分）",
+    "paraIndex": 20
+   },
+   "id": "cp-blank-005"
+  },
+  {
+   "type": "blank",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "文法中规则施加不同的限制，将文法和语言分为四大类，文法G（S）：S→ε| AA→aABC | abCCB→BCbB→bbbC→bccC→cc以上为____文法。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "1型文法，即上下文有关文法"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "1型文法，即上下文有关文法",
+   "explanation": "应填\"1型文法，即上下文有关文法\"。判定依据是产生式左右部的长度关系：除 S→ε 这类允许的特殊情况外，都有左部长度不大于右部长度，语言不缩短；同时存在 CB→BC 这种需要左右邻接上下文才能施行的换位规则，左部可出现两个非终结符，已超出2型\"左部为单个非终结符\"的限制，故属1型。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 三、填空题（共10题； 共40.0分）",
+    "paraIndex": 21
+   },
+   "id": "cp-blank-006"
+  },
+  {
+   "type": "blank",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "文法中规则施加不同的限制，将文法和语言分为四大类，文法G（S）：S→EE→E+E | E*E | (E) | i以上为____文法。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "2型文法，即上下文无关文法"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "2型文法，即上下文无关文法",
+   "explanation": "应填\"2型文法，即上下文无关文法\"。E→E+E、E→E*E、E→(E)、E→i 等产生式的左部都是单个非终结符 E，右部无长度限制，符合上下文无关文法的定义。该文法是描述算术表达式的经典二义性文法，+ 与 * 的优先级、结合性未在语法上体现，但它仍属2型文法。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 三、填空题（共10题； 共40.0分）",
+    "paraIndex": 22
+   },
+   "id": "cp-blank-007"
+  },
+  {
+   "type": "blank",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "文法中规则施加不同的限制，将文法和语言分为四大类，文法G（S）：S→1A | 1A→0A | 0以上为____文法。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "3型文法，即正规文法"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "3型文法，即正规文法",
+   "explanation": "应填\"3型文法，即正规文法\"。S→1A|1、A→0A|0 全部是右线性形式，即 A→aB 或 A→a，非终结符统一出现在右部最右端，且无 ε 产生式，符合3型正规文法的要求。它描述的语言是以 1 开头、后接若干 0 的串，可用正规式 10* 表示。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 三、填空题（共10题； 共40.0分）",
+    "paraIndex": 23
+   },
+   "id": "cp-blank-008"
+  },
+  {
+   "type": "blank",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "文法中规则施加不同的限制，将文法和语言分为四大类，文法G（S）：S→Bc | ScB→Ab | BbA→Aa | a以上为____文法。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "3型文法，即正规文法"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "3型文法，即正规文法",
+   "explanation": "应填\"3型文法，即正规文法\"。S→Bc|Sc、B→Ab|Bb、A→Aa|a 的右部都是\"单个非终结符+单个终结符\"的形式，属右线性正规产生式。虽然写法上非终结符在左、终结符在右，与 S→aA 方向相反，但只要规则是线性的且各条方向一致，仍为3型文法。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 三、填空题（共10题； 共40.0分）",
+    "paraIndex": 24
+   },
+   "id": "cp-blank-009"
+  },
+  {
+   "type": "blank",
+   "chapter": 1,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "设有文法G[E]：E→E+T | E-T | TT→T * F | T/F | FF→(E) | i该文法句型E+T * F 的句柄是____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "T*F"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "T*F",
+   "explanation": "应填 T*F。句柄是规范归约（最右推导的逆）中当前句型里最左的直接短语。句型 E+T*F 中，T*F 可由 T→T*F 一步归约为 T，是直接短语；单独的 F 虽也是短语，但不是某条产生式右部整体。按最左原则应先归约 T*F，故句柄是 T*F，而不是单独的 F。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第二章作业 · 三、填空题（共10题； 共40.0分）",
+    "paraIndex": 25
+   },
+   "id": "cp-blank-010"
+  },
+  {
+   "type": "single",
+   "chapter": 2,
+   "tags": [
+    "词法分析",
+    "编译过程"
+   ],
+   "stem": "一个编译程序中，不仅包含词法分析，_____，中间代码生成，代码优化，目标代码生成等五个部分。",
+   "options": [
+    {
+     "key": "A",
+     "text": "语法分析"
+    },
+    {
+     "key": "B",
+     "text": "文法分析"
+    },
+    {
+     "key": "C",
+     "text": "语义分析"
+    },
+    {
+     "key": "D",
+     "text": "解释分析"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "A. 语法分析",
+   "explanation": "编译过程按词法分析、语法分析、中间代码生成、代码优化、目标代码生成的顺序推进，空缺处正是紧接词法分析的语法分析：它依据文法把单词串组织成语法树，为后续翻译提供结构依据。\"文法分析\"和\"解释分析\"不是编译阶段的正式名称；语义分析在教材中常与中间代码生成合并处理，不占此处位置，故选A。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 一、单选题（共5题； 共25.0分）",
+    "paraIndex": 26
+   },
+   "id": "cp-single-007"
+  },
+  {
+   "type": "single",
+   "chapter": 2,
+   "tags": [
+    "编译过程"
+   ],
+   "stem": "后缀式 ab+cd+/ 可用表达式（ ）来表示。",
+   "options": [
+    {
+     "key": "A",
+     "text": "a+b/c+d"
+    },
+    {
+     "key": "B",
+     "text": "(a+b)/(c+d)"
+    },
+    {
+     "key": "C",
+     "text": "a+b/(c+d)"
+    },
+    {
+     "key": "D",
+     "text": "a+b+c/d"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "B. (a+b)/(c+d)",
+   "explanation": "后缀式中操作数在前，运算符紧跟在它的两个运算对象之后，用栈扫描即可还原：遇 a、b 压栈，遇 + 弹出二者得 a+b；遇 c、d 压栈，遇 + 得 c+d；最后遇 /，把栈中仅有的两个值相除，即 (a+b)/(c+d)。A、C、D 的运算次序或结合方式与此不同，都得不到该后缀式。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 一、单选题（共5题； 共25.0分）",
+    "paraIndex": 27
+   },
+   "id": "cp-single-008"
+  },
+  {
+   "type": "single",
+   "chapter": 2,
+   "tags": [
+    "词法分析",
+    "语法分析",
+    "编译过程"
+   ],
+   "stem": "编译过程中，语法分析器的主要任务是（）①分析单词是怎样构成的②分析单词串是如何构成语句和说明的③分析语句和说明是如何构成程序的④分析程序的结构",
+   "options": [
+    {
+     "key": "A",
+     "text": "②③"
+    },
+    {
+     "key": "B",
+     "text": "①②③"
+    },
+    {
+     "key": "C",
+     "text": "②③④"
+    },
+    {
+     "key": "D",
+     "text": "①②③④"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "C. ②③④",
+   "explanation": "语法分析的对象是词法分析送来的单词串，任务是②判断单词串如何构成语句和说明、③语句和说明如何构成程序、④分析程序的整体结构，即建立语法树并检查是否符合文法。①\"分析单词是怎样构成的\"属于词法分析的职责，由正规式和有限自动机完成。因此正确组合是②③④，选C。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 一、单选题（共5题； 共25.0分）",
+    "paraIndex": 28
+   },
+   "id": "cp-single-009"
+  },
+  {
+   "type": "single",
+   "chapter": 2,
+   "tags": [
+    "语法分析"
+   ],
+   "stem": "在语法分析处理中，FIRST集合、FOLLOW集合、SELECT集合均是（）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "终结符集"
+    },
+    {
+     "key": "B",
+     "text": "非终结符集"
+    },
+    {
+     "key": "C",
+     "text": "字母表"
+    },
+    {
+     "key": "D",
+     "text": "状态集"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "A. 终结符集",
+   "explanation": "FIRST(α) 是由 α 可能推导出的首终结符以及可能的 ε 组成的集合；FOLLOW(A) 是句型中紧跟 A 之后的终结符（含结束符 #）的集合；SELECT(A→α) 是选用该产生式时可用的向前看终结符集合。三者的元素都取自终结符表，个别含 ε 或 #，绝不是非终结符集、字母表或状态集，故选A。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 一、单选题（共5题； 共25.0分）",
+    "paraIndex": 29
+   },
+   "id": "cp-single-010"
+  },
+  {
+   "type": "single",
+   "chapter": 2,
+   "tags": [
+    "语法分析"
+   ],
+   "stem": "在下述的编译方法中，自顶向下的分析方法有（）。①简单优先分析；②算符优先分析；③递归下降分析；④预测分析技术；⑤LR(k)分析；⑥LL(k)分析。",
+   "options": [
+    {
+     "key": "A",
+     "text": "①②③④⑥"
+    },
+    {
+     "key": "B",
+     "text": "②③④"
+    },
+    {
+     "key": "C",
+     "text": "②③⑥"
+    },
+    {
+     "key": "D",
+     "text": "③④⑥"
+    }
+   ],
+   "answers": [
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "D. ③④⑥",
+   "explanation": "自顶向下分析从开始符号出发试图推导出输入串，包括③递归下降分析、④预测分析（表驱动的 LL(1) 分析）和⑥LL(k) 分析；①简单优先、②算符优先、⑤LR(k) 都属于自底向上，靠移进—归约把输入串逐步归约为开始符号。因此自顶向下的组合为③④⑥，选D。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 一、单选题（共5题； 共25.0分）",
+    "paraIndex": 30
+   },
+   "id": "cp-single-011"
+  },
+  {
+   "type": "multiple",
+   "chapter": 2,
+   "tags": [
+    "语法分析",
+    "编译过程"
+   ],
+   "stem": "编译过程中, 语法分析器的任务就是",
+   "options": [
+    {
+     "key": "A",
+     "text": "分析单词是怎样构成的"
+    },
+    {
+     "key": "B",
+     "text": "分析单词串是如何构成语句和说明的"
+    },
+    {
+     "key": "C",
+     "text": "分析语句和说明是如何构成程序的"
+    },
+    {
+     "key": "D",
+     "text": "分析程序的结构"
+    }
+   ],
+   "answers": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "BCD",
+   "explanation": "语法分析以词法分析输出的单词串为输入，检查它能否按文法构成更大的语法单位，对应B（单词串构成语句和说明）、C（语句和说明构成程序）、D（分析程序的整体结构）；A 描述的是词法分析由字符拼成单词的工作。三项从局部到整体层层递进，共同构成语法分析的任务，故选B、C、D。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 二、多选题（共4题； 共16.0分）",
+    "paraIndex": 31
+   },
+   "id": "cp-multiple-001"
+  },
+  {
+   "type": "multiple",
+   "chapter": 2,
+   "tags": [
+    "语法分析"
+   ],
+   "stem": "自顶向下的语法分析有两种方法，分别是",
+   "options": [
+    {
+     "key": "A",
+     "text": "预测分析"
+    },
+    {
+     "key": "B",
+     "text": "算符优先分析"
+    },
+    {
+     "key": "C",
+     "text": "LR分析"
+    },
+    {
+     "key": "D",
+     "text": "递归下降分析"
+    }
+   ],
+   "answers": [
+    "A",
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "AD",
+   "explanation": "自顶向下分析从开始符号出发，为输入串寻找一个最左推导，常见实现是A预测分析（构造预测分析表、用栈表驱动）和D递归下降分析（为每个非终结符写一个递归子程序）。B算符优先分析和C LR分析都是自底向上的移进—归约方法，分析方向相反，故不选。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 二、多选题（共4题； 共16.0分）",
+    "paraIndex": 32
+   },
+   "id": "cp-multiple-002"
+  },
+  {
+   "type": "multiple",
+   "chapter": 2,
+   "tags": [
+    "语法分析"
+   ],
+   "stem": "自底向上的语法分析方法有两种，分别是",
+   "options": [
+    {
+     "key": "A",
+     "text": "预测分析"
+    },
+    {
+     "key": "B",
+     "text": "算符优先分析"
+    },
+    {
+     "key": "C",
+     "text": "LR分析"
+    },
+    {
+     "key": "D",
+     "text": "递归下降分析"
+    }
+   ],
+   "answers": [
+    "B",
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "BC",
+   "explanation": "自底向上分析从输入串出发，逐步归约到开始符号，典型代表是B算符优先分析（借助优先关系表确定可归约串）和C LR分析（含 LR(0)、SLR(1)、LR(1)、LALR(1)，用分析表和状态栈工作）。A预测分析和D递归下降分析属于自顶向下的推导方法，故不选。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 二、多选题（共4题； 共16.0分）",
+    "paraIndex": 33
+   },
+   "id": "cp-multiple-003"
+  },
+  {
+   "type": "multiple",
+   "chapter": 2,
+   "tags": [
+    "语法分析",
+    "编译过程"
+   ],
+   "stem": "编译过程中 , 语法分析器的任务就是",
+   "options": [
+    {
+     "key": "A",
+     "text": "分析单词是怎样构成的"
+    },
+    {
+     "key": "B",
+     "text": "分析单词串是如何构成语句和说明的"
+    },
+    {
+     "key": "C",
+     "text": "分析语句和说明是如何构成程序的"
+    },
+    {
+     "key": "D",
+     "text": "分析程序的结构"
+    }
+   ],
+   "answers": [
+    "B",
+    "C",
+    "D"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "BCD",
+   "explanation": "本题与前一道考点一致：语法分析处理的是单词串及其以上的结构层次，B、C、D 分别对应构成语句和说明、构成程序、分析程序结构三层任务；A 中单词由字符构成属于词法分析范围，由有限自动机完成。因此正确选项仍为B、C、D，不能把词法层面的任务算入语法分析。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 二、多选题（共4题； 共16.0分）",
+    "paraIndex": 34
+   },
+   "id": "cp-multiple-004"
+  },
+  {
+   "type": "judge",
+   "chapter": 2,
+   "tags": [
+    "文法与推导",
+    "语法分析"
+   ],
+   "stem": "含有左递归的文法会使自顶向下的分析陷入无限循环。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。若文法含左递归，如 A→Aα，则最左推导会反复用 A 展开 A 本身而不消耗任何输入符号，递归下降分析将无限递归调用，预测分析的工作栈也可能不断增长，最终栈溢出或死循环。因此自顶向下分析前必须消除左递归（改写为右递归），并提取左公因子。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 三、判断题（共7题； 共28.0分）",
+    "paraIndex": 35
+   },
+   "id": "cp-judge-011"
+  },
+  {
+   "type": "judge",
+   "chapter": 2,
+   "tags": [
+    "综合"
+   ],
+   "stem": "算符优先关系表不一定存在对应的优先函数。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。优先关系表可用二维矩阵表示，若能找到两个函数 f、g，使 a⋖b 等价于 f(a)<g(b)、a≖b 等价于 f(a)=g(b)，才存在优先函数；当表中关系出现冲突，如某对符号同时要求 f(a)<g(b) 与 f(a)≥g(b)，就无法构造满足全部关系的函数。故并非每张优先关系表都有对应的优先函数。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 三、判断题（共7题； 共28.0分）",
+    "paraIndex": 36
+   },
+   "id": "cp-judge-012"
+  },
+  {
+   "type": "judge",
+   "chapter": 2,
+   "tags": [
+    "语法分析"
+   ],
+   "stem": "LR 法是自顶向下语法分析方法。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。LR 法从左到右扫描输入串，用移进—归约方式实现最右推导的逆过程，是典型的自底向上分析方法，与算符优先分析同类；自顶向下的方法是递归下降分析、预测分析和 LL(k) 分析。把 LR 归入自顶向下混淆了两类分析的方向，故该说法不成立。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 三、判断题（共7题； 共28.0分）",
+    "paraIndex": 37
+   },
+   "id": "cp-judge-013"
+  },
+  {
+   "type": "judge",
+   "chapter": 2,
+   "tags": [
+    "文法与推导",
+    "语法分析"
+   ],
+   "stem": "语法分析时必须先消除文法中的左递归 。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。消除左递归只是递归下降、LL(1) 等自顶向下分析的必要准备；LR 类自底向上分析对含左递归的文法完全适用，左递归文法有时还更便于分析表的构造。因此不能笼统地说语法分析必须先消除左递归，只有特定分析方法提出了这一要求。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 三、判断题（共7题； 共28.0分）",
+    "paraIndex": 38
+   },
+   "id": "cp-judge-014"
+  },
+  {
+   "type": "judge",
+   "chapter": 2,
+   "tags": [
+    "语法分析"
+   ],
+   "stem": "构造LR分析器的任务就是产生LR分析表。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。构造 LR 分析器的核心工作是：先求出文法所有产生式的项目，构造识别活前缀的 DFA（项目集规范族），再据此填写 ACTION 表和 GOTO 表，得到 LR(0)、SLR(1)、LR(1) 或 LALR(1) 分析表。分析表加上总控程序就构成完整的 LR 分析器，所以产生 LR 分析表正是其构造任务。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 三、判断题（共7题； 共28.0分）",
+    "paraIndex": 39
+   },
+   "id": "cp-judge-015"
+  },
+  {
+   "type": "judge",
+   "chapter": 2,
+   "tags": [
+    "文法与推导",
+    "语法分析"
+   ],
+   "stem": "每个文法都能改写为LL(1)文法。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。消除左递归、提取左公因子只能把一部分文法改造成 LL(1)，并不能保证等价改写：消除左递归会改变文法的推导结构，二义文法无论怎样变形都不可能是 LL(1)（LL(1) 文法必无二义性），而且存在固有非 LL(1) 的语言，如 {a^n b^n|n≥1}∪{a^n c^n|n≥1} 就没有任何 LL(k) 文法能生成。所以只有部分文法可等价改写成 LL(1)。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 三、判断题（共7题； 共28.0分）",
+    "paraIndex": 40
+   },
+   "id": "cp-judge-016"
+  },
+  {
+   "type": "judge",
+   "chapter": 2,
+   "tags": [
+    "文法与推导",
+    "语法分析"
+   ],
+   "stem": "LR(1)分析中括号中的1是指，在选用产生式A→α进行分析，看当前读入符号是否在FIRST(α)中。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。LR(1) 中的 1 表示分析过程中至多向前看一个输入符号：归约项目写成 [A→α·, a]，其中 a 是向前看符号，只有当前输入符号等于 a 时才用该产生式归约。用 FIRST(α) 判断属于 LL(1) 构造 SELECT 集以及求项目集闭包的范畴；LR(1) 决定归约的依据是项目自带的向前看符号与 LR 分析表，而非当前符号是否落在 FIRST(α) 中。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 三、判断题（共7题； 共28.0分）",
+    "paraIndex": 41
+   },
+   "id": "cp-judge-017"
+  },
+  {
+   "type": "blank",
+   "chapter": 2,
+   "tags": [
+    "语法分析"
+   ],
+   "stem": "自底向上语法分析根据分析表中的不同，执行四个动作，分别是移进、归约、____、____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "接受"
+    ],
+    [
+     "报错"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "接受、报错",
+   "explanation": "两个空依次为：接受、报错。自底向上（LR）分析器每一步用当前状态和当前输入符号查分析表决定动作，共四种：移进（把输入符号压栈并转入新状态）、归约（按产生式 A→β 把栈顶的 β 换成 A）、接受（栈中只剩开始符号且输入已读完，分析成功）、报错（表中该项为空，说明存在语法错误）。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 四、填空题（共7题； 共31.0分）",
+    "paraIndex": 42
+   },
+   "id": "cp-blank-011"
+  },
+  {
+   "type": "blank",
+   "chapter": 2,
+   "tags": [
+    "文法与推导",
+    "语法分析"
+   ],
+   "stem": "对于产生式A→aA，有三个LR(0)项，即A→·aA，为移进项；A→a·A，为____，A→aA·为____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "待约项"
+    ],
+    [
+     "归约项"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "待约项、归约项",
+   "explanation": "两个空依次为：待约项、归约项。LR(0) 项目按圆点位置分类：圆点在最左（A→·aA）为移进项，圆点后是终结符，需移进该符号；圆点在中间且其后为非终结符（A→a·A）为待约项，须先归约出 A 才能继续；圆点在最右（A→aA·）为归约项，表示右部已识别完，可整体归约。易混点是待约项与归约项都要归约，但前者归约的是圆点后的非终结符，后者归约的是整个右部。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 四、填空题（共7题； 共31.0分）",
+    "paraIndex": 43
+   },
+   "id": "cp-blank-012"
+  },
+  {
+   "type": "blank",
+   "chapter": 2,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "活前缀是____的前缀。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "右句型"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "B. 右句型",
+   "explanation": "空为：右句型。活前缀是右句型（规范句型）的一个前缀，且该前缀不含句柄右边的任何符号，也就是移进—归约过程中可能出现在分析栈里的符号串。它是构造 LR 分析表的基础：DFA 的每个状态对应一个活前缀集合，识别出活前缀就能判定何时移进、何时归约，从而保证归约的合法性。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 四、填空题（共7题； 共31.0分）",
+    "paraIndex": 44
+   },
+   "id": "cp-blank-013"
+  },
+  {
+   "type": "blank",
+   "chapter": 2,
+   "tags": [
+    "文法与推导",
+    "语法分析"
+   ],
+   "stem": "出现在移动归约语法分析器栈中的右句型的前缀集合为____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "活前缀"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "活前缀",
+   "explanation": "空为：活前缀。移进—归约分析器的栈中自底向上保存着已扫描并归约过的符号串，它始终是某个右句型的前缀，所有可能出现在栈中的这类前缀的集合就称为活前缀。以活前缀为状态可构造识别活前缀的 DFA（项目集规范族），LR(0)、SLR(1)、LR(1) 分析表都在此基础上生成。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 四、填空题（共7题； 共31.0分）",
+    "paraIndex": 45
+   },
+   "id": "cp-blank-014"
+  },
+  {
+   "type": "blank",
+   "chapter": 2,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "设有文法G[S]E→E+T | E-T | TT→T*F | T/F | FF→F↑P | PP→(E) | a给出句型T-T/F+a的句柄____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "T/F"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "T/F",
+   "explanation": "空为：T/F。句柄是规范句型中最左的直接短语，即自底向上分析时下一步应当归约的子串。句型 T-T/F+a 由 E→E-T、E→E+T、T→T/F 等逐步推导得到，其中 T/F 是产生式 T→T/F 右部在语法树中一步形成、且处于最左可归约位置的子串，故为句柄。注意 T、T-T/F 等虽也是短语，但不是直接短语或内部还含更小的直接短语，不能作为句柄。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 四、填空题（共7题； 共31.0分）",
+    "paraIndex": 46
+   },
+   "id": "cp-blank-015"
+  },
+  {
+   "type": "blank",
+   "chapter": 2,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "设有文法G[S]E→E+T | E-T | TT→T*F | T/F | FF→F↑P | PP→(E) | a给出句型T-T/F+a的素短语____，____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "T/F"
+    ],
+    [
+     "a"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "T/F、a",
+   "explanation": "两空依次为：T/F、a。素短语指至少含一个终结符、并且除自身之外不再包含更小素短语的短语。该句型的短语有 T、T/F、a、T-T/F、T-T/F+a 等：T 不含终结符，T-T/F 与整个句型内部都含有素短语 T/F，均不满足“不含更小素短语”的条件，只有含终结符“/”的 T/F 和终结符叶子 a 是素短语。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 四、填空题（共7题； 共31.0分）",
+    "paraIndex": 47
+   },
+   "id": "cp-blank-016"
+  },
+  {
+   "type": "blank",
+   "chapter": 2,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "设有文法G[S]E→E+T | E-T | TT→T*F | T/F | FF→F↑P | PP→(E) | a给出句型T+T*F-F↑a的句柄____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "T*F"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "T*F",
+   "explanation": "空为：T*F。句柄是当前句型中最左的可归约直接短语。句型 T+T*F-F↑a 由 E→E-T、E→E+T、T→T*F 等推导而成，其中 T*F 是产生式 T→T*F 的右部一步形成、且位置最靠左的直接短语，故为句柄；归约它得到 T+T-F↑a，再把 T+T 归约为 E。F↑a 虽也是直接短语，但位于右侧，须待其左边的部分归约后才处理。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第四章作业 · 四、填空题（共7题； 共31.0分）",
+    "paraIndex": 48
+   },
+   "id": "cp-blank-017"
+  },
+  {
+   "type": "single",
+   "chapter": 3,
+   "tags": [
+    "综合"
+   ],
+   "stem": "运算符与运算对象类型不符属于（）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "语法错误"
+    },
+    {
+     "key": "B",
+     "text": "语义错误"
+    },
+    {
+     "key": "C",
+     "text": "语用错误"
+    },
+    {
+     "key": "D",
+     "text": "规则集合"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "B. 语义错误",
+   "explanation": "选 B。运算符与运算对象类型不符在语法结构上是合法的（如整型量与实型指针相加），词法分析和语法分析都发现不了，必须由语义分析阶段的类型检查（静态语义检查）判定，故属语义错误。语法错误指标记序列不符合文法，如括号不配对、缺分号；语用错误涉及程序与运行环境或使用方式的约定，与类型无关；规则集合不是错误类型。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第五章作业 · 一、单选题（共4题； 共80.0分）",
+    "paraIndex": 49
+   },
+   "id": "cp-single-012"
+  },
+  {
+   "type": "single",
+   "chapter": 3,
+   "tags": [
+    "综合"
+   ],
+   "stem": "与逆波兰式(后缀表达式)ab+c*d+对应的中缀表达式是（）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "a+b+c*d"
+    },
+    {
+     "key": "B",
+     "text": "(a+b)*c+d"
+    },
+    {
+     "key": "C",
+     "text": "(a+b)*(c+d)"
+    },
+    {
+     "key": "D",
+     "text": "a+b*c+d"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "B. (a+b)*c+d",
+   "explanation": "选 B。后缀式求值是遇运算对象入栈、遇运算符弹出两个对象压回结果：ab+ 得 a+b，再遇 c 与 * 得 (a+b)*c，最后遇 d 与 + 得 (a+b)*c+d，括号全部由运算次序隐含。A 让 c*d 先算，缺少括号；C 把 d 也纳入乘法，结构为 (a+b)*(c+d)；D 实际是 a+(b*c)+d，得不出 a+b 作为整体先乘 c 的效果。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第五章作业 · 一、单选题（共4题； 共80.0分）",
+    "paraIndex": 50
+   },
+   "id": "cp-single-013"
+  },
+  {
+   "type": "single",
+   "chapter": 3,
+   "tags": [
+    "编译过程"
+   ],
+   "stem": "后缀式abc−+−d+可用表达式( )来表示。",
+   "options": [
+    {
+     "key": "A",
+     "text": "(−(a+b)−c)+d"
+    },
+    {
+     "key": "B",
+     "text": "−(a+(b−c))+d"
+    },
+    {
+     "key": "C",
+     "text": "−(a−(b+c))+d"
+    },
+    {
+     "key": "D",
+     "text": "(a−(−b+c))+d"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "B. -(a+(b-c))+d",
+   "explanation": "选 B。逐字符扫描 abc-+-d+：a、b、c 入栈；− 作用于 b、c 得 b−c，栈中为 a 与 (b−c)；+ 得 a+(b−c)；再遇 −，因只有一个运算对象，按一元负号对整个 a+(b−c) 取负；d 入栈后 + 得 −(a+(b−c))+d。A 把负号位置放错，C 中加号的两侧对象搞错，D 把负号加在 b 上，都与后缀式中运算符的作用顺序不一致。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第五章作业 · 一、单选题（共4题； 共80.0分）",
+    "paraIndex": 51
+   },
+   "id": "cp-single-014"
+  },
+  {
+   "type": "single",
+   "chapter": 3,
+   "tags": [
+    "编译过程"
+   ],
+   "stem": "表达式A*(B-C*(C/D))的后缀式为( )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "ABC-CD/**"
+    },
+    {
+     "key": "B",
+     "text": "ABCCD/*−*"
+    },
+    {
+     "key": "C",
+     "text": "ABC-*CD/*"
+    },
+    {
+     "key": "D",
+     "text": "以上都不对"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "B. ABCCD/*-*",
+   "explanation": "选 B。按由内向外、先乘除后加减的实际计算顺序生成后缀式：C/D 写作 CD/，C*(C/D) 写作 CCD/*，B−C*(C/D) 写作 BCCD/*−，最后与 A 相乘得 ABCCD/*−*。A 把减法位置提前、C 把乘号位置提前，都改变了运算对象。后缀式的特点是不用括号，运算符出现的先后次序就是实际的计算次序。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第五章作业 · 一、单选题（共4题； 共80.0分）",
+    "paraIndex": 52
+   },
+   "id": "cp-single-015"
+  },
+  {
+   "type": "judge",
+   "chapter": 3,
+   "tags": [
+    "文法与推导",
+    "语义分析与属性文法"
+   ],
+   "stem": "终结符既可以有综合属性，又可以有继承属性。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。终结符是语法树的叶子，它的属性值在词法分析时由单词符号直接提供，如常数的数值、标识符的名字与符号表入口，因此终结符只具有综合属性，不存在继承属性。继承属性是由父结点或左兄弟结点的属性值计算出来的，用于自上而下传递上下文信息，只在非终结符上定义。所以终结符可以有综合属性，但不能有继承属性。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第五章作业 · 二、判断题（共2题； 共20.0分）",
+    "paraIndex": 53
+   },
+   "id": "cp-judge-018"
+  },
+  {
+   "type": "judge",
+   "chapter": 3,
+   "tags": [
+    "语义分析与属性文法"
+   ],
+   "stem": "只使用综合属性的语法制导定义称为S属性定义。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。语法制导定义中，若每个产生式所带的语义规则只用综合属性计算，即属性值由右部（子结点）的属性推出，则称为 S 属性定义。它的求值可按语法树自下而上完成，适合在自底向上分析中边归约边计算；而允许使用继承属性的 L 属性定义必须按深度优先次序求值，实现更复杂。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理第五章作业 · 二、判断题（共2题； 共20.0分）",
+    "paraIndex": 54
+   },
+   "id": "cp-judge-019"
+  },
+  {
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "有限自动机"
+   ],
+   "stem": "所谓 NFA 的确定化，是指对任给的 NFA，都能相应地构造一个 DFA，使它们有相同的什么()。",
+   "options": [
+    {
+     "key": "A",
+     "text": "状态集"
+    },
+    {
+     "key": "B",
+     "text": "符号集"
+    },
+    {
+     "key": "C",
+     "text": "接受集"
+    },
+    {
+     "key": "D",
+     "text": "结点集"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "C. 接受集",
+   "explanation": "选 C。确定化的目标是消除 NFA 的不确定性，使构造出的 DFA 与原 NFA 识别同一个语言，即两者的接受集（所接受符号串的集合）完全相同，这也是“等价”的唯一标准。状态集必然改变（DFA 的一个状态对应 NFA 的一组状态），符号集可保持不变，结点集与弧数都不是等价要求，只有语言相同才算确定化成功，子集法即可实现。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 一、单选题（共8题；共40.0分）",
+    "paraIndex": 55
+   },
+   "id": "cp-single-016"
+  },
+  {
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "综合"
+   ],
+   "stem": "语言 L={a^m b^n | m≥0，n≥1} 的正规表达式是什么()。",
+   "options": [
+    {
+     "key": "A",
+     "text": "a*bb*"
+    },
+    {
+     "key": "B",
+     "text": "aa*bb*"
+    },
+    {
+     "key": "C",
+     "text": "aa*b*"
+    },
+    {
+     "key": "D",
+     "text": "a*b*"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "A. a*bb*",
+   "explanation": "选 A。该语言要求 a 的个数 m≥0、b 的个数 n≥1：a* 允许零个或多个 a，bb* 表示至少一个 b，故 a*bb* 恰好对应。B 的 aa* 要求 m≥1，漏掉 m=0 的情形；C 的 b* 允许 n=0，会多出没有 b 的串；D 的 a*b* 同样允许 n=0 且不保证至少有一个 b。三者与题设的取值约束都不一致。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 一、单选题（共8题；共40.0分）",
+    "paraIndex": 56
+   },
+   "id": "cp-single-017"
+  },
+  {
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "正规式"
+   ],
+   "stem": "正规式 M1 和 M2 等价是指",
+   "options": [
+    {
+     "key": "A",
+     "text": "M1 和 M2 的状态数相等"
+    },
+    {
+     "key": "B",
+     "text": "M1 和 M2 的有向弧条数相等"
+    },
+    {
+     "key": "C",
+     "text": "M1 和 M2 所识别的语言集相等"
+    },
+    {
+     "key": "D",
+     "text": "M1 和 M2 状态数和有向弧条数相等"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "C. M1 和 M2 所识别的语言集相等",
+   "explanation": "选 C。正规式（以及有限自动机、正规文法）所描述的对象是它表示的正规集，即所识别的语言，因此两个正规式等价当且仅当 L(M1)=L(M2)，与状态数、有向弧条数无关。同一个语言可由状态数相差很大的多个自动机表示，状态数与弧条数相等既非必要条件也非充分条件，D 只是把两个无关指标并列，更不成立。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 一、单选题（共8题；共40.0分）",
+    "paraIndex": 57
+   },
+   "id": "cp-single-018"
+  },
+  {
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "文法 G[N]=（{b}，{N，B}，N，{N→b | bB，B→bN}），该文法所描述的语言是",
+   "options": [
+    {
+     "key": "A",
+     "text": "L(G[N])={b^i | i≥0}"
+    },
+    {
+     "key": "B",
+     "text": "L(G[N])={b^{2i} | i≥0}"
+    },
+    {
+     "key": "C",
+     "text": "L(G[N])={b^{2i+1} | i≥0}"
+    },
+    {
+     "key": "D",
+     "text": "L(G[N])={b^{2i+1} | i≥1}"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "C. L(G[N])={b^{2i+1} | i≥0}",
+   "explanation": "选 C。推导时 N→b 直接产生 1 个 b；走 N→bB、B→bN 每完成一轮增加 2 个 b 又回到 N，最后必须以 N→b 收尾，故产生的 b 个数为 2k+1，最短串就是单个 b，即 {b^{2i+1}|i≥0}。A 含 b 的任意次幂（含 b²、ε），B 只含偶数个 b 且含空串，D 的 i≥1 会漏掉最短串 b，均与推导结果不符。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 一、单选题（共8题；共40.0分）",
+    "paraIndex": 58
+   },
+   "id": "cp-single-019"
+  },
+  {
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "一个句型中的最左（ ）称为该句型的句柄。",
+   "options": [
+    {
+     "key": "A",
+     "text": "短语"
+    },
+    {
+     "key": "B",
+     "text": "简单短语"
+    },
+    {
+     "key": "C",
+     "text": "素短语"
+    },
+    {
+     "key": "D",
+     "text": "终结符号"
+    }
+   ],
+   "answers": [
+    "B"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "B. 简单短语",
+   "explanation": "选 B。简单短语（直接短语）是某产生式右部在语法树中对应的、高度为 1 的子树的叶子串；句型中最左的直接短语即句柄，它是自底向上分析当前应当归约的对象。短语的范围更宽（可含多层子树），素短语另行要求至少含一个终结符且不含更小的素短语，终结符号本身也不是句柄的定义，故只有 B 正确。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 一、单选题（共8题；共40.0分）",
+    "paraIndex": 59
+   },
+   "id": "cp-single-020"
+  },
+  {
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "词法分析"
+   ],
+   "stem": "词法分析器的输出是（）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "单词记号"
+    },
+    {
+     "key": "B",
+     "text": "源程序"
+    },
+    {
+     "key": "C",
+     "text": "语法单位"
+    },
+    {
+     "key": "D",
+     "text": "目标程序"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "A. 单词记号",
+   "explanation": "选 A。词法分析器以源程序字符流为输入，逐个字符扫描拼装，识别出具有独立意义的最小语法单位，输出单词记号（种别码加属性值）序列，如关键字、标识符、常数、界符，并完成删空白与注释、登记符号表等辅助工作。源程序是它的输入，语法单位是语法分析处理的对象，目标程序是后续阶段才产生的，都不是词法分析的输出。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 一、单选题（共8题；共40.0分）",
+    "paraIndex": 60
+   },
+   "id": "cp-single-021"
+  },
+  {
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "有限自动机"
+   ],
+   "stem": "有限自动机能识别（）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "上下文无关文法"
+    },
+    {
+     "key": "B",
+     "text": "上下文有关文法"
+    },
+    {
+     "key": "C",
+     "text": "正规文法"
+    },
+    {
+     "key": "D",
+     "text": "短语文法"
+    }
+   ],
+   "answers": [
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "C. 正规文法",
+   "explanation": "选 C。有限自动机（DFA 与 NFA）、正规式、正规文法三者等价，识别的正是 3 型语言即正规语言，能力受有限状态数限制，无法处理需要计数的嵌套结构。上下文无关文法要用下推栈才能识别，上下文有关文法与 0 型短语文法更超出有限状态装置的能力，因此有限自动机只能识别正规文法所描述的语言。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 一、单选题（共8题；共40.0分）",
+    "paraIndex": 61
+   },
+   "id": "cp-single-022"
+  },
+  {
+   "type": "single",
+   "chapter": 4,
+   "tags": [
+    "有限自动机"
+   ],
+   "stem": "有限自动机可以有（）个初始状态。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一个"
+    },
+    {
+     "key": "B",
+     "text": "两个"
+    },
+    {
+     "key": "C",
+     "text": "三个"
+    },
+    {
+     "key": "D",
+     "text": "多个"
+    }
+   ],
+   "answers": [
+    "A"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "A. 一个",
+   "explanation": "选 A。按课程采用的有限自动机定义，M=(S,Σ,f,S0,Z) 中 S0 是唯一的初始状态，识别一律从它出发；终态集 Z 可以有多个，NFA 中同一状态对同一输入也可有多个后继，但初态仍只有一个。若形式上给出多个起点，可引入一个新的唯一初态并用 ε 弧连到各起点，二者等价，故规范定义下初始状态唯一。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 一、单选题（共8题；共40.0分）",
+    "paraIndex": 62
+   },
+   "id": "cp-single-023"
+  },
+  {
+   "type": "multiple",
+   "chapter": 4,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "文法 G[E]：E→T | E+TT→F | T*FF→a | (E)该文法句型 E+F*(E+T) 的简单短语是下列符号串中的____。",
+   "options": [
+    {
+     "key": "A",
+     "text": "(E+T)"
+    },
+    {
+     "key": "B",
+     "text": "E+T"
+    },
+    {
+     "key": "C",
+     "text": "F"
+    },
+    {
+     "key": "D",
+     "text": "F*(E+T)"
+    }
+   ],
+   "answers": [
+    "B",
+    "C"
+   ],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": null,
+   "referenceAnswer": "B、C",
+   "explanation": "选 B、C。直接（简单）短语是产生式右部在语法树中一步对应的叶子串。句型 E+F*(E+T) 中，E→E+T 的右部 E+T 是一棵高度为 1 的子树，故 E+T 是简单短语；T→F 使左侧 T 直接推出 F，故 F 也是简单短语。A 的 (E+T) 由 F→(E+T) 产生，但括号内 E 已展开成 E+T，高度大于 1；D 的 F*(E+T) 来自 T→T*F，子结点均已展开，也不是简单短语。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 二、多选题（共1题；共6.0分）",
+    "paraIndex": 63
+   },
+   "id": "cp-multiple-005"
+  },
+  {
+   "type": "judge",
+   "chapter": 4,
+   "tags": [
+    "文法与推导"
+   ],
+   "stem": "文法 G[S]：S::=aCd，aC::=Ba，C::=aaC，B::=b 是上下文有关文法。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。该文法中 aC::=Ba 的左部含有上下文符号，不是 A→β 的简单形式；逐条检查非缩短条件：|aC|=|Ba|=2，S::=aCd 右部长度 3 大于左部 1，C::=aaC 右部 3 大于左部 1，B::=b 右部长度 1 不小于左部 1，且全文法不含 ε 产生式，满足 1 型文法“右部不短于左部”的要求，故属上下文有关文法。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 三、判断题（截图收录第1、2、3、5、6、7题；第4题未在截图中）",
+    "paraIndex": 64
+   },
+   "id": "cp-judge-020"
+  },
+  {
+   "type": "judge",
+   "chapter": 4,
+   "tags": [
+    "正规式"
+   ],
+   "stem": "r·t 是 Σ 上的正规式，它表示的正规集是 L(r)∪L(t)。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。r·t 表示连接（并置）运算，其正规集是 L(r)L(t)，即由 L(r) 中的串与 L(t) 中的串首尾拼接而成的所有串；L(r)∪L(t) 是选择运算 r|t 的正规集。题中把连接的语义误写成并。正确表述应为 L(r·t)=L(r)L(t)。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 三、判断题（截图收录第1、2、3、5、6、7题；第4题未在截图中）",
+    "paraIndex": 65
+   },
+   "id": "cp-judge-021"
+  },
+  {
+   "type": "judge",
+   "chapter": 4,
+   "tags": [
+    "正规式"
+   ],
+   "stem": "设 r 和 s 分别是正规式，则有 L(r|s)=L(r)L(s)。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。r|s 是选择（或）运算，含义是“或取 r 或取 s”，其正规集为 L(r|s)=L(r)∪L(s)；两个语言做连接才写作 L(r)L(s)，对应正规式 r·s。题目等式把并运算写成了连接，正确表述应为 L(r|s)=L(r)∪L(s)。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 三、判断题（截图收录第1、2、3、5、6、7题；第4题未在截图中）",
+    "paraIndex": 66
+   },
+   "id": "cp-judge-022"
+  },
+  {
+   "type": "judge",
+   "chapter": 4,
+   "tags": [
+    "正规式"
+   ],
+   "stem": "r|t 是 Σ 上的正规式，它表示的正规集是 L(r)∩L(t)。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "错误",
+   "referenceAnswer": "错误",
+   "explanation": "该说法错误。r|t 是选择运算，表示从 L(r) 或 L(t) 中任取一个串，正规集为并集 L(r)∪L(t)，而不是交集；交集并不属于正规式的基本运算（并、连接、闭包）。正确表述为 L(r|t)=L(r)∪L(t)。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 三、判断题（截图收录第1、2、3、5、6、7题；第4题未在截图中）",
+    "paraIndex": 67
+   },
+   "id": "cp-judge-023"
+  },
+  {
+   "type": "judge",
+   "chapter": 4,
+   "tags": [
+    "正规式"
+   ],
+   "stem": "r·t 是 Σ 上的正规式，它表示的正规集是 L(r)L(t)。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。r·t 是连接运算，其正规集 L(r)L(t) 由所有形如 xy 的串组成，其中 x∈L(r)、y∈L(t)，即前段取自 L(r)、后段取自 L(t) 并顺序拼接。注意区分：选择运算 r|t 对应 L(r)∪L(t)，闭包 r* 对应 L(r)* 的任意次连接，三种基本运算语义不同，不可混用。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 三、判断题（截图收录第1、2、3、5、6、7题；第4题未在截图中）",
+    "paraIndex": 68
+   },
+   "id": "cp-judge-024"
+  },
+  {
+   "type": "judge",
+   "chapter": 4,
+   "tags": [
+    "综合"
+   ],
+   "stem": "φr = rφ = φ",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [],
+   "judgeAnswer": "正确",
+   "referenceAnswer": "正确",
+   "explanation": "该说法正确。φ 表示空语言，即不含任何串的集合；连接运算要求从左、右两个语言中各取一个串拼接，而空语言中取不出任何串，因此 φr 与 rφ 都不可能含有串，结果仍是空语言 φ。易混点是与空串 ε 的区别：εr=rε=r，因为 ε 是长度为 0 的串，可作为连接运算的单位元。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 三、判断题（截图收录第1、2、3、5、6、7题；第4题未在截图中）",
+    "paraIndex": 69
+   },
+   "id": "cp-judge-025"
+  },
+  {
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "词法分析"
+   ],
+   "stem": "词法扫描器的任务是从____中识别出一个个单词符号。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "源程序"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "源程序",
+   "explanation": "空为：源程序。词法扫描器（词法分析器）的输入是源程序的字符流，它按词法规则把字符逐个拼装、切分成具有独立意义的最小语法单位，识别出一个个单词符号（Token），输出（种别码，属性值）二元组序列交给语法分析器，同时顺带删除空白与注释、把标识符登记进符号表。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 四、填空题（共10题；共40.0分）",
+    "paraIndex": 70
+   },
+   "id": "cp-blank-018"
+  },
+  {
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "文法分类",
+    "文法与推导"
+   ],
+   "stem": "文法分为四种类型，即 0 型、1 型、2 型、3 型。其中 3 型文法是____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "正规文法"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "正规文法",
+   "explanation": "空为：正规文法。Chomsky 把文法分为四型：0 型短语文法（无限制）、1 型上下文有关文法、2 型上下文无关文法、3 型正规文法（左线性或右线性）。3 型文法与正规式、有限自动机三者等价，描述正规语言，是词法分析的理论基础；2 型文法对应下推自动机，是语法分析的理论基础。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 四、填空题（共10题；共40.0分）",
+    "paraIndex": 71
+   },
+   "id": "cp-blank-019"
+  },
+  {
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "正规式"
+   ],
+   "stem": "如果两个正规式 r 与 t 表示的正规集相同，则称它们是____的，记作 r=t。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "等价"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "等价",
+   "explanation": "空为：等价。若两个正规式 r 与 t 表示的正规集相同，即 L(r)=L(t)，则称 r 与 t 等价，记作 r=t。这里的等号是语言层面的相等，而非书写形式的相同：例如 (a*b*)* 与 (a|b)* 形式不同却等价。判断等价可用正规式的代数变换化简，也可分别构造有限自动机后比较接受集。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 四、填空题（共10题；共40.0分）",
+    "paraIndex": 72
+   },
+   "id": "cp-blank-020"
+  },
+  {
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "文法与推导",
+    "正规式"
+   ],
+   "stem": "正规文法转换成正规式，文法产生式为 A→xB，B→y，正规式为____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "A=xy"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "A=xy",
+   "explanation": "空为：A=xy。由 A→xB、B→y 可知：A 先推出终结符 x 与非终结符 B，B 再推出 y，把 B 的产生式代入 A 的右部即得 A→xy，对应正规式 A=xy，是连接运算。求正规文法对应的正规式常用代入消元法：反复用各非终结符的右部去替换它，直到只剩开始符号，再用并、连接、闭包三种运算化简。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 四、填空题（共10题；共40.0分）",
+    "paraIndex": 73
+   },
+   "id": "cp-blank-021"
+  },
+  {
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "文法与推导",
+    "正规式"
+   ],
+   "stem": "正规文法转换成正规式，截图显示文法产生式为 A→x、A→y，正规式为____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "A=x|y"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "A=x|y",
+   "explanation": "空为：A=x|y。当一个非终结符对应多个候选式（可由 x 推出，也可由 y 推出）时，各候选式之间是“或”的关系，应用选择运算符 | 连接，合并写作 A=x|y，其正规集为两个候选串集合的并；只有候选式之间是先后拼接关系才用连接，同一成分重复出现才用闭包 *，注意区分三种基本运算。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 四、填空题（共10题；共40.0分）",
+    "paraIndex": 74
+   },
+   "id": "cp-blank-022"
+  },
+  {
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "有限自动机"
+   ],
+   "stem": "状态转换图是一个有向图，结点代表状态，用____表示，内部数字表示状态名称，状态之间由箭弧连接，箭弧上有符号作为标记。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "圆圈"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "圆圈",
+   "explanation": "空为：圆圈。状态转换图是有向图：结点代表状态，通常画成圆圈，圈内标注状态名（数字或字母）；状态之间用带箭头的弧连接，弧上标注输入符号，表示在源状态下读入该符号后转到目标状态；初态用一条带箭头的进入弧指出，终态（接受状态）用双圈表示。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 四、填空题（共10题；共40.0分）",
+    "paraIndex": 75
+   },
+   "id": "cp-blank-023"
+  },
+  {
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "有限自动机"
+   ],
+   "stem": "每个状态转换图中的状态数量有限，都有____的一个起始状态，和至少一个接受状态，用____符号表示。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "唯一"
+    ],
+    [
+     "双圈"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "唯一；双圈",
+   "explanation": "两空依次为：唯一、双圈。状态转换图中的状态个数有限，必须有且仅有一个起始状态（初态），识别过程从它开始；接受状态（终态）可以有一个或多个，用双圈表示，读完全部输入后若停在终态，该符号串即被接受。初态唯一、终态可多个是自动机定义中的基本约定，也是与一般有向图的区别。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 四、填空题（共10题；共40.0分）",
+    "paraIndex": 76
+   },
+   "id": "cp-blank-024"
+  },
+  {
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "有限自动机"
+   ],
+   "stem": "有限自动机分为____有限自动机 DFA 和____有限自动机 NFA 两类。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "确定"
+    ],
+    [
+     "不确定（非确定）"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "确定；不确定（非确定）",
+   "explanation": "两空依次为：确定、不确定（非确定）。DFA 即确定的有限自动机，转移函数 f:S×Σ→S 是单值的，每个状态对每个输入符号至多有一个后继，且不允许 ε 弧；NFA 即非确定有限自动机，转移函数值域是状态子集，同一状态对同一输入可有多个后继，还允许 ε 转移。二者识别语言的能力相同，可相互转换。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 四、填空题（共10题；共40.0分）",
+    "paraIndex": 77
+   },
+   "id": "cp-blank-025"
+  },
+  {
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "有限自动机"
+   ],
+   "stem": "一个确定的有限自动机 DFA M 是五元组 <S，Σ，____，S0，____>。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "f（转移函数）"
+    ],
+    [
+     "Z（终态集）"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "f（转移函数）；Z（终态集）",
+   "explanation": "两空依次为：f（转移函数）、Z（终态集）。DFA 记作五元组 M=(S,Σ,f,S0,Z)：S 为有穷状态集，Σ 为输入字母表，f 为 S×Σ→S 的转移函数，S0∈S 为唯一初态，Z⊆S 为终态（接受状态）集合。当且仅当从 S0 出发读完整串后停在 Z 中时，该串被 M 接受。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 四、填空题（共10题；共40.0分）",
+    "paraIndex": 78
+   },
+   "id": "cp-blank-026"
+  },
+  {
+   "type": "blank",
+   "chapter": 4,
+   "tags": [
+    "正规式",
+    "有限自动机"
+   ],
+   "stem": "利用闭包运算从 NFA 到 DFA 的等价构造算法是____。",
+   "options": [],
+   "answers": [],
+   "answerSource": "explicit",
+   "blankAnswers": [
+    [
+     "子集法"
+    ]
+   ],
+   "judgeAnswer": null,
+   "referenceAnswer": "子集法",
+   "explanation": "空为：子集法（子集构造法）。它把 NFA 的“状态集合”作为 DFA 的一个状态：从 ε-closure({S0}) 出发，对每个输入符号 a 先求 move 再取 ε-闭包得到新状态，反复直到不再产生新的集合。所得 DFA 状态数取决于 NFA 状态集的幂集，最多 2^n 个，二者接受同一语言，从而实现确定化。",
+   "images": [],
+   "difficulty": 2,
+   "status": "ok",
+   "source": {
+    "doc": "编译原理作业题目汇总.docx",
+    "section": "编译原理词法分析作业（截图补充） · 四、填空题（共10题；共40.0分）",
+    "paraIndex": 79
+   },
+   "id": "cp-blank-027"
+  }
+ ]
+}

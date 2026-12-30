@@ -1,0 +1,1313 @@
+[
+ {
+  "id": "nc-multiple-001",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)以下哪些是网络通信的例子?",
+  "options": [
+   "A. 使用即时通信软件(如QQ)与好友聊天",
+   "B. 使用计算机在线观看视频",
+   "C. 从公司的邮箱下载邮件到自己的电脑中",
+   "D. 使用传统座机进行通话"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-002",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)以下哪些与封装和解封装的目的有关?",
+  "options": [
+   "A. 加快通信的速度",
+   "B. 不同网络之间的互通",
+   "C. 通信协议的分层",
+   "D. 缩短报文的长度"
+  ],
+  "answers": [
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-003",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选)以下哪些是具体的网络协议?",
+  "options": [
+   "A. HTTP",
+   "B. FTP",
+   "C. OSI",
+   "D. ISO",
+   "E. TCP",
+   "F. IP",
+   "G. TCP/IP"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "E",
+   "F"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-004",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选) 对网络协议进行分层有哪些好处?",
+  "options": [
+   "A. 有利于协议设计",
+   "B. 有利于协议管理",
+   "C. 有利于学习和理解协议",
+   "D. 有利于提高通信效率",
+   "E. 有利于修改协议"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C",
+   "E"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-005",
+  "type": "multiple",
+  "chapter": 6,
+  "stem": "(多选) 按地理覆盖范围划分，可以将网络分为哪几种类型?",
+  "options": [
+   "A. 局域网",
+   "B. 以太网",
+   "C. 互联网",
+   "D. 广域网",
+   "E. Internet"
+  ],
+  "answers": [
+   "A",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-006",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选) VRP是一种()",
+  "options": [
+   "A. 网络操作系统",
+   "B. 系统软件",
+   "C. 网络设备",
+   "D. 支撑多种网络设备的软件平台"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-007",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)首次登录新设备后，一般需要进行哪些配置?",
+  "options": [
+   "A. 配置设备名称",
+   "B. 配置系统时钟",
+   "C. 配置设备的IP地址",
+   "D. 配置用户界面"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-008",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选) TCP协议的三次握手过程中不会涉及到下面哪些TCP分段?",
+  "options": [
+   "A. SYN",
+   "B. SYN+ACK",
+   "C. ACK",
+   "D. FIN",
+   "E. FIN+ACK"
+  ],
+  "answers": [
+   "D",
+   "E"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-009",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)下列描述中正确的是?",
+  "options": [
+   "A. RIP 协议是一种静态路由协议",
+   "B. RIP 协议是一种EGP (Exterior Gateway Protocol)",
+   "C. OSPF协议是一种 IGP (Interior Gateway Protocol)",
+   "D. RIP协议是种基于 DV (Distance Vector)算法的路由协议"
+  ],
+  "answers": [
+   "C",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-010",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "（双选）TCP/IP模型的网络接入层对应OSI模型的哪些分层?（）",
+  "options": [
+   "A. 物理层",
+   "B. 数据链路层",
+   "C. 网络层",
+   "D. 传输层",
+   "E. 应用层"
+  ],
+  "answers": [
+   "A",
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-011",
+  "type": "multiple",
+  "chapter": 6,
+  "stem": "下列哪些协议属于网络接口层协议？",
+  "options": [
+   "A. Ethernet",
+   "B. PPP",
+   "C. IP",
+   "D. TCP",
+   "E. HTTP"
+  ],
+  "answers": [
+   "A",
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-012",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "下列哪些是TCP/IP模型的优点？",
+  "options": [
+   "A. 简化了网络协议的设计",
+   "B. 提高了网络的灵活性和可扩展性",
+   "C. 增加了网络的复杂性",
+   "D. 降低了网络的安全性",
+   "E. 减少了网络的兼容性问题"
+  ],
+  "answers": [
+   "A",
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-013",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "下列哪些协议属于应用层协议？",
+  "options": [
+   "A. HTTP",
+   "B. FTP",
+   "C. TCP",
+   "D. IP",
+   "E. DNS"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "E"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-014",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "下列哪些协议属于传输层协议？",
+  "options": [
+   "A. TCP",
+   "B. UDP",
+   "C. IP",
+   "D. HTTP",
+   "E. FTP"
+  ],
+  "answers": [
+   "A",
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-015",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "下列哪些协议属于互联网层协议？",
+  "options": [
+   "A. IP",
+   "B. ICMP",
+   "C. ARP",
+   "D. TCP",
+   "E. HTTP"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-016",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "关于VRP系统中的路由协议优先级，下列说法正确的是？",
+  "options": [
+   "A. 直连路由的优先级高于动态路由",
+   "B. RIP协议的优先级高于OSPF协议",
+   "C. 静态路由的优先级可以通过手动设置来改变",
+   "D. BGP协议的优先级高于RIP协议"
+  ],
+  "answers": [
+   "A",
+   "C",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-017",
+  "type": "multiple",
+  "chapter": 5,
+  "stem": "关于VRP系统中的ACL（访问控制列表），下列哪些描述是正确的？",
+  "options": [
+   "A. ACL可以用来过滤数据包",
+   "B. ACL只能应用于入方向",
+   "C. ACL可以基于源IP地址进行匹配",
+   "D. ACL可以基于端口号进行匹配"
+  ],
+  "answers": [
+   "A",
+   "C",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-018",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "（双选）下列哪个MAC地址属于烧录MAC地址？（）",
+  "options": [
+   "A. 11-11-11-11-11-11",
+   "B. 22-22-22-22-22-22",
+   "C. 33-33-33-33-33-33",
+   "D. 44-44-44-44-44-44"
+  ],
+  "answers": [
+   "B",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-019",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)以下哪些是网络通信的例子?",
+  "options": [
+   "A. 使用即时通信软件(如QQ)与好友聊天",
+   "B. 使用计算机在线观看视频",
+   "C. 从公司的邮箱下载邮件到自己的电脑中",
+   "D. 使用传统座机进行通话"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "duplicate",
+  "images": [],
+  "duplicateOf": "nc-multiple-001"
+ },
+ {
+  "id": "nc-multiple-020",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)以下哪些与封装和解封装的目的有关? （ ）",
+  "options": [
+   "A. 加快通信的速度",
+   "B. 不同网络之间的互通",
+   "C. 通信协议的分层"
+  ],
+  "answers": [
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-021",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选)以下哪些是具体的网络协议? ()",
+  "options": [
+   "A. HTTP",
+   "B. FTP",
+   "C. OSI",
+   "D. ISO",
+   "E. TCP",
+   "F. IP",
+   "G. TCP/IP"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "E",
+   "F"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "duplicate",
+  "images": [],
+  "duplicateOf": "nc-multiple-003"
+ },
+ {
+  "id": "nc-multiple-022",
+  "type": "multiple",
+  "chapter": 2,
+  "stem": "(多选)下列关于VLAN的描述中， 错误的是",
+  "options": [
+   "A. VLAN技术可以将一个规模较大的冲突域隔离成若干个规模较小的冲突域",
+   "B. VLAN 技术可以将一个规模较大的二层广播域隔离成若干个规模较小的二层广播域",
+   "C. 位于不同VLAN中的计算机之间无法进行通信",
+   "D. 位于同一VLAN中的计算机之间可以进行二层通信"
+  ],
+  "answers": [
+   "A",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-023",
+  "type": "multiple",
+  "chapter": 2,
+  "stem": "(多选)下列关于VLAN的描述中，正确的是(）",
+  "options": [
+   "A. IEEE 802.1Q帧的Tag中的VID的实际有效值可以是1",
+   "B. IEEE 802.1Q帧的Tag中的VID的实际有效值可以是1024",
+   "C. IEEE 802.1Q帧的Tag中的VID的实际有效值可以是2048",
+   "D. IEEE 802.1Q帧的Tag中的VID的实际有效值可以是4 096"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-024",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)以下哪些不是正确的主机接口IP地址?",
+  "options": [
+   "A. 12.3.4.5.6",
+   "B. 12.3.4.567",
+   "C. 12.3.4.5",
+   "D. 224.5.6.7"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-025",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选) 以下哪些地址不可用于Internet?",
+  "options": [
+   "A. 0.0.0.0",
+   "B. 255.255.255.255",
+   "C. 10.1.1.1",
+   "D. 168.254.1.1",
+   "E. 172.18.1.1",
+   "F. 192.1.1.1",
+   "G. 192.168.1.1"
+  ],
+  "answers": [
+   "C",
+   "E",
+   "G"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-026",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选)以下描述中错误的是?",
+  "options": [
+   "A. 路由器的接口收到一个广播帧后，会把这个广播帧直接丢弃，不进行任何三层处理",
+   "B. 路由器的接口收到一个广播帧后，会把这个广播帧进行泛洪",
+   "C. 路由器的接口收到一个单播帧后，可能会把这个帧直接丢弃"
+  ],
+  "answers": [
+   "A",
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-027",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)以下关于IP报文的说法中正确的有?",
+  "options": [
+   "A. IP报文没有尾部",
+   "B. IP报文的长度不能超过65536字节",
+   "C. IP报文头部至少有20字节"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-028",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)路由信息的来源有哪些?",
+  "options": [
+   "A. 设备自动发现的直连路由",
+   "B. 手工配置的静态路由",
+   "C. 路由协议发现的路由",
+   "D. 以上都不是"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-029",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)与RIP-1相比，以下哪些选项是RIP-2的优势?（）",
+  "options": [
+   "A. RIP-2可以使用组播方式发送RIP消息",
+   "B. RIP-2支持认证功能",
+   "C. IP-2 不仅可以将跳数作为路由开销的定义，还可以将带宽作为路由开销的定义",
+   "D. RIP-2支持无类路由"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-030",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选)下列描述中正确的是?",
+  "options": [
+   "A. 一台RIP路由器可以同时具备触发更新功能和水平分割功能",
+   "B. 一台RIP路由器可以同时具备触发更新功能和毒性逆转功能",
+   "C. 一台RIP路由器可以同时具备毒性逆转功能和水平分割功能",
+   "D. 一台RIP路由器可以同时具备触发更新功能、水平分割功能、毒性逆转功能"
+  ],
+  "answers": [
+   "A",
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-031",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选)关于OSPF的区域化结构， 下列描述中正确的是?",
+  "options": [
+   "A. 一个多区域OSPF网络中，骨干区域只能有一个",
+   "B. 一个多区域OSPF网络中，至少存在一个ABR",
+   "C. 一个ABR肯定也是一个骨干路由器",
+   "D. 一个骨干路由器肯定也是一个ABR",
+   "E. ASBR只能出现在骨干区域中",
+   "F. 一个多区域OSPF网络中有且只能有一个ASBR",
+   "G. 非骨干区域之间的通信必需通过骨干区域中转才能实现"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C",
+   "G"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-032",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)在OSPF协议中，需要选举DR/BDR的网络类型有?",
+  "options": [
+   "A. Broadcast网络",
+   "B. NBMA (Non-Broadcast Multi-Access)网络",
+   "C. P2P网络",
+   "D. P2MP网络"
+  ],
+  "answers": [
+   "A",
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-033",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选)关于OSPF邻居关系和邻接关系，下列描述中正确的是?（）",
+  "options": [
+   "A. 在一个OSPF网络中，邻居关系的数量与邻接关系的数量有可能是相等的",
+   "B. 对于一个OSPF网络中的某个路由器而言，它的邻居路由器的数量总是等于或小于它的邻接路由器的数量",
+   "C. 同一广播网络中的DR和BDR之间应该建立起邻接关系",
+   "D. 在一个多区域OSPF网络中，ABR是不可能与任何其他的路由器建立邻接关系的"
+  ],
+  "answers": [
+   "A",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-034",
+  "type": "multiple",
+  "chapter": 2,
+  "stem": "(多选)通过以下哪些设备可以实现不同VLAN间的通信?（）",
+  "options": [
+   "A. 路由器",
+   "B. 二层交换机",
+   "C. 三层交换机"
+  ],
+  "answers": [
+   "A",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-035",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选)下列描述中正确的是?",
+  "options": [
+   "A. 路由器内部可以存在MAC地址表",
+   "B. 路由器内部不存在MAC地址表",
+   "C. 三层交换机内部可以存在路由表",
+   "D. 三层交换机内部可以存在MAC地址表"
+  ],
+  "answers": [
+   "B",
+   "C",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-036",
+  "type": "multiple",
+  "chapter": 2,
+  "stem": "(多选)下列描述中正确的是? ()",
+  "options": [
+   "A. 路由器的子接口需要配置IP地址",
+   "B. 路由器的子接口无需配置IP地址",
+   "C. 三层交换机的VLANIF接口需要配置IP地址",
+   "D. 三层交换机的VLANIF接口无需配置IP地址"
+  ],
+  "answers": [
+   "A",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-037",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选)下列描述中正确的是?",
+  "options": [
+   "A. 路由器上不同的三层口之间可以建立二层转发通道",
+   "B. 路由器上不同的三层口之间可以建立三层转发通道",
+   "C. 二层交换机上不同的二层口之间可以建立二层转发通道",
+   "D. 二层交换机上不同的二层口之间可以建立三层转发通道",
+   "E. 三层交换机上不同的二层口之间可以建立二层转发通道",
+   "F. 三层交换机上不同的混合口之间可以建立三层转发通道",
+   "G. 三层交换机上不同的混合口之间可以建立二层转发通道"
+  ],
+  "answers": [
+   "B",
+   "C",
+   "E",
+   "F",
+   "G"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-038",
+  "type": "multiple",
+  "chapter": 2,
+  "stem": "（多选）下列关于二层隔离端口描述正确的是（ ）。",
+  "options": [
+   "A. 划分到相同VLAN中的相同隔离组之间的主机可以相互访问",
+   "B. 划分到相同VLAN中的相同隔离组之间的主机不可以相互访问",
+   "C. 划分到相同VLAN中的不相同隔离组之间的主机可以相互访问",
+   "D. 划分到相同VLAN中的不相同隔离组之间的主机不可以相互访问"
+  ],
+  "answers": [
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-039",
+  "type": "multiple",
+  "chapter": 6,
+  "stem": "(多选)关于DHCP协议，以下说法中正确的是?（ )",
+  "options": [
+   "A. DHCP协议的前身是BOOTP协议",
+   "B. DHCP Server每次给DHCP Client分配一个IP地址时，只是跟DHCP Client订立了一个关于这个IP地址的租约",
+   "C. 决定IP地址租约期长短的是DHCP Server,而不是DHCP Client",
+   "D. DHCP中继代理的作用是在DHCP Client与DHCP Server之间进行DHCP消息的中转",
+   "E. 如果没有DHCP中继代理，则DHCP Client与DHCP Server之间是无法传递DHCP消息的"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-040",
+  "type": "multiple",
+  "chapter": 6,
+  "stem": "(多选)假设DHCP Client已经从DHCP Server获取了IP地址。那么，DHCPClient因重新自动面需要再次获取上一次得到的P 地址时，则只需要经历下面哪些阶段?（）",
+  "options": [
+   "A. 发现阶段",
+   "B. 请求阶段",
+   "C. 确认阶段",
+   "D. 提供阶段"
+  ],
+  "answers": [
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-041",
+  "type": "multiple",
+  "chapter": 6,
+  "stem": "(多选)关于DHCP中继，以下说法中正确的是?（）",
+  "options": [
+   "A. DHCP Server和DHCP中继代理位于同一个网段(二层入播域)，但它们都没有与DHCP Client位于同一个网段。 在这种情况下，HDCP是不能正常工作的",
+   "B. DHCP Client和DHCP中继代理位于同一个网段。但它们都没有与DHCPServer位于同一个网段。在这种情况下，DHCP 是可以正常工作的",
+   "C. DHCP中继代理是DHCP的必要组成部分。没有DHCP中继代理，DHCP就无法正常工作"
+  ],
+  "answers": [
+   "A",
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-042",
+  "type": "multiple",
+  "chapter": 6,
+  "stem": "(多选)关于NAT技术，以下说法中正确的是?（）",
+  "options": [
+   "A. 使用NAT技术时的基本场景是:公网内部进行通信",
+   "B. 使用NAT技术时的基本场景是:私网内部进行通信",
+   "C. 使用NAT技术时的基本场景是:私网与公网进行通信",
+   "D. NAT技术可以在一定程度上节约公有IP地址资源",
+   "E. IP 地址空间中，私有IP地址的数量远小于公有IP 地址的数量。NAT技术的使用，可以在很大程度上节约私有IP地址资源",
+   "F. Easy IP是NAPT的一种特殊情况"
+  ],
+  "answers": [
+   "C",
+   "D",
+   "F"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-043",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "（选择两项）下列哪两种类型的OSPF网络不选举DR/BDR?（）",
+  "options": [
+   "A. 点到点网络",
+   "B. 点到多点网络",
+   "C. 广播网络",
+   "D. 非广播多路访问网络"
+  ],
+  "answers": [
+   "A",
+   "B"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-044",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选)下列描述中正确的是?（ ）",
+  "options": [
+   "A. 以太帧的格式有两种，分别是IEEE 802.3格式和IEEE 802.4格式",
+   "B. 以太帧的格式有两种，分别是IEE 802.3格式和EthernetⅡ格式",
+   "C. 以太帧的格式有两种，分别是Ethernet Ⅰ格式和Ethernet Ⅱ格式",
+   "D. 以太帧的格式有两种，分别是IEEE 802.3格式和DIX格式"
+  ],
+  "answers": [
+   "B",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-045",
+  "type": "multiple",
+  "chapter": 4,
+  "stem": "(多选) 下列描述中正确的是?",
+  "options": [
+   "A. 以太帧中的目的MAC地址只能是一个单播MAC地址",
+   "B. 以太帧中的源MAC地址只能是一个单播MAC地址",
+   "C. 组播帧的源MAC地址一定是一个单播MAC地址"
+  ],
+  "answers": [
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-046",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选) 下列描述中正确的是?( )",
+  "options": [
+   "A. 计算机的端口在收到一个广播帧后，一定会将帧中的载荷数据送给上层协议去处理",
+   "B. 计算机的端口在收到一个广播帧后，会对该帧执行泛洪操作",
+   "C. 交换机的某个端口在收到一个广播帧后，一定会将帧中的载荷数据送给上层协议去处理",
+   "D. 交换机的某个端口在收到一个广播帧后，会对该帧执行泛洪操作"
+  ],
+  "answers": [
+   "A",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-047",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "(多选）下列描述中正确的是?",
+  "options": [
+   "A. 计算机中的MAC地址表也具有老化机制",
+   "B. 从统计的角度看，如果交换机MAC地址表中的地址表项越少，则交换机执行泛洪操作的可能性就越大",
+   "C. 从统计的角度看，如果交换机MAC地址表中的地址表项越少，则网络中出现垃圾流量的可能性就越大"
+  ],
+  "answers": [
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-048",
+  "type": "multiple",
+  "chapter": 1,
+  "stem": "( 多选)关于ARP下列描述中正确的是?( )",
+  "options": [
+   "A. ARP的作用是根据已知的MAC地址信息获取相应的IP地址信息",
+   "B. ARP的作用是根据已知的IP地址信息获取相应的MAC地址信息",
+   "C. ARP是一个数据链路层协议",
+   "D. ARP是一个网络层协议"
+  ],
+  "answers": [
+   "B",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-049",
+  "type": "multiple",
+  "chapter": 3,
+  "stem": "(多选)关于STP,下列描述正确的是?",
+  "options": [
+   "A. 根桥上不存在指定端口",
+   "B. 根桥上不存在根端口",
+   "C. 一个非根桥上可能存在一个根端口和多个指定端口",
+   "D. 一个非根桥上可能存在多个根端口和一个指定端口"
+  ],
+  "answers": [
+   "B",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-050",
+  "type": "multiple",
+  "chapter": 3,
+  "stem": "(多选)关于STP,下列描述正确的是?",
+  "options": [
+   "A. 根桥不可能发送TCN BPDU",
+   "B. 非根桥不可能发送TC标志置1的Configuration BPDU",
+   "C. STP协议帧是单播帧",
+   "D. STP协议帧是组播帧"
+  ],
+  "answers": [
+   "A",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-051",
+  "type": "multiple",
+  "chapter": 3,
+  "stem": "(多选)关于STP，下列描述正确的是?",
+  "options": [
+   "A. 桥优先级的值越小，则桥优先级越高",
+   "B. 一个交换机的BID ( Bridge Identifer) 的值越小，则它成为根桥的可能性就越大",
+   "C. PID 的值不会影响根桥的选举结果",
+   "D. 非根桥上可能既无根端口，也无指定端口"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-052",
+  "type": "multiple",
+  "chapter": 2,
+  "stem": "(多选)关于链路聚合技术，下列描述中正确的是?（）",
+  "options": [
+   "A. 链路聚合技术可以用在两台路由器之间",
+   "B. 链路聚合技术可以用在两台交换机之间",
+   "C. 链路聚合技术可以用在两台服务器之间",
+   "D. 链路聚合技术不可以用在一台交换机与一台路由器之间",
+   "E. 链路聚合技术不可以用在一台服务器与一台路由器之间",
+   "F. 链路聚合技术可以用在一台服务器与一台交换机之间"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C",
+   "F"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-053",
+  "type": "multiple",
+  "chapter": 2,
+  "stem": "(多选)关于链路聚合技术，下列描述中正确的是?（)",
+  "options": [
+   "A. 链路聚合技术可以用来灵活地增加设备之间的带宽",
+   "B. 在接收端聚合端口的帧接收队列中，帧的先后顺序必须与它们在发送端聚合端口的帧发送队列中的先后顺序严格地保持一致",
+   "C. 链路聚合技术可以用来增强设备之间连接的可靠性",
+   "D. SmartLink和LACP都是IEEE针对链路聚合技术制定的标准规范"
+  ],
+  "answers": [
+   "A",
+   "C"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-054",
+  "type": "multiple",
+  "chapter": 5,
+  "stem": "(多选)关于高级ACL的规则，下 列说法中正确的是?( ）",
+  "options": [
+   "A. 高级ACL的规则可用于识别报文的TCP目的端口号",
+   "B. 高级ACL的规则可用于识别报文的TCP源端口号",
+   "C. 高级ACL的规则可用于识别报文的UDP目的端口号",
+   "D. 高级ACL的规则可用于识别报文的UDP源端口号",
+   "E. 高级ACL的规则可用于识别报文的目的IP地址"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-multiple-055",
+  "type": "multiple",
+  "chapter": 6,
+  "stem": "DHCP服务器可以为客户端提供哪些信息？",
+  "options": [
+   "A. IP地址",
+   "B. 子网掩码",
+   "C. 默认网关",
+   "D. DNS服务器地址",
+   "E. MAC地址"
+  ],
+  "answers": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-case-001",
+  "type": "case",
+  "chapter": 2,
+  "stem": "vlan间通信，要求：vlan 2 vlan3不能通信，vlan 2 vlan3能和vlan100通信，使用hybrid接口实现,提交配置文件",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "[SWA-GigabitEthernet0/0/1]port link-type hybrid\n[SWA-GigabitEthernet0/0/1]port hybrid tagged vlan 2 3 100\n[SWA-GigabitEthernet0/0/2]port hybrid pvid vlan 2\n[SWA-GigabitEthernet0/0/2]port hybrid untagged vlan 2 100\n[SWA-GigabitEthernet0/0/3]port hybrid pvid vlan 3\n[SWA-GigabitEthernet0/0/3]port hybrid untagged vlan 3 100\n[SWB-GigabitEthernet0/0/1]port link-type hybrid\n[SWB-GigabitEthernet0/0/1]port hybrid tagged vlan 2 3 100\n[SWB-GigabitEthernet0/0/2]port hybrid pvid vlan 100\n[SWB-GigabitEthernet0/0/2]port hybrid untagged vlan 2 3 100",
+  "status": "ok",
+  "images": [
+   "media/image3.png"
+  ]
+ },
+ {
+  "id": "nc-case-002",
+  "type": "case",
+  "chapter": 1,
+  "stem": "请在下图中，采用OSPF协议完成相应配置，实现网络的互联互通。拓扑图及接口地址如图所示。其中设备的router-id使用设备号，比如AR1的router-id  为1.1.1.1，以此类推。拓扑图及接口地址如图所示。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "R1的配置命令：\n（1）R1的基础配置\n[huawei]sys R1\n[R1]int g0/0/0\n[R1-GigabitEthernet0/0/0]ip add 1.1.1.1 24\n[R1]int g0/0/1\n[R1-GigabitEthernet0/0/1]ip add 2.2.2.1 24\n[R1]int LoopBack 0\n[R1-LoopBack0]ip add 10.0.0.1 24\n（2）#创建OSPF进程1，并且设置router-ID为1.1.1.1，激活OSPF；\n[R1] ospf 1 router-id 1.1.1.1\n[R1]ospf 1\n[R1-ospf-1]area 0\n[R1-ospf-1-area-0.0.0.0]net 1.1.1.0 0.0.0.255\n[R1-ospf-1-area-0.0.0.0]net 2.2.2.0 0.0.0.255\n[R1-ospf-1-area-0.0.0.0]net 10.0.0.0 0.0.0.255\nR2的配置命令：\n（2）R2的基础配置\n[huawei]sys R2\n[R2]int g0/0/0\n[R2-GigabitEthernet0/0/0]ip add 1.1.1.2 24\n[R2]int g0/0/1\n[R2-GigabitEthernet0/0/1]ip add 3.3.3.1 24\n[R2]int LoopBack 0\n[R2-LoopBack0]ip add 20.0.0.1 24\n（2）#创建OSPF进程1，并且设置router-ID为2.2.2.2；激活OSPF\n[R2] ospf 1 router-id 2.2.2.2\n[R2]ospf 1\n[R2-ospf-1]area 0\n[R2-ospf-1-area-0.0.0.0]net 1.1.1.0 0.0.0.255\n[R2-ospf-1-area-0.0.0.0]net 3.3.3.0 0.0.0.255\n[R2-ospf-1-area-0.0.0.0]net 20.0.0.0 0.0.0.255\n三、R3的配置\n1、R3的基本配置命令：\n[huawei]sys R3\n[R3]int g0/0/0\n[R3-GigabitEthernet0/0/0]ip add 3.3.3.2 24\n[R3]int g0/0/1\n[R3-GigabitEthernet0/0/1]ip add 4.4.4.1 24\n[R3]int LoopBack 0\n[R3-LoopBack0]ip add 30.0.0.1 24\n2、#创建OSPF进程1，并且设置router-ID为3.3.3.3；在R3上激活OSPF\n[R3]ospf 1\n[R3-ospf-1]area 0\n[R3-ospf-1-area-0.0.0.0]net 3.3.3.0 0.0.0.255\n[R3-ospf-1-area-0.0.0.0]net 4.4.4.0 0.0.0.255\n[R3-ospf-1-area-0.0.0.0]net 30.0.0.0 0.0.0.255",
+  "status": "ok",
+  "images": [
+   "media/image4.png"
+  ]
+ },
+ {
+  "id": "nc-case-003",
+  "type": "case",
+  "chapter": 5,
+  "stem": "拓扑图及网段地址如图所示。\n要求：（1）采用OSPF协议完成路由协议配置。其中设备的router-id使用设备号，比如AR1的router-id  为1.1.1.1，以此类推。\n（2）配置基本ACL使PC1无法访问PC2",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "【拓扑】AR1 GE0/0/0 192.168.12.1/24—AR2 GE0/0/2 192.168.12.2/24；AR1 GE0/0/1 192.168.1.100/24—PC1 192.168.1.1/24；AR2 GE0/0/0 192.168.2.100/24—PC2 192.168.2.1/24；AR2 GE0/0/1 192.168.3.100/24—PC3 192.168.3.1/24；所有网段属于 area 0。\n\n一、AR1 的基础配置\n[huawei]sysname AR1\n[AR1]interface GigabitEthernet0/0/1\n[AR1-GigabitEthernet0/0/1]ip address 192.168.1.100 24\n[AR1-GigabitEthernet0/0/1]quit\n[AR1]interface GigabitEthernet0/0/0\n[AR1-GigabitEthernet0/0/0]ip address 192.168.12.1 24\n[AR1-GigabitEthernet0/0/0]quit\n\n二、AR1 的 OSPF 配置\n[AR1]ospf 1 router-id 1.1.1.1\n[AR1-ospf-1]area 0\n[AR1-ospf-1-area-0.0.0.0]network 192.168.1.0 0.0.0.255\n[AR1-ospf-1-area-0.0.0.0]network 192.168.12.0 0.0.0.255\n[AR1-ospf-1-area-0.0.0.0]quit\n\n三、AR2 的基础配置\n[huawei]sysname AR2\n[AR2]interface GigabitEthernet0/0/2\n[AR2-GigabitEthernet0/0/2]ip address 192.168.12.2 24\n[AR2-GigabitEthernet0/0/2]quit\n[AR2]interface GigabitEthernet0/0/0\n[AR2-GigabitEthernet0/0/0]ip address 192.168.2.100 24\n[AR2-GigabitEthernet0/0/0]quit\n[AR2]interface GigabitEthernet0/0/1\n[AR2-GigabitEthernet0/0/1]ip address 192.168.3.100 24\n[AR2-GigabitEthernet0/0/1]quit\n\n四、AR2 的 OSPF 配置\n[AR2]ospf 1 router-id 2.2.2.2\n[AR2-ospf-1]area 0\n[AR2-ospf-1-area-0.0.0.0]network 192.168.12.0 0.0.0.255\n[AR2-ospf-1-area-0.0.0.0]network 192.168.2.0 0.0.0.255\n[AR2-ospf-1-area-0.0.0.0]network 192.168.3.0 0.0.0.255\n[AR2-ospf-1-area-0.0.0.0]quit\n\n五、基本 ACL：使 PC1 无法访问 PC2\n[AR2]acl 2000\n[AR2-acl-basic-2000]rule 5 deny source 192.168.1.0 0.0.0.255\n[AR2-acl-basic-2000]rule 10 permit\n[AR2-acl-basic-2000]quit\n[AR2]interface GigabitEthernet0/0/0\n[AR2-GigabitEthernet0/0/0]traffic-filter outbound acl 2000\n[AR2-GigabitEthernet0/0/0]quit\n\n解析：\n1. 基本 ACL 只能匹配源 IP、不能指定目的地址，因此把它应用在 AR2 面向 PC2 的 GE0/0/0 的“出方向”上，只拦截发往 PC2 且源地址属于 192.168.1.0/24（PC1）的报文；PC1 访问 PC3（192.168.3.0/24）的流量从 GE0/0/1 出去，不受影响。\n2. 华为 ACL 匹配完所有规则仍未命中的报文默认被丢弃，所以必须显式配置 rule 10 permit 放行其他流量。\n3. 若把 ACL 配在 AR1 的 GE0/0/1 入方向，会连 PC1 访问 PC3 一起阻断，不符合“只让 PC1 不能访问 PC2”的要求。\n验证：display ospf peer 看到 AR1、AR2 均为 FULL；display acl 2000；PC1 ping PC2 不通，PC1 ping 192.168.3.1 通。",
+  "status": "ok",
+  "images": [
+   "media/image5.png"
+  ]
+ },
+ {
+  "id": "nc-case-004",
+  "type": "case",
+  "chapter": 1,
+  "stem": "拓扑图及网段地址如图所示。\n要求：通过浮动静态路由，使PC1与PC2之间的通信使用主链路AR1-AR2-AR3，备份链路AR1-AR4-AR3",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "【拓扑】AR1 GE0/0/0 172.16.10.1/24（接 PC1）、GE0/0/2 10.10.12.1/24、GE0/0/1 10.10.14.1/24；AR2 GE0/0/1 10.10.12.2/24、GE0/0/2 10.10.23.2/24；AR3 GE0/0/0 172.16.30.3/24（接 PC2）、GE0/0/2 10.10.23.3/24、GE0/0/1 10.10.34.3/24；AR4 GE0/0/1 10.10.14.4/24、GE0/0/2 10.10.34.4/24。PC1 172.16.10.10/24 网关 172.16.10.1，PC2 172.16.30.10/24 网关 172.16.30.3。\n\n一、AR1：主路由走 AR2，备份路由走 AR4（preference 100）\n[huawei]sysname AR1\n[AR1]interface GigabitEthernet0/0/0\n[AR1-GigabitEthernet0/0/0]ip address 172.16.10.1 24\n[AR1-GigabitEthernet0/0/0]quit\n[AR1]interface GigabitEthernet0/0/2\n[AR1-GigabitEthernet0/0/2]ip address 10.10.12.1 24\n[AR1-GigabitEthernet0/0/2]quit\n[AR1]interface GigabitEthernet0/0/1\n[AR1-GigabitEthernet0/0/1]ip address 10.10.14.1 24\n[AR1-GigabitEthernet0/0/1]quit\n[AR1]ip route-static 172.16.30.0 255.255.255.0 10.10.12.2\n[AR1]ip route-static 172.16.30.0 255.255.255.0 10.10.14.4 preference 100\n\n二、AR2：串接主链路，去程转 AR3、回程转 AR1\n[huawei]sysname AR2\n[AR2]interface GigabitEthernet0/0/1\n[AR2-GigabitEthernet0/0/1]ip address 10.10.12.2 24\n[AR2-GigabitEthernet0/0/1]quit\n[AR2]interface GigabitEthernet0/0/2\n[AR2-GigabitEthernet0/0/2]ip address 10.10.23.2 24\n[AR2-GigabitEthernet0/0/2]quit\n[AR2]ip route-static 172.16.10.0 255.255.255.0 10.10.12.1\n[AR2]ip route-static 172.16.30.0 255.255.255.0 10.10.23.3\n\n三、AR3：主路由走 AR2，备份路由走 AR4（preference 100）\n[huawei]sysname AR3\n[AR3]interface GigabitEthernet0/0/0\n[AR3-GigabitEthernet0/0/0]ip address 172.16.30.3 24\n[AR3-GigabitEthernet0/0/0]quit\n[AR3]interface GigabitEthernet0/0/2\n[AR3-GigabitEthernet0/0/2]ip address 10.10.23.3 24\n[AR3-GigabitEthernet0/0/2]quit\n[AR3]interface GigabitEthernet0/0/1\n[AR3-GigabitEthernet0/0/1]ip address 10.10.34.3 24\n[AR3-GigabitEthernet0/0/1]quit\n[AR3]ip route-static 172.16.10.0 255.255.255.0 10.10.23.2\n[AR3]ip route-static 172.16.10.0 255.255.255.0 10.10.34.4 preference 100\n\n四、AR4：备份链路的中间节点\n[huawei]sysname AR4\n[AR4]interface GigabitEthernet0/0/1\n[AR4-GigabitEthernet0/0/1]ip address 10.10.14.4 24\n[AR4-GigabitEthernet0/0/1]quit\n[AR4]interface GigabitEthernet0/0/2\n[AR4-GigabitEthernet0/0/2]ip address 10.10.34.4 24\n[AR4-GigabitEthernet0/0/2]quit\n[AR4]ip route-static 172.16.10.0 255.255.255.0 10.10.14.1\n[AR4]ip route-static 172.16.30.0 255.255.255.0 10.10.34.3\n\n解析：\n1. 静态路由默认优先级为 60，把备份路由的 preference 设为 100（数值越大优先级越低），两条路由目的相同、下一跳不同，正常情况下只有优先级高的主路由进入路由表，备份路由处于“备用”状态，这就是浮动静态路由。\n2. 主链路（AR1—AR2 或 AR2—AR3）故障时，主路由因下一跳不可达被撤销，优先级 100 的备份路由自动生效，流量改走 AR1—AR4—AR3。\n验证：display ip routing-table 172.16.30.0，正常情况下 NextHop 为 10.10.12.2；在 AR1 上 shutdown GE0/0/2 后再查看，NextHop 变为 10.10.14.4，PC1 ping PC2 仍通。",
+  "status": "ok",
+  "images": [
+   "media/image6.png",
+   "media/image7.png"
+  ]
+ },
+ {
+  "id": "nc-case-005",
+  "type": "case",
+  "chapter": 2,
+  "stem": "拓扑图及网段地址如图所示。\n要求：（1）通过三层交换机实现VLAN间通信的配置\n（2）通过以太网Trunk链路实现VLAN间通信的配置\n（3）在不同VLAN间配置动态路由协议OSPF实现互联互通",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "【拓扑】S1：Vlanif3 10.0.3.254/24、Vlanif4 10.0.4.254/24、Vlanif5 10.0.5.1/24；S2：Vlanif5 10.0.5.2/24、Vlanif6 10.0.6.254/24、Vlanif7 10.0.7.254/24。S1 GE0/0/13—S3（VLAN3 10.0.3.0/24）、S1 GE0/0/1—R1（VLAN4 10.0.4.0/24）、S2 GE0/0/3—R3（VLAN6 10.0.6.0/24）、S2 GE0/0/6—S4（VLAN7 10.0.7.0/24）；S1 与 S2 之间用 GE0/0/9、GE0/0/10 两条链路做 Trunk。\n\n一、S1（三层交换机）：VLAN 划分 + VLANIF 网关\n[S1]vlan batch 3 4 5\n[S1]interface Vlanif3\n[S1-Vlanif3]ip address 10.0.3.254 24\n[S1-Vlanif3]quit\n[S1]interface Vlanif4\n[S1-Vlanif4]ip address 10.0.4.254 24\n[S1-Vlanif4]quit\n[S1]interface Vlanif5\n[S1-Vlanif5]ip address 10.0.5.1 24\n[S1-Vlanif5]quit\n[S1]interface GigabitEthernet0/0/13\n[S1-GigabitEthernet0/0/13]port link-type access\n[S1-GigabitEthernet0/0/13]port default vlan 3\n[S1-GigabitEthernet0/0/13]quit\n[S1]interface GigabitEthernet0/0/1\n[S1-GigabitEthernet0/0/1]port link-type access\n[S1-GigabitEthernet0/0/1]port default vlan 4\n[S1-GigabitEthernet0/0/1]quit\n\n二、S2（三层交换机）：VLAN 划分 + VLANIF 网关\n[S2]vlan batch 5 6 7\n[S2]interface Vlanif5\n[S2-Vlanif5]ip address 10.0.5.2 24\n[S2-Vlanif5]quit\n[S2]interface Vlanif6\n[S2-Vlanif6]ip address 10.0.6.254 24\n[S2-Vlanif6]quit\n[S2]interface Vlanif7\n[S2-Vlanif7]ip address 10.0.7.254 24\n[S2-Vlanif7]quit\n[S2]interface GigabitEthernet0/0/3\n[S2-GigabitEthernet0/0/3]port link-type access\n[S2-GigabitEthernet0/0/3]port default vlan 6\n[S2-GigabitEthernet0/0/3]quit\n[S2]interface GigabitEthernet0/0/6\n[S2-GigabitEthernet0/0/6]port link-type access\n[S2-GigabitEthernet0/0/6]port default vlan 7\n[S2-GigabitEthernet0/0/6]quit\n\n三、S1—S2 之间配置 Trunk 链路（承载 VLAN5）\n[S1]interface GigabitEthernet0/0/9\n[S1-GigabitEthernet0/0/9]port link-type trunk\n[S1-GigabitEthernet0/0/9]port trunk allow-pass vlan 5\n[S1-GigabitEthernet0/0/9]quit\n[S1]interface GigabitEthernet0/0/10\n[S1-GigabitEthernet0/0/10]port link-type trunk\n[S1-GigabitEthernet0/0/10]port trunk allow-pass vlan 5\n[S1-GigabitEthernet0/0/10]quit\n[S2]interface GigabitEthernet0/0/9\n[S2-GigabitEthernet0/0/9]port link-type trunk\n[S2-GigabitEthernet0/0/9]port trunk allow-pass vlan 5\n[S2-GigabitEthernet0/0/9]quit\n[S2]interface GigabitEthernet0/0/10\n[S2-GigabitEthernet0/0/10]port link-type trunk\n[S2-GigabitEthernet0/0/10]port trunk allow-pass vlan 5\n[S2-GigabitEthernet0/0/10]quit\n（可选优化：两条 Trunk 做链路聚合，提高带宽与可靠性）\n[S1]interface Eth-Trunk 1\n[S1-Eth-Trunk1]port link-type trunk\n[S1-Eth-Trunk1]port trunk allow-pass vlan 5\n[S1-Eth-Trunk1]quit\n[S1]interface GigabitEthernet0/0/9\n[S1-GigabitEthernet0/0/9]eth-trunk 1\n[S1]interface GigabitEthernet0/0/10\n[S1-GigabitEthernet0/0/10]eth-trunk 1\n（S2 侧同样操作）\n\n四、接入侧二层交换机（S3、S4）与路由器接口\n[S3]vlan 3\n[S3]interface Ethernet0/0/13\n[S3-Ethernet0/0/13]port link-type access\n[S3-Ethernet0/0/13]port default vlan 3\n[S3-Ethernet0/0/13]quit\n[S4]vlan 7\n[S4]interface Ethernet0/0/6\n[S4-Ethernet0/0/6]port link-type access\n[S4-Ethernet0/0/6]port default vlan 7\n[S4-Ethernet0/0/6]quit\n[R1]interface GigabitEthernet0/0/1\n[R1-GigabitEthernet0/0/1]ip address 10.0.4.1 24\n[R3]interface GigabitEthernet0/0/2\n[R3-GigabitEthernet0/0/2]ip address 10.0.6.3 24\n\n五、在 S1、S2 上启用 OSPF，实现各 VLAN 互通\n[S1]ospf 1 router-id 1.1.1.1\n[S1-ospf-1]area 0\n[S1-ospf-1-area-0.0.0.0]network 10.0.3.0 0.0.0.255\n[S1-ospf-1-area-0.0.0.0]network 10.0.4.0 0.0.0.255\n[S1-ospf-1-area-0.0.0.0]network 10.0.5.0 0.0.0.255\n[S1-ospf-1-area-0.0.0.0]quit\n[S2]ospf 1 router-id 2.2.2.2\n[S2-ospf-1]area 0\n[S2-ospf-1-area-0.0.0.0]network 10.0.5.0 0.0.0.255\n[S2-ospf-1-area-0.0.0.0]network 10.0.6.0 0.0.0.255\n[S2-ospf-1-area-0.0.0.0]network 10.0.7.0 0.0.0.255\n[S2-ospf-1-area-0.0.0.0]quit\n\n解析：\n1. 第（1）问：在三层交换机上创建 VLAN 并配置 Vlanif 接口作为各 VLAN 的网关，VLAN 内部二层转发、跨 VLAN 由 Vlanif 完成三层转发，这就是“三层交换机实现 VLAN 间通信”。\n2. 第（2）问：S1 与 S2 之间的两条链路配置为 Trunk 并允许 VLAN5 通过，把 S1 的 Vlanif5（10.0.5.1）与 S2 的 Vlanif5（10.0.5.2）连通；Trunk 口对 PVID 帧剥离标签、对其他允许的 VLAN 带标签转发，从而实现跨交换机的同一 VLAN 通信。\n3. 第（3）问：S1、S2 各自把本机的 Vlanif 网段用 network 命令发布到 OSPF area 0，双方交换路由后即可实现 10.0.3.0/24、10.0.4.0/24、10.0.5.0/24、10.0.6.0/24、10.0.7.0/24 全网互通。\n验证：display vlan、display interface Vlanif brief、display ospf peer（FULL）、display ip routing-table；PC（10.0.3.x）ping 10.0.4.x、10.0.7.x 均应通。",
+  "status": "ok",
+  "images": [
+   "media/image8.png"
+  ]
+ },
+ {
+  "id": "nc-case-006",
+  "type": "case",
+  "chapter": 2,
+  "stem": "拓扑图及网段地址如图所示。\n要求：（1）通过交换机划分VLAN（2）利用单臂路由技术实现vlan间通信的配置",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "[S1]interface GigabitEthernet 0/0/10\n[S1-GigabitEthernet0/0/10]port link-type access\n[S1-GigabitEthernet0/0/10]port default vlan 10\n[S1-GigabitEthernet0/0/10]quit\n[S1]interface GigabitEthernet 0/0/20\n[S1-GigabitEthernet0/0/20]port link-type access\n[S1-GigabitEthernet0/0/20]port default vlan 20\n[S1-GigabitEthernet0/0/20]quit\n[S1]interface GigabitEthernet 0/0/1\n[S1-GigabitEthernet0/0/1]port link-type trunk\n[S1-GigabitEthernet0/0/1]port trunk allow-pass vlan 10 20\n[AR1]interface GigabitEthernet 0/0/1.10\n[AR1-GigabitEthernet0/0/1.10]ip address 172.16.10.254 24\n[AR1-GigabitEthernet0/0/1.10]dot1q termination vid 10\n[AR1-GigabitEthernet0/0/1.10]arp broadcast enable\n[AR1-GigabitEthernet0/0/1.10]quit\n[AR1]interface GigabitEthernet 0/0/1.20\n[AR1-GigabitEthernet0/0/1.20]ip address 172.16.20.254 24\n[AR1-GigabitEthernet0/0/1.20]dot1q termination vid 20\n[AR1-GigabitEthernet0/0/1.20]arp broadcast enable",
+  "status": "ok",
+  "images": [
+   "media/image9.png"
+  ]
+ }
+]

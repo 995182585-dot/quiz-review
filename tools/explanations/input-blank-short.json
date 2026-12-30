@@ -1,0 +1,1422 @@
+[
+ {
+  "id": "nc-blank-001",
+  "type": "blank",
+  "chapter": 6,
+  "stem": "WLAN 网络中，FIT AP 与 AC 之间通信使用的协议是____。（CAPWAP）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "CAPWAP"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "CAPWAP",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-002",
+  "type": "blank",
+  "chapter": 6,
+  "stem": "DHCP 协议使用的端口号是 UDP ____（服务器端）和 UDP _____（客户端）。（67、68）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "67"
+   ],
+   [
+    "68"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "67 / 68",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-003",
+  "type": "blank",
+  "chapter": 6,
+  "stem": "NAT 技术中，允许多个内部地址使用一个公网 IP 地址进行通信的技术称为______。（PAT或端口地址转换）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "PAT或端口地址转换"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "PAT或端口地址转换",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-004",
+  "type": "blank",
+  "chapter": 6,
+  "stem": "PPPoE 的工作流程包括______阶段和______阶段。（发现、会话）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "发现"
+   ],
+   [
+    "会话"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "发现 / 会话",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-005",
+  "type": "blank",
+  "chapter": 5,
+  "stem": "华为设备上，基本 ACL 的编号范围是___2000___～___2999___。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "2000"
+   ],
+   [
+    "2999"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "2000 / 2999",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-006",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "以太网帧的最小长度是______字节，最大长度是______字节。（64，1518）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "64"
+   ],
+   [
+    "1518"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "64 / 1518",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-007",
+  "type": "blank",
+  "chapter": 1,
+  "stem": "ARP 协议用于将______地址转换为______地址。（IP，MAC）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "IP"
+   ],
+   [
+    "MAC"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "IP / MAC",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-008",
+  "type": "blank",
+  "chapter": 1,
+  "stem": "ARP 请求报文以______方式发送，ARP 应答报文以______方式发送。（广播，单播）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "广播"
+   ],
+   [
+    "单播"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "广播 / 单播",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-009",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "802.1Q 标签中的 VID 字段长度为______位，可标识______个不同的 VLAN。（12，4094）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "12"
+   ],
+   [
+    "4094"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "12 / 4094",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-010",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "Access 端口接收数据帧时，会为帧添加______的 VLAN 标签。（端口的 PVID）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "端口的 PVID"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "端口的 PVID",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-011",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "Trunk 端口默认允许______VLAN 通过，该 VLAN 的标签在传输时会被剥离。（VLAN 1）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "VLAN 1"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "VLAN 1",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-012",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "Hybrid 端口既可以连接______，又可以连接______。（用户主机，其他交换机）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "用户主机"
+   ],
+   [
+    "其他交换机"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "用户主机 / 其他交换机",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-013",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "VLAN 间路由可以通过______或______实现。（路由器，三层交换机）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "路由器"
+   ],
+   [
+    "三层交换机"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "路由器 / 三层交换机",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-014",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "华为设备上将 Access 端口加入 VLAN 的命令是______。（port default vlan <vlan-id>）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "port default vlan <vlan-id>"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "port default vlan <vlan-id>",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-015",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "华为设备上配置 Trunk 端口允许 VLAN 通过的命令是______。（port trunk allow-pass vlan <vlan-id>）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "port trunk allow-pass vlan <vlan-id>"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "port trunk allow-pass vlan <vlan-id>",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-016",
+  "type": "blank",
+  "chapter": 3,
+  "stem": "二层环路会导致______、______和______等问题。（广播风暴，MAC地址表震荡，多帧复制）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "广播风暴"
+   ],
+   [
+    "MAC地址表震荡"
+   ],
+   [
+    "多帧复制"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "广播风暴 / MAC地址表震荡 / 多帧复制",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-017",
+  "type": "blank",
+  "chapter": 3,
+  "stem": "STP协议通过______机制来消除二层环路。（阻塞冗余链路）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "阻塞冗余链路"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "阻塞冗余链路",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-018",
+  "type": "blank",
+  "chapter": 3,
+  "stem": "STP协议中，每个非根交换机上有且仅有一个______端口，用于连接到根桥。（根/Root）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "根",
+    "Root"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "根/Root",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-019",
+  "type": "blank",
+  "chapter": 6,
+  "stem": "STP 协议中，每个网段上有且仅有一个______端口，用于转发数据到该网段。（指定/Designated）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "指定",
+    "Designated"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "指定/Designated",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-020",
+  "type": "blank",
+  "chapter": 3,
+  "stem": "RSTP 协议比 STP 协议的收敛速度更快，其端口状态分为______、______和______三种。（丢弃 / Discarding，学习 / Learning，转发 / Forwarding）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "丢弃",
+    "Discarding"
+   ],
+   [
+    "学习",
+    "Learning"
+   ],
+   [
+    "转发",
+    "Forwarding"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "丢弃/Discarding / 学习/Learning / 转发/Forwarding",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-021",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "链路聚合技术将多个______接口捆绑成一个______接口，以提高带宽和可靠性。（物理，逻辑/Eth-Trunk）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "物理"
+   ],
+   [
+    "逻辑",
+    "Eth-Trunk"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "物理 / 逻辑/Eth-Trunk",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-022",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "链路聚合的两种模式是______和______。（手工模式，LACP 模式）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "手工模式"
+   ],
+   [
+    "LACP 模式"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "手工模式 / LACP 模式",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-023",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "华为设备上创建链路聚合组的命令是______。（interface Eth-Trunk <trunk-id>）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "interface Eth-Trunk <trunk-id>"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "interface Eth-Trunk <trunk-id>",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-024",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "华为设备上将物理接口加入链路聚合组的命令是______。（trunkport <interface-type> <interface-id>）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "trunkport <interface-type> <interface-id>"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "trunkport <interface-type> <interface-id>",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-025",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "配置链路聚合时，成员接口的______、______和______必须一致。（速率、双工模式、VLAN 配置）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "速率"
+   ],
+   [
+    "双工模式"
+   ],
+   [
+    "VLAN 配置"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "速率 / 双工模式 / VLAN 配置",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-026",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "华为设备上查看 VLAN 信息的命令是______，查看链路聚合状态的命令是______。（display vlan，display eth-trunk <trunk-id>）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "display vlan"
+   ],
+   [
+    "display eth-trunk <trunk-id>"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "display vlan / display eth-trunk <trunk-id>",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-027",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "默认路由的目的网络和子网掩码均为______，用于匹配所有未明确匹配的目的地址。（0.0.0.0）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "0.0.0.0"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "0.0.0.0",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-028",
+  "type": "blank",
+  "chapter": 6,
+  "stem": "华为设备上配置静态路由的命令是______。（ip route-static <destination> <mask> <nexthop>）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "ip route-static <destination> <mask> <nexthop>"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "ip route-static <destination> <mask> <nexthop>",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-029",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "华为设备上配置默认路由的命令是______。（ip route-static 0.0.0.0 0.0.0.0 <nexthop>）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "ip route-static 0.0.0.0 0.0.0.0 <nexthop>"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "ip route-static 0.0.0.0 0.0.0.0 <nexthop>",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-030",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "静态路由的默认管理距离是______，直连路由的管理距离是______。（60，0）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "60"
+   ],
+   [
+    "0"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "60 / 0",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-031",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "RIP 协议基于______算法，使用______作为度量值。（距离矢量，跳数）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "距离矢量"
+   ],
+   [
+    "跳数"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "距离矢量 / 跳数",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-032",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "RIP 协议的最大跳数为______，超过此跳数的路由被认为是不可达的。（15）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "15"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "15",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-033",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "RIP 协议每隔______秒发送一次路由更新报文，使用______端口进行通信。（30，UDP 520）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "30"
+   ],
+   [
+    "UDP 520"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "30 / UDP 520",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-034",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "RIP 协议的两种版本中，______支持子网掩码，______不支持子网掩码。（RIPv2，RIPv1）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "RIPv2"
+   ],
+   [
+    "RIPv1"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "RIPv2 / RIPv1",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-035",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "OSPF 协议基于______算法，使用______作为度量值。（链路状态/Dijkstra，开销/Cost）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "链路状态",
+    "Dijkstra"
+   ],
+   [
+    "开销",
+    "Cost"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "链路状态/Dijkstra / 开销/Cost",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-036",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "OSPF 协议中，______区域是连接所有其他区域的中央区域，通常用Area0 表示。（骨干）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "骨干"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "骨干",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-037",
+  "type": "blank",
+  "chapter": 1,
+  "stem": "OSPF 协议中，______路由器连接多个区域，至少有一个接口属于骨干区域。（ABR / 区域边界）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "ABR",
+    "区域边界"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "ABR/区域边界",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-038",
+  "type": "blank",
+  "chapter": 1,
+  "stem": "OSPF 协议中，______路由器负责将外部路由引入 OSPF 自治系统。（ASBR/自治系统边界）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "ASBR",
+    "自治系统边界"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "ASBR/自治系统边界",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-039",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "OSPF 协议中，Hello 报文的作用是______和______。（发现邻居，维护邻接关系）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "发现邻居"
+   ],
+   [
+    "维护邻接关系"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "发现邻居 / 维护邻接关系",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-040",
+  "type": "blank",
+  "chapter": 3,
+  "stem": "OSPF 协议中，______是网络中优先级最高的路由器，作为生成树的根。（DR / 指定路由器）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "DR",
+    "指定路由器"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "DR/指定路由器",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-041",
+  "type": "blank",
+  "chapter": 1,
+  "stem": "OSPF 协议中，每个非 DR/BDR 路由器与 DR/BDR 之间形成______关系，与其他 DRother 路由器之间形成______关系。（邻接 / Adjacency，邻居 / Neighbor）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "邻接",
+    "Adjacency"
+   ],
+   [
+    "邻居",
+    "Neighbor"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "邻接/Adjacency / 邻居/Neighbor",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-042",
+  "type": "blank",
+  "chapter": 1,
+  "stem": "用户从终端成功登录华为设备后，首先进入______视图，输入______命令可以进入系统视图。（用户，system-view）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "用户"
+   ],
+   [
+    "system-view"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "用户 / system-view",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-043",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "华为设备上，______命令用于查看当前运行配置，______命令用于查看已保存的配置文件。（display current-configuration，display saved-configuration）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "display current-configuration"
+   ],
+   [
+    "display saved-configuration"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "display current-configuration / display saved-configuration",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-044",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "华为设备上查看文件系统中文件列表的命令是______，创建目录的命令是______。（dir，mkdir）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "dir"
+   ],
+   [
+    "mkdir"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "dir / mkdir",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-045",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "华为设备上复制文件的命令是______，重命名文件的命令是______。（copy，rename）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "copy"
+   ],
+   [
+    "rename"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "copy / rename",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-046",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "华为设备的用户权限等级分为______级，其中______级为管理级，拥有最高权限。（16，15）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "16"
+   ],
+   [
+    "15"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "16 / 15",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-047",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "华为设备上查看系统版本信息的命令是______，查看接口状态的命令是______。（display version，display interface brief）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "display version"
+   ],
+   [
+    "display interface brief"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "display version / display interface brief",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-048",
+  "type": "blank",
+  "chapter": 6,
+  "stem": "无线接入点(Wireless Access Point，WAP)是WIFI网络的核心组成部分，AP大致会分成（ ）和（ ）两种。（胖AP或者FatAP、瘦AP或FitAP）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "胖AP或者FatAP"
+   ],
+   [
+    "瘦AP或FitAP"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "胖AP或者FatAP / 瘦AP或FitAP",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-049",
+  "type": "blank",
+  "chapter": 2,
+  "stem": "链路聚合是指将多个物理端口汇聚在一起，形成一个逻辑端口，以实现出/入流量吞吐量在各成员端口的负荷分担，链路聚合模式主要有（ ）模式和（ ）模式两种。（手工、LACP）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "手工"
+   ],
+   [
+    "LACP"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "手工 / LACP",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-050",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "OSPF协议是一种典型的链路状态协议，它定了（ ）、（ ）、非广播多路访问（NBMA）和点到多点（P2MP）四种网络类型。(点到点（P2P） 、广播（Broadcast）)",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "点到点（P2P）"
+   ],
+   [
+    "广播（Broadcast）"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "点到点（P2P） / 广播（Broadcast）",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-051",
+  "type": "blank",
+  "chapter": 6,
+  "stem": "在DHCP协议中，客户端通过______报文向服务器请求特定的IP地址。（DHCP Request）",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "DHCP Request"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "DHCP Request",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-052",
+  "type": "blank",
+  "chapter": 4,
+  "stem": "如果一个内部网络对外的出口只的一个,那么最好配置________( 缺省路由;默认路由)。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "缺省路由",
+    "默认路由"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "缺省路由/默认路由",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-blank-053",
+  "type": "blank",
+  "chapter": 3,
+  "stem": "在STP协议中，根桥的选择依据是__________。 (优先级)",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [
+   [
+    "优先级"
+   ]
+  ],
+  "judgeAnswer": null,
+  "referenceAnswer": "优先级",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-001",
+  "type": "short",
+  "chapter": 2,
+  "stem": "简述 VLAN 技术的作用及优势。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "VLAN（虚拟局域网）技术的主要作用是将一个物理局域网在逻辑上划分成多个不同的广播域。其优势包括：\n隔离广播域：减少广播风暴对网络性能的影响\n提高网络安全性：不同 VLAN 间的设备默认无法直接通信\n简化网络管理：可以根据部门或功能而非物理位置来组织网络\n提高网络灵活性：用户可以在网络中移动位置而无需重新配置 IP 地址",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-002",
+  "type": "short",
+  "chapter": 2,
+  "stem": "解释 Access、Trunk 和 Hybrid 三种端口类型的特点及应用场景。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "Access 端口：通常用于连接用户主机，只能属于一个 VLAN，接收帧时添加 PVID 标签，发送帧时剥离 PVID 标签。\nTrunk 端口：通常用于交换机之间的连接，可以承载多个 VLAN 的流量，默认允许 VLAN 1 通过，发送帧时仅剥离 PVID 标签。\nHybrid 端口：功能最灵活，既可以连接用户主机也可以连接交换机，可以配置多个 VLAN 的帧在发送时剥离标签，适用于复杂的组网场景。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-003",
+  "type": "short",
+  "chapter": 1,
+  "stem": "交换机在转发数据帧时，对已知单播帧、未知单播帧和广播帧分别如何处理？",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "已知单播帧：目的MAC在MAC地址表中存在，从表项对应的出端口直接转发。\n未知单播帧：目的MAC不在MAC地址表中，从除接收端口以外的、同一VLAN内的所有端口泛洪转发。\n广播帧：从除接收端口以外的、同一VLAN内的所有端口泛洪转发。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-004",
+  "type": "short",
+  "chapter": 3,
+  "stem": "简述二层环路会有什么影响，如何解决二层环路问题？",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "二层环路会导致广播风暴、MAC地址表不稳定、多帧复制及CPU利用率升高。采用STP协议可以解决二层环路问题。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-005",
+  "type": "short",
+  "chapter": 3,
+  "stem": "简述 STP 协议的工作原理及端口状态。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "STP协议通过计算生成树来防止网络中的环路。每个交换机都会发送BPDU（Bridge Protocol Data Unit）消息，这些消息包含了交换机的优先级、根桥ID等信息。通过比较这些信息，交换机会确定自己是否应该成为根桥或者连接到根桥的最佳路径。这样，网络中的所有交换机就能形成一棵无环的树状结构。 STP作用是解决二层交换网络环路问题。避免环路带来的广播风暴、MAC 地址表震荡、帧重复复制问题；\n端口状态：禁用 (Disabled) 阻塞 (Blocking) 侦听 (Listening) 学习 (Learning)→ 转发 (Forwarding)",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-006",
+  "type": "short",
+  "chapter": 2,
+  "stem": "简述链路聚合技术的工作原理及优势。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "链路聚合技术将多个物理接口捆绑成一个逻辑接口（Eth-Trunk），工作原理包括：\n负载分担：流量在多个成员链路间分配，提高带宽利用率\n链路冗余：当活动链路故障时，备份链路自动接替工作\n优势包括：\n提高带宽：聚合接口的带宽是各成员接口带宽之和\n提高可靠性：单个链路故障不会导致连接中断\n简化管理：多个物理链路被视为一个逻辑接口进行管理",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-007",
+  "type": "short",
+  "chapter": 2,
+  "stem": "简述 VLAN 间路由的实现方式及适用场景。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "VLAN 间路由主要有两种实现方式：\n通过路由器实现：\n单臂路由：路由器的一个物理接口连接交换机的 Trunk 端口，通过子接口处理不同 VLAN 的流量\n多臂路由：路由器的多个物理接口分别连接交换机的不同 VLAN\n通过三层交换机实现：\n在三层交换机上创建 VLAN 接口并配置 IP 地址，实现 VLAN 间的路由转发\n适用场景：\n中小型网络通常使用三层交换机实现 VLAN 间路由\n网络规模较小或对成本敏感时，可以使用路由器的单臂路由方式",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-008",
+  "type": "short",
+  "chapter": 5,
+  "stem": "简述ACL的工作原理。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "（1）工作原理：ACL由一组按序号排列的规则组成，每条规则用permit（允许）或deny（拒绝）定义匹配条件；设备在接口的入方向或出方向对报文逐条匹配，匹配成功后执行相应动作，从而实现对流量的过滤与访问控制。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-009",
+  "type": "short",
+  "chapter": 1,
+  "stem": "请简述ARP的工作过程。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "①主机A查本机ARP缓存表，若没有主机B的IP-MAC映射，则发送ARP请求；\n②ARP请求报文以广播方式发送（源IP/源MAC为A，目的IP为B，目的MAC为全F），同一网段内所有主机都能收到；\n③只有IP地址与请求相符的主机B以单播方式回复ARP响应，将自己的MAC地址告知A；主机A收到响应后，把B的IP-MAC映射写入ARP缓存表，随后用该MAC地址封装数据帧并发送数据。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-010",
+  "type": "short",
+  "chapter": 1,
+  "stem": "简述交换机的工作过程。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "交换机工作在数据链路层，依靠 MAC 地址表转发数据帧，能隔离冲突域，但不能隔离广播域。具体工作过程如下\n①地址学习：接收数据帧，提取源 MAC 地址，记录 MAC 地址与接收端口，生成 MAC 地址表。\n②帧转发：根据目的 MAC 查询 MAC 地址表；已知单播从对应端口转发；未知单播、广播帧在本 VLAN 内除入端口外泛洪转发。\n③地址老化：MAC 地址表条目会老化，超时自动删除。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-011",
+  "type": "short",
+  "chapter": 1,
+  "stem": "交换机、路由器管理方式有几种？它们各自有哪些优缺点？",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "交换机和路由器分为带外管理、带内管理两大类。\n带外管理：不占用业务数据转发网络，独立管理通道；\n带内管理：利用业务业务网络传输管理流量，和业务报文共用网络。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-012",
+  "type": "short",
+  "chapter": 2,
+  "stem": "说明集线器、二层交换机、路由器分别能隔离哪类域；为什么VLAN可以隔离广播域？",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "集线器：既不隔离冲突域，也不隔离广播域（所有端口处于同一冲突域和广播域）；\n二层交换机：可以隔离冲突域（每个端口是一个冲突域），但不能隔离广播域；\n路由器：既能隔离冲突域，也能隔离广播域。\nVLAN在逻辑上把一个物理局域网划分为多个广播域，广播帧只在本VLAN内转发，不能跨越VLAN传播，因此VLAN可以隔离广播域，同时缩小了冲突域。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-013",
+  "type": "short",
+  "chapter": 3,
+  "stem": "STP协议指定端口选择依据？",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "RPC 最低的端口被选举为指定端。如果同一个数据链路网段有多个端口的 RPC 相同，桥 ID 最低的端口被选举为指定端口。③ 如果同一个数据链路网段有多个端口的桥 ID 相同，端口 ID 最低的端口被选举为指定端口。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-014",
+  "type": "short",
+  "chapter": 3,
+  "stem": "简述STP根端口选举原则。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "在选举指定端口时，主要比较根路径开销、本端的BID、本端PID。累计路径开销最小的端口被选举为指定端口，如果路径开销相同，则比较端口所在交换机的桥ID，所在桥ID最小的端口被选举为指定端口。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-015",
+  "type": "short",
+  "chapter": 1,
+  "stem": "简述路由器的工作原理。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "路由器工作在网络层，根据 IP 地址实现不同网段之间数据包转发。\n①接收 IP 数据包，解析得到目的 IP 地址；\n②查找路由表，按照最长匹配原则选择最优路由；\n③找到路由则重新封装二层帧，从出接口转发报文；无匹配路由且无默认路由则丢弃报文；",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-016",
+  "type": "short",
+  "chapter": 4,
+  "stem": "比较静态路由与动态路由的优缺点。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "（1）静态路由：由管理员手工配置。\n优点：不占用网络带宽和CPU资源，转发效率高，路径可控、安全性好；\n缺点：不能自动适应拓扑变化，网络规模大时配置和维护工作量大、易出错；\n（2）动态路由：由路由协议自动学习和维护。\n优点：能自动适应拓扑变化、自动计算和更新路由，适合大型、复杂网络；\n缺点：占用CPU和带宽资源，收敛需要时间，配置和排错相对复杂；",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-017",
+  "type": "short",
+  "chapter": 4,
+  "stem": "简述静态路由、默认路由的特点及应用场合。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "①静态路由：由管理员手工配置，不占用链路带宽和 CPU 资源，转发效率高、路径可控、安全性好；但不会随拓扑变化自动更新，网络规模大时配置维护量大、易出错。适用于拓扑结构简单稳定的小型网络、末梢网络接入、安全要求高的关键路径，以及作为备份路由（浮动静态路由）。\n②默认路由：目的网络和掩码均为 0.0.0.0/0 的特殊静态路由，按最长匹配原则匹配所有未被明确匹配的目的地址，可大幅精简路由表。适用于只有一个出口的末梢网络（stub）和企业/校园网出口，指向 ISP 或上级路由器。\n③华为配置示例：\nip route-static 192.168.2.0 255.255.255.0 192.168.1.2      // 静态路由\nip route-static 0.0.0.0 0.0.0.0 192.168.1.2                // 默认路由\nip route-static 192.168.2.0 24 192.168.1.2 preference 100  // 浮动静态路由（备份）",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-018",
+  "type": "short",
+  "chapter": 4,
+  "stem": "简述RIP的工作原理。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "RIP 是基于距离矢量（Distance-Vector）算法的内部网关协议（IGP），以跳数（Hop Count）为度量值，最大跳数 15，16 跳视为不可达。\n工作过程：\n①初始状态：路由器只知道自己直连的网络，形成初始路由表；\n②周期通告：启用 RIP 后，每隔 30 秒向邻居发送整张路由表（RIPv1 以广播 255.255.255.255 发送，RIPv2 以组播 224.0.0.9 发送，均使用 UDP 520 端口）；\n③路由学习与更新：邻居收到后按距离矢量规则处理——目的网络不同则学习；目的网络相同且下一跳相同则无条件更新；下一跳不同则只有跳数更小才更新；\n④老化：180 秒未收到更新则该路由标记为可能失效（possibly down），240 秒后从路由表删除。\nRIP 实现简单、收敛慢，只适用于小型网络。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-019",
+  "type": "short",
+  "chapter": 4,
+  "stem": "简述RIP的局限性、RIP路由环路及RIP防止路由环路机制。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "①局限性：最大跳数 15，只适用于小规模网络；仅以跳数度量，不考虑带宽和时延，可能选出次优路径；周期性发送整张路由表，占用链路带宽；收敛慢（30 秒周期 + 180 秒老化）；RIPv1 不支持 VLSM、不支持认证。\n②路由环路成因：距离矢量算法中，路由器把从邻居学来的路由再原样通告回去，拓扑变化时形成\"计数到无穷\"（count to infinity），路由在网络中循环抖动。\n③防环机制：\n- 最大跳数：16 跳定义为不可达，限制环路规模；\n- 水平分割（Split Horizon）：从某接口学到的路由不再从该接口发回；\n- 毒性逆转（Poison Reverse）：从某接口学到的路由从该接口发回时，跳数置为 16（不可达）；\n- 触发更新（Triggered Update）：拓扑变化时立即发送更新，不等 30 秒周期；\n- 抑制计时器（Hold-down）：收到某网络跳数变大的更新后，一段时间内忽略关于该网络的更新。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-020",
+  "type": "short",
+  "chapter": 4,
+  "stem": "简述RIPv1和RIPv2的区别",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "①有类与无类：RIPv1 是有类路由协议，报文不携带子网掩码，不支持 VLSM 和 CIDR；RIPv2 是无类路由协议，携带子网掩码，支持 VLSM、CIDR 和路由聚合。\n②发送方式：RIPv1 使用广播（255.255.255.255）发送更新；RIPv2 使用组播（224.0.0.9）发送，减少无关主机开销。\n③认证：RIPv1 不支持认证；RIPv2 支持明文认证和 MD5 认证。\n④报文格式：RIPv2 在报文中增加了子网掩码、下一跳、路由标记（Route Tag）字段。\n⑤自动汇总：RIPv1 只能自动汇总；RIPv2 可手动汇总，并支持关闭自动汇总（undo summary）。\n⑥相同点：均为距离矢量协议，以跳数为度量，最大 15 跳，使用 UDP 520 端口，默认 30 秒周期更新。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-021",
+  "type": "short",
+  "chapter": 4,
+  "stem": "简述OSPF的工作原理。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "OSPF 是链路状态（Link-State）型内部网关协议，基于 SPF（Dijkstra）算法计算最短路径，以开销（Cost，默认与接口带宽成反比）为度量值，IP 协议号 89，支持 VLSM/CIDR、区域划分和等价路由负载分担。\n工作过程：\n①建立邻居：接口周期性发送 Hello 报文（广播/P2P 网络 Hello 10 秒、Dead 40 秒；NBMA 为 30/120 秒），协商 Hello/Dead 时间、区域 ID、认证、网络掩码等参数，参数一致才建立邻居关系；广播和 NBMA 网络选举 DR/BDR。\n②同步数据库（形成邻接）：邻居间用 DBD 报文交换 LSA 摘要，用 LSR 请求缺少的 LSA，对方用 LSU 携带完整 LSA 回应，最后用 LSAck 确认，双方 LSDB 达到一致，形成邻接关系。\n③计算路由：每台路由器以自身为根，用 SPF 算法计算到各目的网段的最短路径树，生成路由表；此后通过 LSA 泛洪保持 LSDB 同步，拓扑变化时快速重算，收敛快且无环路。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-022",
+  "type": "short",
+  "chapter": 4,
+  "stem": "简述OSPF的路由区域报文类型。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "OSPF 共定义 5 种报文，均直接封装在 IP 报文中（协议号 89）：\n①Hello：发现和维护邻居关系、协商邻居参数、选举 DR/BDR；\n②DD（DBD，Database Description）：描述本地 LSDB 的摘要信息，用于数据库同步；\n③LSR（Link State Request）：向邻居请求缺少的 LSA 详细信息；\n④LSU（Link State Update）：携带完整的 LSA，用于回应 LSR 或泛洪新的链路状态信息；\n⑤LSAck（Link State Acknowledgment）：对收到的 LSU 进行确认，保证可靠传输。\n补充：OSPF 定义了 4 种网络类型——点到点（P2P）、广播（Broadcast）、非广播多路访问（NBMA）、点到多点（P2MP）；其中只有广播和 NBMA 网络需要选举 DR/BDR。区域上分为骨干区域（Area 0）和非骨干区域，非骨干区域必须与骨干区域相连。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-023",
+  "type": "short",
+  "chapter": 4,
+  "stem": "为什么要进行OSPF区域划分？",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "①缩小 LSDB 规模：路由器只需维护本区域的链路状态数据库，降低内存占用和 CPU 计算开销；\n②限制 SPF 计算范围：区域内的拓扑变化只在区域内部泛洪并重算 SPF，其他区域不受影响，收敛更快；\n③抑制 LSA 泛洪、节省带宽：ABR 在区域边界做路由汇总（如将多条明细路由汇总为一条），大幅减少跨区域通告的 LSA 数量；\n④提高网络稳定性与可扩展性：单区域故障影响面被限制在区域内，便于分层设计，支持大规模组网；\n⑤便于管理与规划：可按部门/地域划分区域，路由表更精简。\n注意：所有非骨干区域必须与骨干区域（Area 0）直接或间接相连，跨区域流量必须经骨干区域中转。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-024",
+  "type": "short",
+  "chapter": 5,
+  "stem": "基本ACL与高级ACL的区别?",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "匹配条件不同：基本 ACL 只匹配源 IP 地址；高级 ACL 可以匹配源 IP、目的 IP、协议类型、源端口、目的端口等多个字段，控制粒度更精细。\n编号范围不同：基本 ACL 编号 2000 2999；高级 ACL 编号 3000 3999。\n部署位置不同：基本 ACL 建议在靠近目的端接口应用，防止误过滤；高级 ACL 建议在靠近源端接口应用，提前过滤非法流量。\n适用场景不同：基本 ACL 适合简单根据源地址过滤；高级 ACL 适合需要区分目的地址、协议、端口的复杂过滤场景。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-025",
+  "type": "short",
+  "chapter": 6,
+  "stem": "简述静态NAT和动态NAT的基本概念。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "静态NAT是在路由器上手工配置内部本地址与内部全局地址一对一的进行转换映射，设置完成后，该全局地址不允许其他主机使用。\n动态转换是指将内部网络的私有IP地址转换为公用IP地址时，IP地址是不确定的，是随机的，所有被授权访问上Internet的私有IP地址可随机转换为任何指定的合法IP地址。当ISP提供的合法IP地址略少于网络内部的计算机数量时，可以采用动态转换的方式。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-026",
+  "type": "short",
+  "chapter": 6,
+  "stem": "简述PAT的工作原理及配置过程。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "PAT（Port Address Translation，端口地址转换，即 NAPT，华为设备上的 Easy IP 也属于 PAT）是动态 NAT 的一种，将多个内部私有地址映射到同一个（或少量）公网地址的不同端口上，用\"公网 IP + 端口\"唯一标识一条会话，实现多对一转换，极大提高公网地址利用率。\n工作原理：\n①内部主机访问外网时，路由器将报文源 IP 替换为公网 IP，源端口替换为转换后的新端口，并在 NAT 会话表中记录映射关系；\n②回程报文到达时，路由器根据目的 IP + 目的端口查会话表，还原成原来的内网 IP 和端口后转发给内网主机。\n配置过程（华为 AR 路由器）：\nacl 2000\n rule 5 permit source 192.168.1.0 0.0.0.255        // 用 ACL 指定允许转换的内网网段\nnat address-group 1 200.1.1.10 200.1.1.20          // 定义公网地址池（可选）\ninterface GigabitEthernet0/0/1                     // 外网出接口\n nat outbound 2000 address-group 1                 // 地址池方式\n（或 Easy IP 方式：nat outbound 2000，直接借用接口公网地址）\n查看命令：display nat session all、display nat address-group",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-027",
+  "type": "short",
+  "chapter": 2,
+  "stem": "简述VLAN中的ACCESS端口、Trunk端口、hybrid端口收发数据帧的规则。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "①Access 端口（只属于一个 VLAN，用于连接终端）：\n收：收到无标签帧，打上本端口 PVID 的 Tag 后接收；收到带标签帧，若 VID 等于本端口 PVID 则接收，否则丢弃。\n发：先剥离 Tag，以无标签帧发出。\n②Trunk 端口（用于交换机之间，可承载多个 VLAN）：\n收：收到无标签帧，打上本端口 PVID（默认 VLAN 1）的 Tag；收到带标签帧，若 VID 在端口允许通过的 VLAN 列表内则接收，否则丢弃。\n发：若帧的 VID 等于端口 PVID 且该 VLAN 被允许，则剥离 Tag 后发送；其余允许的 VLAN 带 Tag 发送。\n③Hybrid 端口（最灵活，既可接终端也可接交换机）：\n收：收到无标签帧，打上 PVID 的 Tag；收到带标签帧，若该 VLAN 在端口 tagged 允许列表内则接收，否则丢弃。\n发：若该 VLAN 在端口的 untagged 列表内，则剥离 Tag 发送；否则带 Tag 发送（同一 VLAN 可分别配置 tagged/untagged，实现灵活的二层隔离与互通）。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-028",
+  "type": "short",
+  "chapter": 4,
+  "stem": "OSPF的Router ID的作用是什么？它是怎样产生的？",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "①作用：Router ID 是在 OSPF 域内唯一标识一台路由器的 32 位无符号整数（点分十进制表示）。它用于：Hello 报文中标识本端路由器；DR/BDR 选举时比较大小（优先级相同时 Router ID 大者当选）；LSA 中的 Advertising Router 字段标识该 LSA 由哪台路由器产生。同一 OSPF 域内 Router ID 不能重复，否则会导致邻居关系异常。\n②产生方式（华为 VRP，优先级由高到低）：\n- 手动配置：ospf 1 router-id 1.1.1.1（优先级最高，推荐在规划时统一指定）；\n- 未手动配置时，自动选取所有 Loopback 接口中 IP 地址最大者；\n- 若没有 Loopback 接口，选取所有物理接口中 IP 地址最大者；\n- 若设备没有任何接口地址，则从本地管理地址（127.0.0.0/8 网段）中选取。\n③Router ID 在 OSPF 进程建立后一般不再改变，修改后需重启 OSPF 进程（reset ospf process）才生效。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-029",
+  "type": "short",
+  "chapter": 6,
+  "stem": "解释DHCP中继代理的作用。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "DHCP中继代理的主要作用是帮助位于不同子网的客户端获取来自DHCP服务器的IP地址。它接收客户端的DHCP Discover报文，并将这些报文转发给DHCP服务器，同时将服务器的响应转发回客户端。",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-030",
+  "type": "short",
+  "chapter": 4,
+  "stem": "DR和BDR是什么，DR和BDR选举规则？",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "DR（Designated Router）：指定路由器。BDR（Backup Designated Router）：备份指定路由器。每一个含有至少两个路由器的广播类型网络或NBMA类型网络都会选举一个DR和BDR。选举规则如下：\n首先比较OSPF路由器DR优先级，优先级最高者为DR,次高的为BDR。如果优先级相等，则RouteUD数值高的为DR,次高的为BDR；若DR、BDR已经选举完毕，人为修改告可一台路由器的DR优先级值为最大，也不会抢占成为新的DR或BDR,即OSPF的DR、BDR选举是非抢占的；如果一台路由器的DR优先级为0,则不参与选举。默认情况下，每台路由器的DR优先级为1",
+  "status": "ok",
+  "images": []
+ },
+ {
+  "id": "nc-short-031",
+  "type": "short",
+  "chapter": 1,
+  "stem": "简述ARP工作原理。",
+  "options": [],
+  "answers": [],
+  "blankAnswers": [],
+  "judgeAnswer": null,
+  "referenceAnswer": "每台主机都会在自己的ARP缓冲区建立一个ARP列表，以表示IP地址和MAC地址的对应关系。当源主机需要将一个数据包发送到目的主机时，会先检查自己的ARP列表中是否存在该IP地址对应的MAC地址，如果有，就直接将数据包发送到这个MAC地址；如果没有，就向本地网段发起一个ARP请求的广播包，查询此目的主机对应的MAC地址。此ARP请求数据包里包括源主机的IP地址，硬件地址，以及目的主机的IP地址。\n网络中所有主机收到这个ARP请求之后，会检查数据包中的目的IP是否和自己的IP地址一致，如果不一致就忽略此数据包；如果相同，该主机首先将发送端的MAC地址和IP地址添加到自己的ARP列表中，如果ARP列表中已经存在该IP的信息，则将其覆盖，，然后将自己的 MAC 地址写入 ARP 响应数据包中发送给源主机，告诉源主机自己是它想要找的 MAC 地址。给源主机发送一个ARP响应数据包\n源主机收到这个ARP响应数据包之后，将得到的目的主机的IP地址和MAC地址添加到自己的ARP列表中，并利用此信息开始数据的传输。如果源主机一直没有收到ARP响应数据包，表示ARP查询失败。",
+  "status": "ok",
+  "images": []
+ }
+]

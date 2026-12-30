@@ -1,0 +1,36 @@
+{
+  "description": "章节关键词规则。按规则顺序匹配，命中关键词累计权重；权重相同则按 priority（越小越优先）。可人工调整此文件后重跑 docx2json.py。",
+  "priority": [5, 3, 2, 6, 4, 1],
+  "rules": [
+    {
+      "chapter": 5,
+      "name": "ACL",
+      "keywords": ["ACL", "访问控制列表", "rule permit", "rule deny", "基本ACL", "高级ACL"]
+    },
+    {
+      "chapter": 3,
+      "name": "STP / RSTP",
+      "keywords": ["STP", "RSTP", "MSTP", "BPDU", "根桥", "根端口", "指定端口", "生成树", "端口状态", "阻塞状态", "侦听", "Learning", "Forwarding", "桥优先级", "桥 ID", "RPC"]
+    },
+    {
+      "chapter": 2,
+      "name": "VLAN 与端口",
+      "keywords": ["VLAN", "Trunk", "Hybrid", "Access 端口", "Access端口", "PVID", "GVRP", "链路聚合", "Eth-Trunk", "LACP", "端口隔离", "三层隔离", "802.1Q", "802.1q", "VLANIF", "VLAN 间路由", "VLAN间路由", "子接口"]
+    },
+    {
+      "chapter": 6,
+      "name": "广域网 / NAT / IPv6 / DHCP / WLAN",
+      "keywords": ["NAT", "NAPT", "PAT", "Easy IP", "IPv6", "DHCP", "DHCPv6", "WLAN", "WiFi", "WIFI", "无线", "FIT AP", "FAT AP", "CAPWAP", "PPP", "PPPoE", "PAP", "CHAP", "HDLC", "广域网", "WAN"]
+    },
+    {
+      "chapter": 4,
+      "name": "IP 与路由协议",
+      "keywords": ["路由", "OSPF", "RIP", "RIPv2", "子网掩码", "静态路由", "默认路由", "缺省路由", "管理距离", "路由表", "ARP", "VLSM", "IP 地址", "IP地址", "ACL 编号", "等价路由", "浮动静态路由", "网关", "最长匹配", "DR/BDR", "ABR", "ASBR", "Area"]
+    },
+    {
+      "chapter": 1,
+      "name": "网络基础与设备认知",
+      "keywords": ["OSI", "TCP/IP", "交换机", "VRP", "拓扑", "介质", "集线器", "路由器", "MAC 地址表", "MAC地址表", "以太网帧", "网络层", "数据链路层", "物理层", "传输层", "应用层", "冲突域", "广播域", "封装", "解封装", "网络协议", "CLI", "Console", "Telnet", "SSH", "文件管理", "用户视图", "系统视图"]
+    }
+  ]
+}
