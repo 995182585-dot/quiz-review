@@ -1,17 +1,20 @@
 """把《编译原理作业题目汇总.docx》解析成平台题库 JSON。
 
-用法：py tools/docx-bianyi.py
+用法：py tools/docx-bianyi.py [题库.docx]
+      DOCX=题库.docx py tools/docx-bianyi.py
+      不传参数时默认读取仓库根目录下的 编译原理作业题目汇总.docx
 输出：public/banks/compiler-principles-2026f.json（解析字段先沿用文档原文，稍后统一扩写）
 """
 
 import json
 import os
 import re
+import sys
 import zipfile
 from xml.etree import ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOCX = r"c:\Users\pyx\Desktop\编译原理作业题目汇总.docx"
+DOCX = os.environ.get("DOCX") or os.path.join(ROOT, "编译原理作业题目汇总.docx")
 OUT = os.path.join(ROOT, "public", "banks", "compiler-principles-2026f.json")
 
 NS = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
@@ -85,6 +88,11 @@ def tags_for(text):
 
 
 def main():
+    global DOCX
+    if len(sys.argv) > 1:
+        DOCX = sys.argv[1]
+    if not os.path.exists(DOCX):
+        raise SystemExit("找不到 Word 文档：%s\n用法：py tools/docx-bianyi.py [题库.docx]" % DOCX)
     paragraphs = read_paragraphs(DOCX)
     trimmed = [clean(p) for p in paragraphs]
 

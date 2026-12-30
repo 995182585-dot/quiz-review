@@ -1,6 +1,9 @@
 # -*- coding: utf-8 -*-
 """从《数据库原理与应用》期末复习知识大纲生成背诵卡片。
 
+用法：py tools/gen-cards.py [知识大纲.docx]
+      DOC=知识大纲.docx py tools/gen-cards.py
+      不传参数时默认读取仓库根目录下的 数据库原理与应用期末复习知识大纲.docx
 输出：public/banks/notes/database-principles-2026f.json
 
 卡片结构：{ id, chapter, section, front, back[], keywords[] }
@@ -11,12 +14,14 @@
 import json
 import os
 import re
+import sys
 import zipfile
 import xml.etree.ElementTree as ET
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NS = {'w': 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'}
-DOC = r'c:\Users\pyx\Desktop\数据库\数据库原理与应用期末复习知识大纲.docx'
-OUT = os.path.join('public', 'banks', 'notes', 'database-principles-2026f.json')
+DOC = os.environ.get('DOC') or os.path.join(ROOT, '数据库原理与应用期末复习知识大纲.docx')
+OUT = os.path.join(ROOT, 'public', 'banks', 'notes', 'database-principles-2026f.json')
 BANK_ID = 'database-principles-2026f'
 
 VOCAB = [
@@ -79,6 +84,8 @@ def style_of(p):
 
 
 def read_blocks():
+    if not os.path.exists(DOC):
+        raise SystemExit('找不到 Word 文档：%s\n用法：py tools/gen-cards.py [知识大纲.docx]' % DOC)
     with zipfile.ZipFile(DOC) as zf:
         root = ET.fromstring(zf.read('word/document.xml'))
     body = root.find('w:body', NS)
@@ -242,6 +249,9 @@ def split_back(text):
 
 
 def main():
+    global DOC
+    if len(sys.argv) > 1:
+        DOC = sys.argv[1]
     blocks = read_blocks()
     chapters = []
     cards = []

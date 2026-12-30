@@ -20,7 +20,7 @@
 
 ## Android APK
 
-已接入 Capacitor 7，原生工程位于 `android/`（未纳入版本管理，可用 `npx cap add android` 重建）。
+已接入 Capacitor 7；原生工程 `android/` 未纳入版本管理，首次构建前先用 `npx cap add android` 生成，之后可用 `npx cap sync android` 同步网页产物。
 
 - 安装包：[release/NetworkReview-1.6-debug.apk](release/NetworkReview-1.6-debug.apk)
 - 包名：`com.netinterconnect.review`，应用名「离线题库」
@@ -28,16 +28,17 @@
 - 最低系统：Android 6.0（API 23），目标 API 35
 - 签名：debug 签名，可直接侧载安装；上架应用商店需另行配置 release 签名
 
-重新打包：
+重新打包（首次需要先执行 `npx cap add android`）：
 
 ```bash
 npm run build
+npx cap add android      # 仅首次；已有 android/ 时改用 npx cap sync android
 npx cap sync android
 cd android
 .\gradlew assembleDebug
 ```
 
-APK 输出在 `android/app/build/outputs/apk/debug/app-debug.apk`。本机构建环境：JDK 23、Gradle 8.11.1、Android SDK 35，SDK 路径写在 `android/local.properties`（该文件不纳入版本管理）。
+APK 输出在 `android/app/build/outputs/apk/debug/app-debug.apk`。构建环境：JDK 23、Gradle 8.11.1、Android SDK 35，SDK 路径写在 `android/local.properties`（该文件不纳入版本管理）。
 
 
 ## 快速开始
@@ -58,16 +59,21 @@ npm run validate:bank  # 校验题库 JSON
 public/banks/
   index.json                    学科清单
   network-interconnect-2026f.json  主学科题库（383 题）
+  database-principles-2026f.json   数据库原理题库（79 题）
+  compiler-principles-2026f.json   编译原理题库（80 题）
+  notes/database-principles-2026f.json  数据库背诵卡片（145 张）
   _sample-new-subject.json      演示导入题库（10 题）
   media/image1-9.png            题库图片
 src/
-  data/       schema / judge / storage / bankRepository / examBuilder / stats / keypoints
+  data/       schema / judge / storage / bankRepository / examBuilder / stats / keypoints / recite
   hooks/      useBank / useProgress / useSettings
   components/ QuestionCard / OptionList / AnswerSheet / Layout / ...
   pages/      Home / SubjectDetail / Practice / Exam / ExamResult / WrongBook /
-              Favorites / Stats / KeyPoints / Search / Settings / BankManager / QuestionEditor
+              Favorites / Stats / KeyPoints / Recite / Search / Settings / BankManager / QuestionEditor
 tools/
   docx2json.py       run 级 docx 解析器
+  docx-bianyi.py     编译原理题库解析
+  gen-cards.py       数据库背诵卡片生成
   chapter-rules.json 章节关键词规则
   report.md          解析报告
   validate-bank.ts   题库校验
@@ -133,7 +139,7 @@ tools/
 - [x] `answerSource=color` 占单选题绝大多数（144 / 167，86.2%）
 - [x] 9 张图片齐全且绑定数 = 9
 - [x] 6 道业务题至少 5 道带图（实际 6 / 6）
-- [x] 六种题型判分逻辑与单元测试（27 项测试全部通过）
+- [x] 六种题型判分逻辑与单元测试（36 项测试全部通过）
 - [x] 模拟考各题型分值合计 = 100（`buildExam` 测试断言）
 - [x] 刷新后数据保留（Dexie / IndexedDB + localStorage 进度）
 - [x] 断网可用（PWA 预缓存题库 JSON、图片与静态资源）
