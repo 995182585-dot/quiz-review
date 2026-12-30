@@ -12,13 +12,19 @@
 
 无后端、无账号、无云同步、无广告。
 
+## 在线版（GitHub Pages）
+
+推送到 `main` 后由 [.github/workflows/deploy.yml](.github/workflows/deploy.yml) 自动构建并发布到 GitHub Pages：`https://<用户名>.github.io/<仓库名>/`。
+
+站点部署在仓库子路径下，构建时通过 `VITE_BASE` 传入子路径；路由使用 Hash 风格（地址形如 `/#/subject/xxx`），因此刷新与直接分享链接都不会 404。本地开发与 APK 仍使用根路径 `/`。
+
 ## Android APK
 
-已接入 Capacitor 7，原生工程位于 `android/`。
+已接入 Capacitor 7，原生工程位于 `android/`（未纳入版本管理，可用 `npx cap add android` 重建）。
 
-- 安装包：[release/NetworkReview-1.5-debug.apk](release/NetworkReview-1.5-debug.apk)
+- 安装包：[release/NetworkReview-1.6-debug.apk](release/NetworkReview-1.6-debug.apk)
 - 包名：`com.netinterconnect.review`，应用名「离线题库」
-- 版本：1.5（versionCode 6），内置三门学科：网络互联技术基础（383 题）、数据库原理（79 题）、编译原理（80 题）
+- 版本：1.6（versionCode 7），内置三门学科：网络互联技术基础（383 题）、数据库原理（79 题）、编译原理（80 题）
 - 最低系统：Android 6.0（API 23），目标 API 35
 - 签名：debug 签名，可直接侧载安装；上架应用商店需另行配置 release 签名
 
@@ -115,6 +121,7 @@ tools/
 - 成绩：分区得分、答卷详情、历史成绩与趋势。
 - 统计：累计作答、正确率、错题、收藏、近 7 天、题型 / 章节分析。
 - 复习重点：章节权重、掌握 / 理解 / 了解考点、试卷结构与综合配置重点。
+- 背诵卡片：闪卡 / 挖空 / 遮罩速览三种视图，章节筛选、只背未掌握、按 1 / 3 / 7 天间隔复习；数据库原理卡片由复习大纲生成，其余学科按题目自动生成。
 - 搜索：题干、选项、答案、解析全文搜索，题型筛选。
 - 设置：字号 14–22、主题（跟随系统 / 浅色 / 深色）、滑动翻页、多选漏选计分、只看待复核、错题阈值、导入导出备份、清空数据。
 - 题库管理：导入 JSON、导入演示学科、新建学科、导出题库、删除导入题库。
